@@ -25,7 +25,7 @@ jobs:
           python-version: "3.12"
 
       - name: Collect feeds
-        run: python scripts/collect.py --top 20
+        run: python scripts/collect.py --top 10
 
       - name: Commit digest
         run: |
