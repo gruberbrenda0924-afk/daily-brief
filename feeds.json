@@ -1,0 +1,69 @@
+[
+  {
+    "name": "The Atlantic",
+    "url": "https://www.theatlantic.com/feed/all/",
+    "weight": 3.0,
+    "note": "付费墙，RSS 只给标题+摘要，足够做选题"
+  },
+  {
+    "name": "Aeon",
+    "url": "https://aeon.co/feed.rss",
+    "weight": 3.0,
+    "note": "哲学/心理学长文，最适合改成深度文案"
+  },
+  {
+    "name": "Psyche",
+    "url": "https://psyche.co/feed.rss",
+    "weight": 3.0,
+    "note": "Aeon 旗下，心理状态/自我成长，篇幅短更好改"
+  },
+  {
+    "name": "Harvard Business Review",
+    "url": "https://feeds.feedburner.com/harvardbusiness",
+    "base": "https://hbr.org",
+    "weight": 3.0,
+    "note": "hbr.org 官方 RSS 已关闭，走 Feedburner 老源；base 用于把相对链接拼成 hbr.org 绝对地址"
+  },
+  {
+    "name": "Nautilus",
+    "url": "https://nautil.us/feed",
+    "weight": 2.0,
+    "note": "科学 + 人文"
+  },
+  {
+    "name": "Behavioral Scientist",
+    "url": "https://behavioralscientist.org/feed/",
+    "weight": 2.0,
+    "note": "行为科学，人性/决策类极好"
+  },
+  {
+    "name": "Greater Good (Berkeley)",
+    "url": "https://greatergood.berkeley.edu/rss",
+    "weight": 2.0,
+    "note": "幸福/关系/意义，加州大学伯克利"
+  },
+  {
+    "name": "Association for Psychological Science",
+    "url": "https://www.psychologicalscience.org/feed",
+    "weight": 2.0,
+    "note": "apa.org 官方 RSS 有反爬，用 APS 补学术侧"
+  },
+  {
+    "name": "The Conversation",
+    "url": "https://theconversation.com/global/articles.atom",
+    "weight": 2.0,
+    "note": "学者写作，社会观察"
+  },
+  {
+    "name": "Farnam Street",
+    "url": "https://fs.blog/feed/",
+    "weight": 2.0,
+    "note": "决策/心智模型/人生选择"
+  },
+  {
+    "name": "Psychology Today",
+    "url": "https://www.psychologytoday.com/us/front/feed",
+    "weight": 1.0,
+    "note": "量大噪音多，权重给低，靠打分筛"
+  }
+]

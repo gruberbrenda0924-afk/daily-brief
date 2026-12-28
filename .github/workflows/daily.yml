@@ -1,0 +1,40 @@
+name: daily-digest
+
+on:
+  schedule:
+    # GitHub 用 UTC。21:30 UTC = 次日 05:30 北京时间
+    - cron: "30 21 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-digest
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Collect feeds
+        run: python scripts/collect.py --top 20
+
+      - name: Commit digest
+        run: |
+          git config user.name "daily-digest-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add digests state
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "digest: $(TZ=Asia/Shanghai date +%F)"
+            git push
+          fi
