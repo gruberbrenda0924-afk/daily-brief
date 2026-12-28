@@ -1,0 +1,53 @@
+{
+  "_说明": "topic 的中文名会显示在日报里；kw 里的英文词命中标题算 3 分、命中摘要算 1 分。想加选题方向就在这里加一个 topic。",
+  "topics": [
+    {
+      "topic": "人生选择与意义",
+      "kw": ["meaning of life", "purpose", "life choice", "regret", "what matters", "second thoughts", "big decision", "mortality", "call of"]
+    },
+    {
+      "topic": "工作与生活",
+      "kw": ["work-life", "work life", "burnout", "overwork", "hustle culture", "boundaries", "hybrid work", "quiet quitting", "rest", "vacation", "always on"]
+    },
+    {
+      "topic": "个人成长",
+      "kw": ["habit", "self-discipline", "growth", "mastery", "practice", "learning", "how to be", "better at", "advice", "productivity"]
+    },
+    {
+      "topic": "心理与情绪",
+      "kw": ["anxiety", "depression", "emotion", "mental health", "loneliness", "grief", "trauma", "stress", "panic", "self-compassion"]
+    },
+    {
+      "topic": "领导力",
+      "kw": ["leadership", "leader", "manager", "team", "managing", "ceo", "decision making", "feedback", "trust at work", "culture"]
+    },
+    {
+      "topic": "哲学与智慧",
+      "kw": ["philosophy", "philosopher", "stoic", "stoicism", "ethics", "wisdom", "existential", "consciousness", "aristotle", "socrates"]
+    },
+    {
+      "topic": "人性与行为",
+      "kw": ["human nature", "bias", "behaviour", "behavior", "experiment", "study finds", "research shows", "nudge", "psychology", "why we"]
+    },
+    {
+      "topic": "幸福与关系",
+      "kw": ["happiness", "well-being", "wellbeing", "joy", "friendship", "marriage", "love", "family", "relationship", "connection", "flourishing"]
+    },
+    {
+      "topic": "衰老与死亡",
+      "kw": ["aging", "ageing", "old age", "death", "dying", "mortality", "retirement", "midlife", "elderly", "longevity", "last years"]
+    },
+    {
+      "topic": "社会观察",
+      "kw": ["society", "culture", "generation", "inequality", "loneliness epidemic", "class", "status", "social media", "algorithm", "future of work"]
+    },
+    {
+      "topic": "金钱与阶层",
+      "kw": ["money", "wealth", "income", "debt", "consumption", "rich", "class", "afford", "salary", "economic"]
+    },
+    {
+      "topic": "自我与身份",
+      "kw": ["identity", "self", "authenticity", "ego", "confidence", "shame", "who am i", "imposter", "persona", "inner"]
+    }
+  ]
+}
