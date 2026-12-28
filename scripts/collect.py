@@ -77,14 +77,14 @@ def local(tag):
 
 
 def flat(e):
-    return re.sub(r'\\s+', ' ', ''.join(e.itertext())).strip()
+    return re.sub(r'\s+', ' ', ''.join(e.itertext())).strip()
 
 
 def strip_html(s):
-    s = re.sub(r'<(script|style)[^>]*>.*?</\\1>', ' ', s, flags=re.S | re.I)
+    s = re.sub(r'<(script|style)[^>]*>.*?</\1>', ' ', s, flags=re.S | re.I)
     s = re.sub(r'<[^>]+>', ' ', s)
     s = html.unescape(s)
-    return re.sub(r'\\s+', ' ', s).strip()
+    return re.sub(r'\s+', ' ', s).strip()
 
 
 def parse_date(s):
@@ -96,7 +96,7 @@ def parse_date(s):
     except Exception:
         pass
     t = s.replace('Z', '+00:00')
-    t = re.sub(r'(\\.\\d{2})\\d+', r'\\1', t)  # 有些源给 6 位小数秒
+    t = re.sub(r'(\.\d{2})\d+', r'\1', t)  # 有些源给 6 位小数秒
     try:
         d = dt.datetime.fromisoformat(t)
         if d.tzinfo:
@@ -108,8 +108,8 @@ def parse_date(s):
 
 def parse_feed(raw, base_url=''):
     text = raw.decode('utf-8', 'ignore')
-    text = re.sub(r'[\\x00-\\x08\\x0b\\x0c\\x0e-\\x1f]', '', text)
-    text = text.lstrip('\\ufeff').strip()
+    text = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', text)
+    text = text.lstrip('\ufeff').strip()
     root = ET.fromstring(text)
 
     items = []
@@ -144,7 +144,7 @@ def parse_feed(raw, base_url=''):
 
 
 def count_hits(text, kw):
-    return len(re.findall(r'\\b' + re.escape(kw) + r'\\b', text, re.I))
+    return len(re.findall(r'\b' + re.escape(kw) + r'\b', text, re.I))
 
 
 def score_item(it, topics, weight, now, max_age=30.0):
