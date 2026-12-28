@@ -1,37 +1,50 @@
 {
   "date": "2026-12-28",
-  "generated": "2026-12-28T14:47:35.200836+00:00",
+  "generated": "2026-12-28T15:28:23.570580+00:00",
   "report": {
-    "total": 11,
-    "ok": 11,
-    "hits": 123,
+    "total": 14,
+    "ok": 14,
+    "hits": 22,
+    "translated": 10,
     "detail": [
-      {
-        "name": "The Atlantic",
-        "status": "ok",
-        "fetched": 25,
-        "hit": 13
-      },
       {
         "name": "Aeon",
         "status": "ok",
         "fetched": 20,
-        "hit": 5
+        "hit": 0
       },
       {
         "name": "Psyche",
         "status": "ok",
         "fetched": 20,
-        "hit": 10
-      },
-      {
-        "name": "Harvard Business Review",
-        "status": "ok",
-        "fetched": 100,
-        "hit": 30
+        "hit": 0
       },
       {
         "name": "Nautilus",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Farnam Street",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "The Conversation",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 5
+      },
+      {
+        "name": "Greater Good",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 6
+      },
+      {
+        "name": "APS",
         "status": "ok",
         "fetched": 10,
         "hit": 0
@@ -43,552 +56,380 @@
         "hit": 0
       },
       {
-        "name": "Greater Good (Berkeley)",
-        "status": "ok",
-        "fetched": 50,
-        "hit": 17
-      },
-      {
-        "name": "Association for Psychological Science",
-        "status": "ok",
-        "fetched": 10,
-        "hit": 3
-      },
-      {
-        "name": "The Conversation",
-        "status": "ok",
-        "fetched": 50,
-        "hit": 28
-      },
-      {
-        "name": "Farnam Street",
-        "status": "ok",
-        "fetched": 20,
-        "hit": 1
-      },
-      {
         "name": "Psychology Today",
         "status": "ok",
         "fetched": 30,
-        "hit": 16
+        "hit": 3
+      },
+      {
+        "name": "The Atlantic",
+        "status": "ok",
+        "fetched": 25,
+        "hit": 3
+      },
+      {
+        "name": "HBR",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 0
+      },
+      {
+        "name": "McKinsey",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 2
+      },
+      {
+        "name": "Pew Research",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 2
+      },
+      {
+        "name": "BBC News",
+        "status": "ok",
+        "fetched": 29,
+        "hit": 1
       }
     ]
   },
-  "items": [
+  "top10": [
     {
-      "title": "How a Family Business Passed the Torch to Its First Non-Family CEO",
-      "link": "https://hbr.org/podcast/2026/12/how-a-family-business-passed-the-torch-to-its-first-non-family-ceo",
-      "date": "2026-12-22 12:43:00+00:00",
-      "summary": "A look into how Egyptian rugmaker Oriental Weavers navigated succession, global crises, and appointing its first outside CEO.",
-      "tags": [
-        "395127",
-        "391385",
-        "391391",
-        "391388",
-        "391476",
-        "391749",
-        "391459",
-        "391477",
-        "391534",
-        "361899",
-        "110003"
-      ],
-      "source": "Harvard Business Review",
-      "score": 16.89,
-      "topics": [
-        "幸福与关系",
-        "领导力"
-      ],
-      "age_days": 6.1
-    },
-    {
-      "title": "How to Cultivate Self-Worth and Secure-ish Attachment",
-      "link": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
-      "date": "2026-12-07 16:18:00+00:00",
-      "summary": "Why do some people feel unworthy of their successes in life and in love? It may surprise you, but even the most accomplished among us can walk around with low self-esteem, feeling like imposters and questioning our sense of worth. This is what Marisa Franco—psychology professor at the University of Maryland and author of the bestselling book Platonic —explores in her new book, Worth: The New Science of Self-Esteem and Secure Attachment . She was inspired to study the science behind self-worth after a romantic partner turned cold and withdrawn when she was trying to act like the “secure” girlfriend and save the relationship—even though she felt quite insecure and unhappy inside. This experience made her realize that she was missing something important, that even though she was a relationship expert, she wasn’t being true to herself or authentic. She knew she needed more than relationship skills. She needed to feel worthy inside—to know that she matters, all of her feelings are OK, and she can stand up for herself when needed. Greater Good spoke to Franco about what self-worth involves, where feelings of worthiness come from, and what people can do to increase their own feelings of s",
-      "tags": [
-        "anxiety, attachment, confidence, emotions, intimacy, love, relationships, self-esteem, social connection, trauma,"
-      ],
-      "source": "Greater Good (Berkeley)",
-      "score": 15.41,
-      "topics": [
-        "自我与身份",
-        "幸福与关系",
-        "人性与行为"
-      ],
-      "age_days": 20.9
-    },
-    {
-      "title": "The Top “Science of Happiness” Podcast Episodes of 2026",
-      "link": "https://greatergood.berkeley.edu/article/item/the_top_science_of_happiness_podcast_episodes_of_2026",
-      "date": "2026-12-22 12:14:00+00:00",
-      "summary": "As another year comes to a close, we’re looking back on the conversations, ideas, and moments that made 2026 memorable for the Greater Good Science Center’s podcast series, The Science of Happiness . Since launching in 2018, we’ve explored what helps us live happier, more meaningful, and more connected lives through research, personal stories, and simple practices we can bring into our everyday lives. This year, we reached a total of over 60 million downloads. Whether you’ve been listening since the beginning or just recently found us, thank you for being part of this community and for sharing these conversations with others. In 2026, we welcomed guests including psychologist and meditation teacher Tara Brach , actor and advocate Geena Davis , and self-compassion researcher Kristin Neff . Through their experiences and insights, we explored the role of kindness in our relationships, the importance of seeing ourselves and others with greater compassion, and the ways we can make more room for connection in our lives. Those conversations are a reminder that happiness isn’t about getting everything right; it’s often found in the small ways we show up for ourselves and the people around ",
-      "tags": [
-        "altruism, awe, awe walk, cities of awe, community, compassion, connections, greater good science center, happiness, kindness, kristin neff, love, podcast, relationships, social connection, social connections, the science of happiness, wellbeing,"
-      ],
-      "source": "Greater Good (Berkeley)",
-      "score": 13.89,
-      "topics": [
-        "幸福与关系",
-        "心理与情绪",
-        "自我与身份"
-      ],
-      "age_days": 6.1
-    },
-    {
-      "title": "Eight Ways to Love Your Imperfect Country",
-      "link": "https://greatergood.berkeley.edu/article/item/eight_ways_to_love_your_imperfect_country",
-      "date": "2026-11-30 16:26:00+00:00",
-      "summary": "People in the United States often say they love their country. For many Americans, that means they love its history as a long-running democracy and its shared ideals of freedom, equality, and self-governance. So, for those who feel that way, how can we still love our country when our democracy seems at risk, gross inequality remains all around us, and so many are imprisoned? How can we show our love in a way that serves democracy and human rights, while meeting the growing challenges of our time? These are questions pondered in Eric Liu’s new book, Live Like a Citizen . As the CEO of Citizen’s University, a nonprofit organization dedicated to promoting civic engagement, Liu helps to explain how loving one’s country entails more than a feeling and requires action. He helps guide us toward reducing polarization and achieving a more perfect union, despite current setbacks. “Every generation of Americans has known the wide gap between our creed and our deed. Every generation has strived to close the gap, to push our country to live up to its promises,” Liu writes. “That’s what it truly means to love your country.” But what does he mean by “love”? Love is not just a feeling , according ",
-      "tags": [
-        "bridging differences, community, democracy, love, politics, society,"
-      ],
-      "source": "Greater Good (Berkeley)",
-      "score": 13.21,
-      "topics": [
-        "幸福与关系",
-        "社会观察",
-        "领导力",
-        "自我与身份"
-      ],
-      "age_days": 27.9
-    },
-    {
-      "title": "Want to Flourish? Show More Love and Care",
-      "link": "https://greatergood.berkeley.edu/article/item/want_to_flourish_show_more_love_and_care",
-      "date": "2026-12-02 16:58:00+00:00",
-      "summary": "Throughout human history, people keep asking a fundamental question: What does a worthwhile life look like? In recent years, flourishing has been proposed as a “north star” to guide our human endeavors toward an aspirational vision for human well-being . One framework for flourishing takes a broad view by considering happiness, health, relationships, meaning, character, and material security as central domains, along with the contexts in which these domains are pursued . While this can point us in the right direction, it raises the question of how to get there: What circumstances, experiences, resources, and ways of living might help individuals and human society truly flourish? The Global Flourishing Study , which follows more than 200,000 people across 22 countries and one territory over multiple years, provides a rare opportunity to explore this question across diverse geographic and cultural contexts. In a new study , researchers examined 66 possible contributors to later flourishing, spanning people’s psychological experiences, social life, character, prosocial behavior, physical health, socioeconomic circumstances, religion, and spirituality. They then asked how each factor w",
-      "tags": [
-        "altruism, culture, kindness, love, prosocial behavior, relationships, society,"
-      ],
-      "source": "Greater Good (Berkeley)",
-      "score": 11.91,
-      "topics": [
-        "幸福与关系",
-        "人性与行为",
-        "社会观察"
-      ],
-      "age_days": 25.9
-    },
-    {
-      "title": "Is the UN still fit for purpose, and how do we fix it?",
-      "link": "https://theconversation.com/is-the-un-still-fit-for-purpose-and-how-do-we-fix-it-297220",
-      "date": "2026-12-22 16:15:43+00:00",
-      "summary": "A tarnished image? The United Nations emblem in the General Assembly Hall at the U.N. Headquarters. Ryan Murphy/Getty Images Having failed to agree a permanent secretary-general to replace outgoing chief António Guterres, the United Nations has been forced into appointing a caretaker leader. Guyanese diplomat Catherine Pollard will take over for an two-month period from Jan. 1, 2027, after being recommended by the UN Security Council and appointed by the General Assembly. The to-do list awaiting both Pollard and whoever eventually takes on the permanent role is daunting. The UN is strapped for cash and hampered with an organizational structure that many see as outdated and prone to stifling action on some of the world’s most pressing matters. The difficulty the body has faced in selecting a leader ahead of Guterres’s term ending on Dec. 31, 2026, only underscores these issues. To assess the many challenges facing the UN and its next leader, The Conversation turned to leading experts across five continents and asked them a deceptively straightforward quesion: what needs to be fixed and how should one go about that? Anjali Dayal has previously received research funding from the US In",
-      "tags": [],
+      "title": "Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book",
+      "link": "https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798",
+      "date": "2026-12-09 13:48:13+00:00",
+      "summary": "Few African animals have a worse reputation than the spotted hyena, which is usually portrayed as a cowardly scavenger rather than a skilled hunter. Joh Henschel is an ecologist who spent over two years following a single clan (a large group that shares and defends a territory) in South Africa’s Kruger National Park for his doctoral research . His new book, Mhisi’s Clan , draws from that to tell the story of one young male and his family and neighbours. We asked him about the work. Why are spotted hyenas so misunderstood? Spotted hyenas’ reputation is steeped in misinformation . Their calls, which some find sound like maniacal laughter, have evoked superstition, fear and witchcraft. Spooky ! Hyenas are thought to be foul scavengers. Hyena females have male-like external genitalia. For centuries this has confused casual observers into thinking that males give birth and raise cubs. The list goes on . These myths are kept alive by popular culture. Disney’s hit movie The Lion King , for example, cast hyenas as cackling, skulking cowards doing the dirty work for the villain, Scar. But nothing could be further from the truth , as studies continue to show. A fascination with spotted hyena",
       "source": "The Conversation",
-      "score": 11.91,
+      "kind": "学术研究",
       "topics": [
-        "人生选择与意义",
-        "领导力"
+        "女性成长与现实生活"
       ],
-      "age_days": 5.9
+      "primary": "女性成长与现实生活",
+      "score": 5.6,
+      "scores": {
+        "resonance": 5.5,
+        "insight": 5.0,
+        "spread": 6.6
+      },
+      "age_days": 19.1,
+      "raw_score": 2.5,
+      "zh_title": "斑点鬣狗并不可怕。他们很聪明，有着复杂的社会关系——新书",
+      "zh_summary": "很少有非洲动物的名声比斑鬣狗更糟糕，斑鬣狗通常被描绘成胆怯的食腐动物，而不是熟练的猎人。约翰·亨舍尔 (Joh Henschel) 是一位生态学家，他花了两年多的时间跟踪南非克鲁格国家公园的一个部落（共享和捍卫领土的大群体）进行博士研究。他的新书《Mhisi’s Clan》以此为蓝本，讲述了一名年轻男性及其家人和邻居的故事。我们向他询问了工作的情况。为什么斑鬣狗如此被误解？斑点鬣狗的名声充满了错误信息。他们的呼唤，w"
     },
     {
-      "title": "The Rise of the Uncs",
-      "link": "https://www.theatlantic.com/culture/2026/12/49ers-uncs-age/689959/?utm_source=feed",
-      "date": "2026-12-26 12:00:00+00:00",
-      "summary": "A bunch of old uncles are leading the San Francisco 49ers into the NFL playoffs. They hog the recliners in the locker room, where they play old-guy card games such as spades and tease the “youngins” for what they don’t know. “The uncs,” as they’ve come to be known, gimp around with sore feet, hips, and shoulders, and some of them even have the prerogative to skip practice to nurse their aches. Then game day comes, and they go out on the field and whip the rest of the NFL with their seasoned performances. The 49ers are the oldest team , collectively, in the league; nearly 20 players— more than a third of the roster—are 30 or older. And yet the team has the best record in the NFL, at 13–1. The 49ers’ dominance this year is a rebuke of the persistent belief within the league that players fall off physically around age 30. Some studies show performance cliffs associated with age, and most teams believe in them, whether or not they’re real: 75 percent of the league’s players are 28 or younger. The sport seems to have learned nothing from Tom Brady, the seven-time Super Bowl–winning quarterback, who rejected the NFL’s old knife-needle-pill medical culture and revolutionized training with",
-      "tags": [],
-      "source": "The Atlantic",
-      "score": 11.79,
+      "title": "Can You Take a Different Perspective on Family Who Hurt You?",
+      "link": "https://greatergood.berkeley.edu/article/item/can_you_take_a_different_perspective_on_family_who_hurt_you",
+      "date": "2026-12-21 16:43:00+00:00",
+      "summary": "A few months ago, I was speaking with a friend who told me how hurt she still felt by something a relative had done nearly a year earlier. She wanted to move on, but she was having a hard time letting go of her hurt and anger. I asked her what came to mind when she thought about her relative. She told me that each time she thought of this person, she replayed the incident in her head. Our conversation reminded me of one of my favorite activities from a forgiveness curriculum I created for elementary school children called The Courage to Forgive . I give students a pair of “magic sunglasses” and ask them to put them on and think about someone who has hurt them or treated them unfairly. While wearing the glasses, they try to think of a positive quality of that person or consider what might have contributed to the hurtful behavior. The activity helps students begin to see the person who hurt them with “new eyes.” As the holiday season approaches, perhaps we, as adults, could benefit from putting on our own imaginary pair of magic sunglasses. While many of us look forward to spending time with family and friends, for others, the holidays may serve as a painful reminder of strained rela",
+      "source": "Greater Good",
+      "kind": "学术研究",
       "topics": [
-        "领导力",
-        "工作与生活",
-        "个人成长",
-        "社会观察"
+        "女性成长与现实生活"
       ],
-      "age_days": 2.1
+      "primary": "女性成长与现实生活",
+      "score": 5.6,
+      "scores": {
+        "resonance": 9.0,
+        "insight": 3.0,
+        "spread": 3.8
+      },
+      "age_days": 6.9,
+      "raw_score": 5.5,
+      "zh_title": "你能对伤害你的家人有不同的看法吗？",
+      "zh_summary": "几个月前，我和一位朋友交谈，她告诉我，她仍然对一位亲戚一年前所做的事情感到多么伤害。她想继续前进，但她很难摆脱伤害和愤怒。我问她想到她的亲戚时想到了什么。她告诉我，每次她想起这个人，她的脑海里就会回放这件事。我们的谈话让我想起了我为小学生设计的宽恕课程中我最喜欢的活动之一，名为“宽恕的勇气”。我送给学生一副“神奇太阳镜”"
     },
     {
-      "title": "How CEOs Can Tell They’re Losing the Board’s Confidence",
-      "link": "https://hbr.org/2026/12/how-ceos-can-tell-theyre-losing-the-boards-confidence",
-      "date": "2026-12-14 14:40:22+00:00",
-      "summary": "Boards rarely turn against a leader overnight. Understanding how directors’ confidence erodes can help leaders recognize the warning signs.",
-      "tags": [
-        "391391",
-        "391453",
-        "391476",
-        "391519",
-        "391452",
-        "391385",
-        "590105",
-        "all-audiences",
-        "109980"
-      ],
-      "source": "Harvard Business Review",
-      "score": 11.1,
+      "title": "The Top Six Insights for Parents and Families from the “Science of a Meaningful Life” in 2026",
+      "link": "https://greatergood.berkeley.edu/article/item/the_top_six_insights_for_parents_and_families_from_the_science_of_a_meaningful_life_in_2026",
+      "date": "2026-12-14 17:41:00+00:00",
+      "summary": "Families grapple with small and big questions—how to get along with each other at home and how to make the world more just and compassionate. This year’s scientific insights for parents deal with a range of topics, like how kids and teens think about inequalities and suffering, and how couples and grandparents can give and receive support within the family. We hope these thought-provoking insights provide you and your family inspiration for how to cultivate a more meaningful life in 2027. 1. When kids learn about the inequalities immigrants face, they want to take action to support them In a year with devastating consequences from immigration enforcement in the United States, questions about children’s understanding of immigrants have become increasingly important. In a study published in Child Development , Laura Elenbaas and her colleagues explored how children in the United States think about immigrants from Mexico, China, India, El Salvador, Nigeria, and Poland. The researchers randomly assigned over 450 eight- to 11-year-olds into one of four groups. In the first group, children read a story about a child who recently immigrated to the U.S. and whose family was navigating real",
+      "source": "Greater Good",
+      "kind": "学术研究",
       "topics": [
-        "自我与身份",
-        "领导力"
+        "女性成长与现实生活"
       ],
-      "age_days": 14.0
+      "primary": "女性成长与现实生活",
+      "score": 5.5,
+      "scores": {
+        "resonance": 5.5,
+        "insight": 6.5,
+        "spread": 4.1
+      },
+      "age_days": 13.9,
+      "raw_score": 4.5,
+      "zh_title": "2026年《有意义的生活的科学》给父母和家庭的六大见解",
+      "zh_summary": "家庭都在努力解决大大小小的问题——如何在家里和睦相处，如何让世界变得更加公正和富有同情心。今年的家长科学见解涉及一系列主题，例如儿童和青少年如何看待不平等和苦难，以及夫妇和祖父母如何在家庭中给予和接受支持。我们希望这些发人深省的见解能为您和您的家人提供灵感，帮助您在 2027 年过上更有意义的生活。 1. 当孩子们了解移民面临的不平等时，他们希望采取行动来支持他们"
     },
     {
-      "title": "The Comments on Your Social Media Ads Are Costing You Money",
-      "link": "https://hbr.org/2026/12/the-comments-on-your-social-media-ads-are-costing-you-money",
-      "date": "2026-12-16 13:05:32+00:00",
-      "summary": "Treat comment moderation as part of paid media performance.",
-      "tags": [
-        "391808",
-        "391807",
-        "391480",
-        "391489",
-        "417694",
-        "574095",
-        "all-audiences",
-        "109980"
-      ],
-      "source": "Harvard Business Review",
-      "score": 10.79,
+      "title": "Acknowledgements",
+      "link": "https://www.pewresearch.org/social-trends/2026/12/10/acknowledgements-34/",
+      "date": "2026-12-10 14:50:20+00:00",
+      "summary": "This report is a collaborative effort based on the input and analysis of the following individuals. Find related reports online at https://www.pewresearch.org/topic/family-relationships/. Kim Parker, Director of Social Trends ResearchJuliana Horowitz, Senior Associate Director, ResearchJake Hays, Research AssociateDana Braga, Research AnalystKiley Hurst, Research AnalystReem Nadeem, Digital ProducerJohn Carlo Mandapat, Information Graphics DesignerAnna Jackson, Editorial SpecialistJulia O’Hanlon, […]",
+      "source": "Pew Research",
+      "kind": "调查数据",
       "topics": [
-        "社会观察",
-        "金钱与阶层"
+        "女性成长与现实生活"
       ],
-      "age_days": 12.1
+      "primary": "女性成长与现实生活",
+      "score": 5.42,
+      "scores": {
+        "resonance": 4.0,
+        "insight": 9.0,
+        "spread": 2.7
+      },
+      "age_days": 18.0,
+      "raw_score": 2.8,
+      "zh_title": "致谢",
+      "zh_summary": "本报告是基于以下个人的意见和分析的协作成果。在线查找相关报告：https://www.pewresearch.org/topic/family-relationships/。 Kim Parker，社会趋势研究总监Juliana Horowitz，研究高级副总监Jake Hays，研究助理Dana Braga，研究分析师Kiley Hurst，研究分析师Reem Nadeem，数字制作人John Carlo Mandapat，信息图形设计师Anna Jackson，编辑专家Julia O’Hanlon，[...]"
     },
     {
-      "title": "How to become dirtbag rich",
-      "link": "https://psyche.co/guides/how-to-become-dirtbag-rich",
-      "date": "2026-12-16 11:00:00+00:00",
-      "summary": "Want to wake up excited for what you get to do, rather than have to do? You can, by pursuing a different kind of wealth - by Blake Boles Read on Psyche",
-      "tags": [],
-      "source": "Psyche",
-      "score": 10.28,
-      "topics": [
-        "金钱与阶层"
-      ],
-      "age_days": 12.2
-    },
-    {
-      "title": "I Love an AI Song. So What?",
-      "link": "https://www.theatlantic.com/culture/2026/12/ai-music-2026-two-shell/689969/?utm_source=feed",
-      "date": "2026-12-28 12:00:00+00:00",
-      "summary": "The annual ritual of Spotify Wrapped season —when various streaming services inform users of their listening habits over the previous year—forces a reckoning with something that feels uncontrollable: people’s own desires. Music fandom is commonly discussed in terms of social identity and tribes, but hard data can tell you what you really like. Maybe you’re a metalhead who has Enya in your top five artists. Maybe you’re pushing 40 and, despite your best efforts, still living a teenage dream . Or maybe you’re a music critic whose most-listened-to song this year was made with the help of AI. That last one is me, and the song is “Smile,” by the U.K. electronic duo Two Shell. (This verdict was rendered by the Spotify competitor I use, Apple Music.) I could claim that I listened purely for research purposes: While reporting a feature about the use of AI in art, I briefly interviewed the group. But the truth is I became properly addicted to this song during a year-long effort—an often harrowing one—to keep my ears open to the sound of AI music. To judge by major headlines in music, 2026 was the year when a cultural backlash to AI reached full force. The streaming service Tidal banned song",
-      "tags": [],
-      "source": "The Atlantic",
-      "score": 9.99,
-      "topics": [
-        "幸福与关系",
-        "自我与身份"
-      ],
-      "age_days": 0.1
-    },
-    {
-      "title": "There is a transformative power in learning how to pause",
-      "link": "https://psyche.co/ideas/there-is-a-transformative-power-in-learning-how-to-pause",
-      "date": "2026-12-22 11:00:00+00:00",
-      "summary": "As a therapist, I’ve seen how taking a moment between impulse and action can change how we relate to each other - by Maya Peretzman Read on Psyche",
-      "tags": [],
-      "source": "Psyche",
-      "score": 9.88,
-      "topics": [
-        "个人成长"
-      ],
-      "age_days": 6.2
-    },
-    {
-      "title": "How “Identity Intelligence” Can Solve a Perennial Data Problem",
-      "link": "https://hbr.org/2026/12/how-identity-intelligence-can-solve-a-perennial-data-problem",
-      "date": "2026-12-21 18:18:44+00:00",
-      "summary": "Is John Smith the same person as J.E. Smith? Here’s how to build a system that can find out.",
-      "tags": [
-        "391810",
-        "391813",
-        "391807",
-        "391808",
-        "board-member",
-        "c-suite-executive",
-        "ceo",
-        "senior-leader",
-        "109980"
-      ],
-      "source": "Harvard Business Review",
-      "score": 9.81,
-      "topics": [
-        "自我与身份"
-      ],
-      "age_days": 6.9
-    },
-    {
-      "title": "The Most Memorable Advice of 2026",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/most-memorable-advice-2026/689963/?utm_source=feed",
-      "date": "2026-12-25 13:30:00+00:00",
-      "summary": "The new year brings renewed opportunity to nurture our relationships—as parents, friends, and partners. As AI has evolved, so too has the debate about the role the technology should play in raising children. A growing number of kids are confiding in chatbots to help wrestle with their biggest challenges, Russell Shaw recently wrote. Over this past year, Atlantic writers explored ways for parents to help kids through the human experiences of confronting disappointment and building relationships. These are skills that, as our writers note, serve people well in adulthood too. Julie Beck wrote about what the growing trend of eating alone reveals, and what we lose with the decline of holiday parties and other social gatherings. We published stories reflecting on the unique struggle of maintaining bonds in the age of the internet and dating apps, and on the value of doing things together and in person, whether fishing , hiking , or just folding laundry . Here’s some of our most memorable advice from 2026 to guide you into 2027. On Parenting Let Your Kids Fail , by Russell Shaw Kids Deserve Better Than Goody Bags , by Mandy Len Catron The School Apps Are Out of Control , by Stephanie H. M",
-      "tags": [],
-      "source": "The Atlantic",
-      "score": 9.69,
-      "topics": [
-        "个人成长"
-      ],
-      "age_days": 3.1
-    },
-    {
-      "title": "Why We Can Experience a Post-Christmas Letdown",
-      "link": "https://www.psychologytoday.com/us/blog/cutting-edge-leadership/202612/why-we-can-experience-a-post-christmas-letdown",
-      "date": "2026-12-26 20:23:02+00:00",
-      "summary": "Theories on why we may feel a low mood following a highly-anticipated pleasurable event.",
-      "tags": [],
-      "source": "Psychology Today",
-      "score": 9.32,
-      "topics": [
-        "人性与行为"
-      ],
-      "age_days": 1.8
-    },
-    {
-      "title": "Jordan Peterson linked casual sex to dark personality traits – psychologists assess the claim",
-      "link": "https://theconversation.com/jordan-peterson-linked-casual-sex-to-dark-personality-traits-psychologists-assess-the-claim-298544",
-      "date": "2026-12-11 11:36:35+00:00",
-      "summary": "r.classen/Shutterstock Social media viewers have been watching clips from conservative psychologist Jordan Peterson’s interview on the Modern Wisdom podcast, in which he says people who prefer one-night stands are or will become psychopathic, narcissistic, Machiavellian and sadistic. But is that scientifically supported? In the 2023 interview , when Peterson was asked whether his description applied to everyone who has one-night stands , he replied: “If they don’t start out that way, they’re going to end that way.” Is there anything to Peterson’s argument about the dark tetrad (the name psychologists give to these four traits)? With dating apps making it easier than ever to meet someone for casual connections, many people may be asking themselves that question. Modern Wisdom is a YouTube channel with 4.5 million subscribers. Clips from Peterson’s interview still circulate on TikTok and YouTube . A 2025 study found many young adults may now diagnose themselves with psychological conditions after watching experts and non-experts share their work or opinions online. They ask AI chatbots for mental health advice too. A 2025 study of 1,000 TikTok videos about mental health, available in",
-      "tags": [],
+      "title": "GLP-1 drugs are forcing retailers to overhaul return policies for clothes",
+      "link": "https://theconversation.com/glp-1-drugs-are-forcing-retailers-to-overhaul-return-policies-for-clothes-296804",
+      "date": "2026-12-16 13:43:40+00:00",
+      "summary": "Rapid changes in weight have prompted many online shoppers to order multiple sizes of the same item, which has added to the surge in apparel returns. Lobacheva Ina on Unsplash , CC BY Easy return policies have always been one of the biggest draws for online shopping. Not sure what’s right? Just order that sweater in two or three sizes and send back the ones that don’t fit. This practice has soared with apparel purchases in particular. The consultancy Coresight Research estimates that almost 1 in 4 apparel items were returned in 2023, the latest year of full data available – worth about US$38 billion. This problem has only gotten worse with the boom in GLP-1 drugs such as Ozempic, Wegovy, Zepbound and Mounjaro. These medicines change the one variable that apparel sizing relies on most – the customer’s body – and this can happen very quickly. Retailers are scrambling to curb the high costs that come with easy returns. As a marketing professor who studies Americans’ shopping habits, I’ve noticed a broad response across the retail industry to make it harder to return clothes. But some companies are also providing more tools for shoppers to get sizing right. The cost of convenience When",
       "source": "The Conversation",
-      "score": 9.29,
+      "kind": "学术研究",
       "topics": [
-        "心理与情绪",
-        "哲学与智慧",
-        "个人成长",
-        "社会观察"
+        "生活方式与精神生活"
       ],
-      "age_days": 17.1
+      "primary": "生活方式与精神生活",
+      "score": 4.73,
+      "scores": {
+        "resonance": 2.7,
+        "insight": 7.0,
+        "spread": 4.8
+      },
+      "age_days": 12.1,
+      "raw_score": 2.5,
+      "zh_title": "GLP-1 药物迫使零售商彻底修改服装退货政策",
+      "zh_summary": "重量的快速变化促使许多在线购物者订购同一商品的多种尺码，这导致服装退货激增。 Lobacheva Ina 在 Unsplash 上，CC BY 简单的退货政策一直是网上购物的最大吸引力之一。不确定什么是对的？只需订购两到三个尺码的毛衣，然后将不合身的尺码退回即可。尤其是在服装购买方面，这种做法激增。咨询公司 Coresight Research 估计，到 2023 年（可获得完整数据的最新一年），近四分之一的服装商品被退回——价值约 38 美元"
     },
     {
-      "title": "Why we can’t get enough of dystopian stories",
-      "link": "https://theconversation.com/why-we-cant-get-enough-of-dystopian-stories-299351",
-      "date": "2026-12-23 16:05:31+00:00",
-      "summary": "We’ve become remarkably good at imagining how the world might go wrong. From TV series like Severance, Black Mirror, or the new Blade Runner 2099, to film franchises like Dune or The Hunger Games and even the winner of this year’s Booker Prize, the novel The End of Everything by M. John Harrison – some of the biggest cultural phenomena of the 21st century have been dystopian . At a time when we’re already anxious about artificial intelligence, climate change and the prospect of another pandemic, why do we choose to spend our downtime immersing ourselves in fictional worlds where things get even worse? In this episode of The Conversation Weekly podcast , we explore our cultural obsession with dystopian storytelling with Matt Leggatt, a senior lecturer in English and American literature at the University of Winchester in the UK. Leggatt isn’t entirely convinced that the popularity of dystopian fiction is because we’re living through particularly dystopian times. We’ve certainly lived in worse times than we live in today. But we do live in highly mediated times, which often means that we’ve got news, mostly grim news, unfortunately, at our fingertips, and I think this can make the wor",
-      "tags": [],
+      "title": "‘You can’t outwork this job’: Nitin Nohria on the reality of being CEO",
+      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/you-cant-outwork-this-job-nitin-nohria-on-the-reality-of-being-ceo",
+      "date": null,
+      "summary": "The former dean of Harvard Business School shares several disciplines for finding success at the top, including firing yourself every three years and writing your retirement speech on day one.",
+      "source": "McKinsey",
+      "kind": "调查数据",
+      "topics": [
+        "人生与个人成长"
+      ],
+      "primary": "人生与个人成长",
+      "score": 3.4,
+      "scores": {
+        "resonance": 4.0,
+        "insight": 3.0,
+        "spread": 3.0
+      },
+      "age_days": null,
+      "raw_score": 2.3,
+      "zh_title": "“你不可能胜过这份工作”：尼廷·诺里亚 (Nitin Nohria) 谈首席执行官的现实",
+      "zh_summary": "这位哈佛商学院前院长分享了在高层取得成功的几项准则，包括每三年解雇自己以及在第一天就写退休演讲。"
+    },
+    {
+      "title": "How a Clean-Slate Mindset Can Help You",
+      "link": "https://www.psychologytoday.com/us/blog/rethink-your-way-to-the-good-life/202612/how-a-clean-slate-mindset-can-help-you",
+      "date": "2026-12-26 20:47:25+00:00",
+      "summary": "When regret piles up, use it to your advantage.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "topics": [
+        "人生与个人成长"
+      ],
+      "primary": "人生与个人成长",
+      "score": 3.36,
+      "scores": {
+        "resonance": 3.5,
+        "insight": 2.5,
+        "spread": 4.3
+      },
+      "age_days": 1.8,
+      "raw_score": 2.0,
+      "zh_title": "从头开始的心态如何帮助你",
+      "zh_summary": "当后悔堆积起来时，利用它为你带来优势。"
+    },
+    {
+      "title": "The more AI can do, the more purpose matters",
+      "link": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-more-ai-can-do-the-more-purpose-matters",
+      "date": null,
+      "summary": "AI expands possibilities, but people determine which ones are worth pursuing. As human work becomes more about judgment, purpose helps employees make choices aligned with the organization’s goals.",
+      "source": "McKinsey",
+      "kind": "调查数据",
+      "topics": [
+        "人生与个人成长"
+      ],
+      "primary": "人生与个人成长",
+      "score": 3.2,
+      "scores": {
+        "resonance": 3.5,
+        "insight": 3.0,
+        "spread": 3.0
+      },
+      "age_days": null,
+      "raw_score": 5.3,
+      "zh_title": "人工智能能做的事情越多，目的就越重要",
+      "zh_summary": "人工智能扩大了可能性，但人们决定哪些可能性值得追求。随着人类工作越来越依赖于判断，目的可以帮助员工做出与组织目标一致的选择。"
+    },
+    {
+      "title": "The Power of Changing Your First Name",
+      "link": "https://www.psychologytoday.com/us/blog/4000-mondays/202612/the-power-of-changing-your-first-name",
+      "date": "2026-12-27 14:40:42+00:00",
+      "summary": "When Kathy becomes Kathryn and Kimberly becomes Kim, is it a simple name change or a little midlife identity renovation? Here's the psychology behind renaming ourselves.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "topics": [
+        "人生与个人成长",
+        "心理学哲学与认知"
+      ],
+      "primary": "人生与个人成长",
+      "score": 3.05,
+      "scores": {
+        "resonance": 4.0,
+        "insight": 1.0,
+        "spread": 4.4
+      },
+      "age_days": 1.0,
+      "raw_score": 4.0,
+      "zh_title": "改变名字的力量",
+      "zh_summary": "当凯西变成凯瑟琳，金伯利变成金时，这是一个简单的名字改变还是一个小小的中年身份重塑？这是我们重命名背后的心理学。"
+    },
+    {
+      "title": "Can You Get Happier and More Resilient in One Month?",
+      "link": "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month",
+      "date": "2026-12-23 16:12:00+00:00",
+      "summary": "At the start of a new year, many people—myself included—think about setting goals and making resolutions to guide and motivate the year. To help people work toward their New Year’s aspirations last January, the Greater Good Science Center created a four-week online program to support finding meaning and personal growth, then invited our community to try it out. The program, called the New Year’s Pathway to Happiness , offered a sequence of four research-based practices, one per week—along with prompts to reflect on how they felt and worked. The order of practices was random for each person, and everyone received updates and reminders several times per week via email. According to our analysis, this program helped our community increase their well-being and feel more resilient, empathic, and connected to others, along with other benefits. Want to join our next Pathway to Happiness? Discover more about it below and join here . Four practices for well-being One of the practices in the New Year’s Pathway to Happiness was called Goal Visualization , which helps you break down a personal ambition into smaller, achievable tasks. Goal Visualization invites you to envision the practical ste",
+      "source": "Greater Good",
+      "kind": "学术研究",
+      "topics": [
+        "心理学哲学与认知",
+        "人生与个人成长",
+        "社会现象与生活观察"
+      ],
+      "primary": "心理学哲学与认知",
+      "score": 5.35,
+      "scores": {
+        "resonance": 3.0,
+        "insight": 9.0,
+        "spread": 4.0
+      },
+      "age_days": 5.0,
+      "raw_score": 10.5,
+      "zh_title": "你能在一个月内变得更快乐、更有弹性吗？",
+      "zh_summary": "在新的一年开始时，许多人（包括我自己）都会考虑设定目标并制定决议来指导和激励这一年。为了帮助人们实现去年一月的新年愿望，至善科学中心创建了一个为期四周的在线计划来支持寻找意义和个人成长，然后邀请我们的社区尝试一下。该计划名为“新年幸福之路”，提供了一系列基于研究的四种实践，每周一次，并提示他们反思自己的感受和工作方式。每个人的练习顺序是随机的"
+    }
+  ],
+  "picks5": [
+    {
+      "title": "Spotted hyenas aren’t scary. They’re intelligent and have complex social bonds – new book",
+      "link": "https://theconversation.com/spotted-hyenas-arent-scary-theyre-intelligent-and-have-complex-social-bonds-new-book-297798",
+      "date": "2026-12-09 13:48:13+00:00",
+      "summary": "Few African animals have a worse reputation than the spotted hyena, which is usually portrayed as a cowardly scavenger rather than a skilled hunter. Joh Henschel is an ecologist who spent over two years following a single clan (a large group that shares and defends a territory) in South Africa’s Kruger National Park for his doctoral research . His new book, Mhisi’s Clan , draws from that to tell the story of one young male and his family and neighbours. We asked him about the work. Why are spotted hyenas so misunderstood? Spotted hyenas’ reputation is steeped in misinformation . Their calls, which some find sound like maniacal laughter, have evoked superstition, fear and witchcraft. Spooky ! Hyenas are thought to be foul scavengers. Hyena females have male-like external genitalia. For centuries this has confused casual observers into thinking that males give birth and raise cubs. The list goes on . These myths are kept alive by popular culture. Disney’s hit movie The Lion King , for example, cast hyenas as cackling, skulking cowards doing the dirty work for the villain, Scar. But nothing could be further from the truth , as studies continue to show. A fascination with spotted hyena",
       "source": "The Conversation",
-      "score": 9.01,
+      "kind": "学术研究",
       "topics": [
-        "人性与行为"
+        "女性成长与现实生活"
       ],
-      "age_days": 4.9
+      "primary": "女性成长与现实生活",
+      "score": 5.6,
+      "scores": {
+        "resonance": 5.5,
+        "insight": 5.0,
+        "spread": 6.6
+      },
+      "age_days": 19.1,
+      "raw_score": 2.5,
+      "zh_title": "斑点鬣狗并不可怕。他们很聪明，有着复杂的社会关系——新书",
+      "zh_summary": "很少有非洲动物的名声比斑鬣狗更糟糕，斑鬣狗通常被描绘成胆怯的食腐动物，而不是熟练的猎人。约翰·亨舍尔 (Joh Henschel) 是一位生态学家，他花了两年多的时间跟踪南非克鲁格国家公园的一个部落（共享和捍卫领土的大群体）进行博士研究。他的新书《Mhisi’s Clan》以此为蓝本，讲述了一名年轻男性及其家人和邻居的故事。我们向他询问了工作的情况。为什么斑鬣狗如此被误解？斑点鬣狗的名声充满了错误信息。他们的呼唤，w"
     },
     {
-      "title": "15 of Our Most-Read Stories of 2026",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/15-of-our-most-read-stories-of-2026/689952/?utm_source=feed",
-      "date": "2026-12-27 12:00:00+00:00",
-      "summary": "This is an edition of The Atlantic Daily, a newsletter that guides you through the biggest stories of the day, helps you discover new ideas, and recommends the best in culture. Sign up for it here. Spend time with some of the stories that captivated readers over the past year. What I Learned About Billionaires at Jeff Bezos’s Private Retreat By Noah Hawley For the richest men on Earth, everything is free and nothing matters. The Night My Marriage Fell Apart By Chris Jones In the span of about 20 minutes, I lost my wife, my best friend, and my grip on life. Finding it again took a lot longer. The FBI Director Is MIA By Sarah Fitzpatrick Kash Patel has alarmed colleagues with episodes of excessive drinking and unexplained absences. Minnesota Proved MAGA Wrong By Adam Serwer The pushback against ICE exposed a series of mistaken assumptions. The End of Reading Is Here By Rose Horowitch Optimists once believed that universal literacy was inevitable. Now it seems that the age of reading might be a short anomaly in human history. Yes, It’s Fascism By Jonathan Rauch Until recently, I thought it a term best avoided. But now, the resemblances are too many and too strong to deny. The Evidence",
-      "tags": [],
-      "source": "The Atlantic",
-      "score": 8.89,
+      "title": "Can You Get Happier and More Resilient in One Month?",
+      "link": "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month",
+      "date": "2026-12-23 16:12:00+00:00",
+      "summary": "At the start of a new year, many people—myself included—think about setting goals and making resolutions to guide and motivate the year. To help people work toward their New Year’s aspirations last January, the Greater Good Science Center created a four-week online program to support finding meaning and personal growth, then invited our community to try it out. The program, called the New Year’s Pathway to Happiness , offered a sequence of four research-based practices, one per week—along with prompts to reflect on how they felt and worked. The order of practices was random for each person, and everyone received updates and reminders several times per week via email. According to our analysis, this program helped our community increase their well-being and feel more resilient, empathic, and connected to others, along with other benefits. Want to join our next Pathway to Happiness? Discover more about it below and join here . Four practices for well-being One of the practices in the New Year’s Pathway to Happiness was called Goal Visualization , which helps you break down a personal ambition into smaller, achievable tasks. Goal Visualization invites you to envision the practical ste",
+      "source": "Greater Good",
+      "kind": "学术研究",
       "topics": [
-        "领导力",
-        "幸福与关系",
-        "社会观察"
+        "心理学哲学与认知",
+        "人生与个人成长",
+        "社会现象与生活观察"
       ],
-      "age_days": 1.1
+      "primary": "心理学哲学与认知",
+      "score": 5.35,
+      "scores": {
+        "resonance": 3.0,
+        "insight": 9.0,
+        "spread": 4.0
+      },
+      "age_days": 5.0,
+      "raw_score": 10.5,
+      "zh_title": "你能在一个月内变得更快乐、更有弹性吗？",
+      "zh_summary": "在新的一年开始时，许多人（包括我自己）都会考虑设定目标并制定决议来指导和激励这一年。为了帮助人们实现去年一月的新年愿望，至善科学中心创建了一个为期四周的在线计划来支持寻找意义和个人成长，然后邀请我们的社区尝试一下。该计划名为“新年幸福之路”，提供了一系列基于研究的四种实践，每周一次，并提示他们反思自己的感受和工作方式。每个人的练习顺序是随机的"
     },
     {
-      "title": "The Work Family: Why Belonging Matters",
-      "link": "https://www.psychologytoday.com/us/blog/leading-with-connection/202612/the-work-family-why-belonging-matters",
-      "date": "2026-12-27 16:17:51+00:00",
-      "summary": "Why would a teenager pay for Ubers to keep a fast food job? The answer reveals what employees really want, and how leaders can help facilitate it.",
-      "tags": [],
-      "source": "Psychology Today",
-      "score": 8.41,
+      "title": "‘You can’t outwork this job’: Nitin Nohria on the reality of being CEO",
+      "link": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/you-cant-outwork-this-job-nitin-nohria-on-the-reality-of-being-ceo",
+      "date": null,
+      "summary": "The former dean of Harvard Business School shares several disciplines for finding success at the top, including firing yourself every three years and writing your retirement speech on day one.",
+      "source": "McKinsey",
+      "kind": "调查数据",
       "topics": [
-        "幸福与关系"
+        "人生与个人成长"
       ],
-      "age_days": 0.9
+      "primary": "人生与个人成长",
+      "score": 3.4,
+      "scores": {
+        "resonance": 4.0,
+        "insight": 3.0,
+        "spread": 3.0
+      },
+      "age_days": null,
+      "raw_score": 2.3,
+      "zh_title": "“你不可能胜过这份工作”：尼廷·诺里亚 (Nitin Nohria) 谈首席执行官的现实",
+      "zh_summary": "这位哈佛商学院前院长分享了在高层取得成功的几项准则，包括每三年解雇自己以及在第一天就写退休演讲。"
     },
     {
-      "title": "Coping With Grief Amid New Year's Resolutions",
-      "link": "https://www.psychologytoday.com/us/blog/a-widows-guide-to-healing/202612/coping-with-grief-amid-new-years-resolutions",
-      "date": "2026-12-27 23:06:00+00:00",
-      "summary": "The countdown to a new year is now; however, with grief, there's no reset. How one widow coped with her loss and managed her own expectations.",
-      "tags": [],
-      "source": "Psychology Today",
-      "score": 7.93,
+      "title": "Can You Take a Different Perspective on Family Who Hurt You?",
+      "link": "https://greatergood.berkeley.edu/article/item/can_you_take_a_different_perspective_on_family_who_hurt_you",
+      "date": "2026-12-21 16:43:00+00:00",
+      "summary": "A few months ago, I was speaking with a friend who told me how hurt she still felt by something a relative had done nearly a year earlier. She wanted to move on, but she was having a hard time letting go of her hurt and anger. I asked her what came to mind when she thought about her relative. She told me that each time she thought of this person, she replayed the incident in her head. Our conversation reminded me of one of my favorite activities from a forgiveness curriculum I created for elementary school children called The Courage to Forgive . I give students a pair of “magic sunglasses” and ask them to put them on and think about someone who has hurt them or treated them unfairly. While wearing the glasses, they try to think of a positive quality of that person or consider what might have contributed to the hurtful behavior. The activity helps students begin to see the person who hurt them with “new eyes.” As the holiday season approaches, perhaps we, as adults, could benefit from putting on our own imaginary pair of magic sunglasses. While many of us look forward to spending time with family and friends, for others, the holidays may serve as a painful reminder of strained rela",
+      "source": "Greater Good",
+      "kind": "学术研究",
       "topics": [
-        "心理与情绪"
+        "女性成长与现实生活"
       ],
-      "age_days": 0.7
+      "primary": "女性成长与现实生活",
+      "score": 5.6,
+      "scores": {
+        "resonance": 9.0,
+        "insight": 3.0,
+        "spread": 3.8
+      },
+      "age_days": 6.9,
+      "raw_score": 5.5,
+      "zh_title": "你能对伤害你的家人有不同的看法吗？",
+      "zh_summary": "几个月前，我和一位朋友交谈，她告诉我，她仍然对一位亲戚一年前所做的事情感到多么伤害。她想继续前进，但她很难摆脱伤害和愤怒。我问她想到她的亲戚时想到了什么。她告诉我，每次她想起这个人，她的脑海里就会回放这件事。我们的谈话让我想起了我为小学生设计的宽恕课程中我最喜欢的活动之一，名为“宽恕的勇气”。我送给学生一副“神奇太阳镜”"
     },
     {
-      "title": "Three decades after the end of civil war, peace and prosperity elude Guatemalans",
-      "link": "https://theconversation.com/three-decades-after-the-end-of-civil-war-peace-and-prosperity-elude-guatemalans-297936",
-      "date": "2026-12-21 12:38:26+00:00",
-      "summary": "On Dec. 29, Guatemala marks the 30th anniversary of a peace accord struck to end an internal armed conflict that began in the early 1960s. The anniversary affords little cause for celebration. Aimed at establishing a peace meant to be “firm” and “lasting” and to usher in much-needed reforms, the United Nations-brokered accord has fallen well short of its goals . The accord was signed on behalf of the government of Guatemala by then-president Álvaro Arzú and by representatives of the Unidad Revolucionaria Nacional Guatemalteca (URNG). The guerrilla consortium’s units had waged war against a status quo it considered corrupt and self-serving, holding it responsible for condemning many of the country’s now 19 million people to lives of poverty . Recent statistics indicate that 60 per cent of Guatemalans live below the poverty line , more than 20 per cent of them in conditions described as extreme. That rate rises to almost 40 per cent among Indigenous Mayas, who make up roughly half the national population . All the president’s men Arzú, who served from 1996 to 2000, categorically denied that crimes of genocide were committed in Maya communities during the war . The six men elected to ",
-      "tags": [],
-      "source": "The Conversation",
-      "score": 7.79,
+      "title": "The Top Six Insights for Parents and Families from the “Science of a Meaningful Life” in 2026",
+      "link": "https://greatergood.berkeley.edu/article/item/the_top_six_insights_for_parents_and_families_from_the_science_of_a_meaningful_life_in_2026",
+      "date": "2026-12-14 17:41:00+00:00",
+      "summary": "Families grapple with small and big questions—how to get along with each other at home and how to make the world more just and compassionate. This year’s scientific insights for parents deal with a range of topics, like how kids and teens think about inequalities and suffering, and how couples and grandparents can give and receive support within the family. We hope these thought-provoking insights provide you and your family inspiration for how to cultivate a more meaningful life in 2027. 1. When kids learn about the inequalities immigrants face, they want to take action to support them In a year with devastating consequences from immigration enforcement in the United States, questions about children’s understanding of immigrants have become increasingly important. In a study published in Child Development , Laura Elenbaas and her colleagues explored how children in the United States think about immigrants from Mexico, China, India, El Salvador, Nigeria, and Poland. The researchers randomly assigned over 450 eight- to 11-year-olds into one of four groups. In the first group, children read a story about a child who recently immigrated to the U.S. and whose family was navigating real",
+      "source": "Greater Good",
+      "kind": "学术研究",
       "topics": [
-        "社会观察",
-        "自我与身份"
+        "女性成长与现实生活"
       ],
-      "age_days": 7.1
-    },
-    {
-      "title": "People Who Develop Faster During Childhood May Age Faster in Midlife",
-      "link": "https://www.psychologicalscience.org/news/2026-dec-develop-faster-midlife.html",
-      "date": "2026-12-15 16:29:09+00:00",
-      "summary": "New findings provide evidence that childhood development and adult aging, two processes historically studied separately, are closely intertwined.",
-      "tags": [
-        "News",
-        "APS News - Observer",
-        "Child Development",
-        "Childhood",
-        "development",
-        "Lifespan"
-      ],
-      "source": "Association for Psychological Science",
-      "score": 7.71,
-      "topics": [
-        "衰老与死亡"
-      ],
-      "age_days": 12.9
-    },
-    {
-      "title": "The hominin in the mirror",
-      "link": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-      "date": "2026-12-21 11:00:00+00:00",
-      "summary": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been ‘good to think with’ - by Peter Sahlins Read on Aeon",
-      "tags": [],
-      "source": "Aeon",
-      "score": 7.28,
-      "topics": [
-        "领导力",
-        "社会观察"
-      ],
-      "age_days": 7.2
-    },
-    {
-      "title": "Still attached",
-      "link": "https://psyche.co/turning-points/id-long-mistaken-intensity-for-love-then-ronz-walked-in",
-      "date": "2026-12-21 11:00:00+00:00",
-      "summary": "I’d long mistaken volatility for connection. My late husband Ronz showed me a safer way to love - by Deborah Sarvis Read on Psyche",
-      "tags": [],
-      "source": "Psyche",
-      "score": 7.28,
-      "topics": [
-        "幸福与关系"
-      ],
-      "age_days": 7.2
-    },
-    {
-      "title": "4 Ways Drinking Coffee Could Benefit Mental Health",
-      "link": "https://www.psychologytoday.com/us/blog/head-games/202612/4-ways-drinking-coffee-could-benefit-mental-health",
-      "date": "2026-12-28 13:07:19+00:00",
-      "summary": "Research explores what coffee enthusiasts may gain from their daily ritual.",
-      "tags": [],
-      "source": "Psychology Today",
-      "score": 6.99,
-      "topics": [
-        "心理与情绪"
-      ],
-      "age_days": 0.1
-    },
-    {
-      "title": "Notes on lucidity",
-      "link": "https://psyche.co/turning-points/my-lucid-dreaming-began-as-an-escape-but-morphed-into-a-trap",
-      "date": "2026-12-18 11:00:00+00:00",
-      "summary": "After learning to lucid dream, my consciousness stretched into sleep. Less was waiting when I awoke - by Lyndsey Garrett Read on Psyche",
-      "tags": [],
-      "source": "Psyche",
-      "score": 6.98,
-      "topics": [
-        "个人成长",
-        "哲学与智慧"
-      ],
-      "age_days": 10.2
-    },
-    {
-      "title": "Year In Review: The Knowledge Project",
-      "link": "https://fs.blog/knowledge-project-podcast/2026-year-in-review/",
-      "date": "2026-12-17 10:55:00+00:00",
-      "summary": "We’re revisiting the best advice and lessons from this year to guide your thinking in 2027. In this episode you’ll learn how to: Build habits that actually stick using the “two-minute rule” (James Clear, author of Atomic Habits) Create a winning culture of speed like Elon (Jon McNeill, Former President of Tesla) Grow and maintain … The post Year In Review: The Knowledge Project appeared first on Farnam Street .",
-      "tags": [],
-      "source": "Farnam Street",
-      "score": 6.88,
-      "topics": [
-        "个人成长",
-        "领导力",
-        "社会观察"
-      ],
-      "age_days": 11.2
-    },
-    {
-      "title": "Do forests feel?",
-      "link": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
-      "date": "2026-12-14 11:01:00+00:00",
-      "summary": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon",
-      "tags": [],
-      "source": "Aeon",
-      "score": 6.58,
-      "topics": [
-        "哲学与智慧",
-        "幸福与关系"
-      ],
-      "age_days": 14.2
-    },
-    {
-      "title": "Penny, here",
-      "link": "https://aeon.co/videos/life-itself-seems-a-long-mystical-poem-for-95-year-old-penny",
-      "date": "2026-12-23 11:01:00+00:00",
-      "summary": "On California’s wild coast, a free-spirited nonagenarian greets old age with Persian poetry and improvised piano - by Aeon Video Watch on Aeon",
-      "tags": [],
-      "source": "Aeon",
-      "score": 6.48,
-      "topics": [
-        "衰老与死亡"
-      ],
-      "age_days": 5.2
-    },
-    {
-      "title": "Mapping our dynamic minds",
-      "link": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
-      "date": "2026-12-22 11:00:00+00:00",
-      "summary": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
-      "tags": [],
-      "source": "Aeon",
-      "score": 6.38,
-      "topics": [
-        "心理与情绪"
-      ],
-      "age_days": 6.2
-    },
-    {
-      "title": "How to Give Gifts in Ways That Strengthen Your Relationships",
-      "link": "https://www.psychologicalscience.org/news/how-to-give-gifts-in-ways-that-strengthen-your-relationships.html",
-      "date": "2026-12-14 16:44:01+00:00",
-      "summary": "A professor once recruited students and gave them either $5 or $20, instructing some to spend the money on themselves. Others were told to spend it on someone…",
-      "tags": [
-        "News",
-        "Giving",
-        "Relationship Quality",
-        "Relationships"
-      ],
-      "source": "Association for Psychological Science",
-      "score": 6.11,
-      "topics": [
-        "金钱与阶层"
-      ],
-      "age_days": 13.9
-    },
-    {
-      "title": "Teaching About the Role of Generative AI in Personalized Persuasion",
-      "link": "https://www.psychologicalscience.org/publications/observer/teaching-current-directions-personalized-persuasion.html",
-      "date": "2026-12-18 18:56:28+00:00",
-      "summary": "In this activity, students can explore the ethics and effectiveness of AI-generated messages that employ personalized persuasion.",
-      "tags": [
-        "Observer",
-        "Artificial Intelligence (AI)",
-        "Current Directions in Psychological Science",
-        "Digital technologies",
-        "Feature",
-        "Observer Departments",
-        "Preferences",
-        "Teaching",
-        "Teaching Current Directions"
-      ],
-      "source": "Association for Psychological Science",
-      "score": 5.02,
-      "topics": [
-        "哲学与智慧"
-      ],
-      "age_days": 9.8
+      "primary": "女性成长与现实生活",
+      "score": 5.5,
+      "scores": {
+        "resonance": 5.5,
+        "insight": 6.5,
+        "spread": 4.1
+      },
+      "age_days": 13.9,
+      "raw_score": 4.5,
+      "zh_title": "2026年《有意义的生活的科学》给父母和家庭的六大见解",
+      "zh_summary": "家庭都在努力解决大大小小的问题——如何在家里和睦相处，如何让世界变得更加公正和富有同情心。今年的家长科学见解涉及一系列主题，例如儿童和青少年如何看待不平等和苦难，以及夫妇和祖父母如何在家庭中给予和接受支持。我们希望这些发人深省的见解能为您和您的家人提供灵感，帮助您在 2027 年过上更有意义的生活。 1. 当孩子们了解移民面临的不平等时，他们希望采取行动来支持他们"
     }
   ]
 }
