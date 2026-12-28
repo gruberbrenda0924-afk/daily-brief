@@ -1,69 +1,101 @@
 [
   {
-    "name": "The Atlantic",
-    "url": "https://www.theatlantic.com/feed/all/",
-    "weight": 3.0,
-    "note": "付费墙，RSS 只给标题+摘要，足够做选题"
-  },
-  {
     "name": "Aeon",
     "url": "https://aeon.co/feed.rss",
-    "weight": 3.0,
-    "note": "哲学/心理学长文，最适合改成深度文案"
+    "kind": "个人观点",
+    "weight": 2.0,
+    "note": "哲学、心理学、长文；观点密度最高，适合做「换一个角度理解一件事」"
   },
   {
     "name": "Psyche",
     "url": "https://psyche.co/feed.rss",
-    "weight": 3.0,
-    "note": "Aeon 旗下，心理状态/自我成长，篇幅短更好改"
-  },
-  {
-    "name": "Harvard Business Review",
-    "url": "https://feeds.feedburner.com/harvardbusiness",
-    "base": "https://hbr.org",
-    "weight": 3.0,
-    "note": "hbr.org 官方 RSS 已关闭，走 Feedburner 老源；base 用于把相对链接拼成 hbr.org 绝对地址"
+    "kind": "个人观点",
+    "weight": 2.0,
+    "note": "Aeon 姊妹站，心理学概念与自我调节，转化率最高"
   },
   {
     "name": "Nautilus",
     "url": "https://nautil.us/feed",
-    "weight": 2.0,
-    "note": "科学 + 人文"
-  },
-  {
-    "name": "Behavioral Scientist",
-    "url": "https://behavioralscientist.org/feed/",
-    "weight": 2.0,
-    "note": "行为科学，人性/决策类极好"
-  },
-  {
-    "name": "Greater Good (Berkeley)",
-    "url": "https://greatergood.berkeley.edu/rss",
-    "weight": 2.0,
-    "note": "幸福/关系/意义，加州大学伯克利"
-  },
-  {
-    "name": "Association for Psychological Science",
-    "url": "https://www.psychologicalscience.org/feed",
-    "weight": 2.0,
-    "note": "apa.org 官方 RSS 有反爬，用 APS 补学术侧"
-  },
-  {
-    "name": "The Conversation",
-    "url": "https://theconversation.com/global/articles.atom",
-    "weight": 2.0,
-    "note": "学者写作，社会观察"
+    "kind": "媒体报道",
+    "weight": 1.0,
+    "note": "科学与人性的交界，用来找「反常识的小知识」开场"
   },
   {
     "name": "Farnam Street",
     "url": "https://fs.blog/feed/",
-    "weight": 2.0,
-    "note": "决策/心智模型/人生选择"
+    "kind": "个人观点",
+    "weight": 1.2,
+    "note": "判断力、决策、长期主义，适合讲「中年以后怎么想事」"
+  },
+  {
+    "name": "The Conversation",
+    "url": "https://theconversation.com/global/articles.atom",
+    "kind": "学术研究",
+    "weight": 1.5,
+    "note": "学者写的科普，带作者与所属大学，可信度可标注"
+  },
+  {
+    "name": "Greater Good",
+    "url": "https://greatergood.berkeley.edu/rss",
+    "kind": "学术研究",
+    "weight": 1.5,
+    "note": "伯克利幸福科学中心，幸福、共情、意义感的一手研究"
+  },
+  {
+    "name": "APS",
+    "url": "https://www.psychologicalscience.org/feed",
+    "kind": "学术研究",
+    "weight": 1.5,
+    "note": "心理科学协会官方，研究结论权威，适合做「有依据的观点」"
+  },
+  {
+    "name": "Behavioral Scientist",
+    "url": "https://behavioralscientist.org/feed/",
+    "kind": "学术研究",
+    "weight": 1.3,
+    "note": "行为科学长文，社会现象类的解释力强"
   },
   {
     "name": "Psychology Today",
     "url": "https://www.psychologytoday.com/us/front/feed",
+    "kind": "个人观点",
     "weight": 1.0,
-    "note": "量大噪音多，权重给低，靠打分筛"
+    "note": "量大，需过滤；适合找具体情绪与关系议题"
+  },
+  {
+    "name": "The Atlantic",
+    "url": "https://www.theatlantic.com/feed/all/",
+    "kind": "媒体报道",
+    "weight": 1.8,
+    "note": "文化与社会观察，标题几乎天生适合做视频标题"
+  },
+  {
+    "name": "HBR",
+    "url": "https://feeds.feedburner.com/harvardbusiness",
+    "base": "https://hbr.org",
+    "kind": "媒体报道",
+    "weight": 1.5,
+    "note": "领导力、职场与转型；注意该源给的是相对链接，靠 base 拼绝对地址"
+  },
+  {
+    "name": "McKinsey",
+    "url": "https://www.mckinsey.com/insights/rss",
+    "kind": "调查数据",
+    "weight": 1.3,
+    "note": "职场、消费、人口结构的调研数据，用来给社会观察上数据"
+  },
+  {
+    "name": "Pew Research",
+    "url": "https://www.pewresearch.org/feed/",
+    "kind": "调查数据",
+    "weight": 1.8,
+    "note": "美国人生活方式、家庭、工作、老龄化的权威调查，最硬的数据源"
+  },
+  {
+    "name": "BBC News",
+    "url": "https://www.bbc.co.uk/news/rss.xml",
+    "kind": "媒体报道",
+    "weight": 1.0,
+    "note": "只取非政治、与生活相关的部分；BBC Future/Worklife 的 RSS 已关闭"
   }
 ]

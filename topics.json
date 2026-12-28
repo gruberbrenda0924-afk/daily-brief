@@ -1,53 +1,52 @@
 {
-  "_说明": "topic 的中文名会显示在日报里；kw 里的英文词命中标题算 3 分、命中摘要算 1 分。想加选题方向就在这里加一个 topic。",
+  "version": 2,
+  "note": "方向与关键词按「观自在の闲里拾趣」账号定位设定：35-55 岁女性，生活观察 / 个人成长 / 人生思考。一个方向被命中越多，选题越优先。",
   "topics": [
     {
-      "topic": "人生选择与意义",
-      "kw": ["meaning of life", "purpose", "life choice", "regret", "what matters", "second thoughts", "big decision", "mortality", "call of"]
+      "topic": "人生与个人成长",
+      "kw": [
+        "midlife", "middle age", "second act", "reinvent", "career change",
+        "career pivot", "identity", "purpose", "meaning", "regret",
+        "uncertainty", "resilience", "transition", "starting over",
+        "empty nest", "retirement", "personal growth", "self-worth"
+      ]
     },
     {
-      "topic": "工作与生活",
-      "kw": ["work-life", "work life", "burnout", "overwork", "hustle culture", "boundaries", "hybrid work", "quiet quitting", "rest", "vacation", "always on"]
+      "topic": "女性成长与现实生活",
+      "kw": [
+        "women", "woman", "female", "mother", "daughter", "caregiver",
+        "caregiving", "sandwich generation", "divorce", "marriage",
+        "friendship", "family", "independence", "financial independence",
+        "household", "gender", "working mother", "aging parents", "menopause"
+      ]
     },
     {
-      "topic": "个人成长",
-      "kw": ["habit", "self-discipline", "growth", "mastery", "practice", "learning", "how to be", "better at", "advice", "productivity"]
+      "topic": "社会现象与生活观察",
+      "kw": [
+        "loneliness", "social isolation", "consumption", "lifestyle",
+        "demographics", "population", "aging society", "employment",
+        "retirement age", "inequality", "social media", "community",
+        "generational", "work-life", "gig economy", "cost of living",
+        "urban", "rural", "public opinion", "social trust"
+      ]
     },
     {
-      "topic": "心理与情绪",
-      "kw": ["anxiety", "depression", "emotion", "mental health", "loneliness", "grief", "trauma", "stress", "panic", "self-compassion"]
+      "topic": "心理学哲学与认知",
+      "kw": [
+        "psychology", "philosophy", "happiness", "wellbeing", "well-being",
+        "emotion", "cognition", "bias", "attention", "stoicism",
+        "free will", "time perception", "mortality", "acceptance",
+        "compassion", "self-compassion", "habit", "motivation", "mindfulness"
+      ]
     },
     {
-      "topic": "领导力",
-      "kw": ["leadership", "leader", "manager", "team", "managing", "ceo", "decision making", "feedback", "trust at work", "culture"]
-    },
-    {
-      "topic": "哲学与智慧",
-      "kw": ["philosophy", "philosopher", "stoic", "stoicism", "ethics", "wisdom", "existential", "consciousness", "aristotle", "socrates"]
-    },
-    {
-      "topic": "人性与行为",
-      "kw": ["human nature", "bias", "behaviour", "behavior", "experiment", "study finds", "research shows", "nudge", "psychology", "why we"]
-    },
-    {
-      "topic": "幸福与关系",
-      "kw": ["happiness", "well-being", "wellbeing", "joy", "friendship", "marriage", "love", "family", "relationship", "connection", "flourishing"]
-    },
-    {
-      "topic": "衰老与死亡",
-      "kw": ["aging", "ageing", "old age", "death", "dying", "mortality", "retirement", "midlife", "elderly", "longevity", "last years"]
-    },
-    {
-      "topic": "社会观察",
-      "kw": ["society", "culture", "generation", "inequality", "loneliness epidemic", "class", "status", "social media", "algorithm", "future of work"]
-    },
-    {
-      "topic": "金钱与阶层",
-      "kw": ["money", "wealth", "income", "debt", "consumption", "rich", "class", "afford", "salary", "economic"]
-    },
-    {
-      "topic": "自我与身份",
-      "kw": ["identity", "self", "authenticity", "ego", "confidence", "shame", "who am i", "imposter", "persona", "inner"]
+      "topic": "生活方式与精神生活",
+      "kw": [
+        "walking", "running", "hiking", "travel", "nature", "outdoors",
+        "reading", "books", "art", "music", "craft", "garden",
+        "simple life", "slow living", "solitude", "rest", "sleep",
+        "body", "exercise", "stillness", "beauty"
+      ]
     }
   ]
 }
