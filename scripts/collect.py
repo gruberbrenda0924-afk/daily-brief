@@ -5,16 +5,19 @@
 
 每天抓取 feeds.json 全部 RSS -> 去重 -> 按 topics.json 五个方向打分
 -> 输出 10 条候选信息 + 精选 5 个选题骨架 + 一段可直接喂给 AI 的加工指令
+标题与摘要自动翻成中文（机器翻译，只当理解用）。
 
 产物：
   digests/YYYY-MM-DD.md   日报（人读，含三维评分与切入角度）
   digests/YYYY-MM-DD.json 结构化数据
   state/seen.json         已推荐链接，避免重复
+  state/translations.json 翻译缓存
 '''
 
 import argparse
 import datetime as dt
 import gzip
+import hashlib
 import html
 import json
 import re
@@ -29,6 +32,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DIGEST_DIR = ROOT / 'digests'
 STATE_DIR = ROOT / 'state'
 SEEN_FILE = STATE_DIR / 'seen.json'
+TRANS_FILE = STATE_DIR / 'translations.json'
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/122 Safari/537.36')
 
@@ -248,6 +252,47 @@ def score_item(it, topics, weight, now, max_age=30.0, min_score=3.0):
     return total
 
 
+def _tr_google(text):
+    q = urllib.parse.quote(text[:1500])
+    url = ('https://translate.googleapis.com/translate_a/single?client=gtx'
+           '&sl=en&tl=zh-CN&dt=t&q=' + q)
+    req = urllib.request.Request(url, headers={'User-Agent': UA})
+    with urllib.request.urlopen(req, timeout=12) as r:
+        data = json.loads(r.read().decode('utf-8', 'ignore'))
+    segs = data[0] or []
+    return ''.join(s[0] for s in segs if s and s[0]).strip()
+
+
+def _tr_mymemory(text):
+    q = urllib.parse.quote(text[:900])
+    url = ('https://api.mymemory.translated.net/get?q=' + q + '&langpair=en|zh-CN')
+    req = urllib.request.Request(url, headers={'User-Agent': UA})
+    with urllib.request.urlopen(req, timeout=12) as r:
+        data = json.loads(r.read().decode('utf-8', 'ignore'))
+    out = strip_html((data.get('responseData') or {}).get('translatedText') or '')
+    if (not out) or out.lower().startswith('mymemory') or 'QUERY LENGTH LIMIT' in out:
+        return ''
+    return out.strip()
+
+
+def translate(text, cache):
+    '''英文 -> 中文。两个免费接口依次尝试，都失败就返回空串，日报退回英文原文。'''
+    if not text:
+        return ''
+    key = hashlib.sha1(text.strip().lower().encode('utf-8')).hexdigest()[:20]
+    if key in cache:
+        return cache[key]
+    for fn in (_tr_google, _tr_mymemory):
+        try:
+            zh = fn(text)
+            if zh and re.search(r'[\u4e00-\u9fff]', zh):
+                cache[key] = zh
+                return zh
+        except Exception:
+            continue
+    return ''
+
+
 def load_seen():
     if SEEN_FILE.exists():
         try:
@@ -274,7 +319,16 @@ def pick(items, limit, per_source=2, per_topic=3):
         topic_n[t] = topic_n.get(t, 0) + 1
         out.append(it)
         if len(out) >= limit:
+            return out
+    # 配额压住了总数（候选不多时常见）：用剩下分数最高的补满
+    used = {o['link'] for o in out}
+    for it in items:
+        if len(out) >= limit:
             break
+        if it['link'] in used:
+            continue
+        used.add(it['link'])
+        out.append(it)
     return out
 
 
@@ -292,7 +346,8 @@ def render_md(today, picks10, picks5, report, top_n):
     lines.append(f'# 观自在の闲里拾趣 · 每日选题 {today}')
     lines.append('')
     lines.append(f"生成 {now_utc:%Y-%m-%d %H:%M} UTC　｜　源 {report['ok']}/{report['total']}　｜　"
-                 f"候选 {report['hits']} 条　｜　口径：共鸣 40% + 认知 35% + 传播 25%")
+                 f"候选 {report['hits']} 条　｜　翻译 {report.get('translated', 0)}/{len(picks10) + len(picks5)}　｜　"
+                 f"口径：共鸣 40% + 认知 35% + 传播 25%")
     lines.append('')
     lines.append('> 今天真正要做的决定只有一个：这 5 个里拍哪一个。其余当库存，别读第二遍。')
     lines.append('')
@@ -302,12 +357,16 @@ def render_md(today, picks10, picks5, report, top_n):
     for i, it in enumerate(picks10, 1):
         s = it['scores']
         age = f"{it['age_days']:.0f} 天前" if it['age_days'] is not None else '时间未知'
-        lines.append(f"### {i}. {it['title']}")
+        zh = it.get('zh_title') or ''
+        lines.append(f"### {i}. {zh or it['title']}")
         lines.append('')
+        if zh:
+            lines.append(f"- 英文原标题：{it['title']}")
         lines.append(f"- 来源：{it['source']}（{it.get('kind', '媒体报道')}）　｜　{age}　｜　方向：{it['primary']}")
         lines.append(f"- 评分：共鸣 {s['resonance']} / 认知 {s['insight']} / 传播 {s['spread']}　→　**{it['score']}**")
-        if it['summary']:
-            lines.append(f"- 摘要：{it['summary'][:260]}")
+        body = it.get('zh_summary') or it['summary']
+        if body:
+            lines.append(f"- 摘要：{body[:320]}")
         lines.append(f"- 原文：{it['link']}")
         lines.append('')
 
@@ -318,7 +377,9 @@ def render_md(today, picks10, picks5, report, top_n):
         age = f"{it['age_days']:.0f} 天前" if it['age_days'] is not None else '时间未知'
         lines.append(f"### 选题 {i}｜{it['primary']}｜{it['score']} 分")
         lines.append('')
-        lines.append(f"- 原始信息：{it['title']}")
+        lines.append(f"- 原始信息：{it.get('zh_title') or it['title']}")
+        if it.get('zh_title'):
+            lines.append(f"- 英文原标题：{it['title']}")
         lines.append(f"- 来源与时效：{it['source']}（{it.get('kind', '媒体报道')}）　{age}")
         lines.append(f"- 三维：共鸣 {s['resonance']} / 认知 {s['insight']} / 传播 {s['spread']}")
         lines.append(f"- 切入角度：{ANGLES.get(it['primary'], FALLBACK_ANGLE)}")
@@ -345,9 +406,10 @@ def render_md(today, picks10, picks5, report, top_n):
     lines.append('信息如下：')
     for i, it in enumerate(picks5, 1):
         lines.append('')
-        lines.append(f'[{i}] {it["title"]}')
+        lines.append(f'[{i}] {it.get("zh_title") or it["title"]}')
         lines.append(f'    来源：{it["source"]}（{it.get("kind", "媒体报道")}）')
-        lines.append(f'    摘要：{it["summary"][:300]}')
+        lines.append(f'    原标题：{it["title"]}')
+        lines.append(f'    摘要：{it.get("zh_summary") or it["summary"]}')
         lines.append(f'    链接：{it["link"]}')
     lines.append('```')
     lines.append('')
@@ -369,6 +431,7 @@ def main():
     ap.add_argument('--max-age', type=float, default=30.0)
     ap.add_argument('--min-score', type=float, default=3.0, help='低于这个分不进候选')
     ap.add_argument('--no-seen', action='store_true')
+    ap.add_argument('--no-translate', action='store_true', help='跳过中文翻译')
     args = ap.parse_args()
 
     feeds = json.loads((ROOT / 'feeds.json').read_text('utf-8'))
@@ -378,7 +441,7 @@ def main():
 
     seen = {} if args.no_seen else load_seen()
     pool, seen_links = [], set()
-    report = {'total': len(feeds), 'ok': 0, 'hits': 0, 'detail': []}
+    report = {'total': len(feeds), 'ok': 0, 'hits': 0, 'translated': 0, 'detail': []}
 
     for f in feeds:
         name = f.get('name')
@@ -414,6 +477,26 @@ def main():
     pool.sort(key=lambda x: -x['score'])
     picks10 = pick(pool, args.top, per_source=2, per_topic=4)
     picks5 = pick(pool, 5, per_source=1, per_topic=1)
+
+    if not args.no_translate:
+        cache = {}
+        if TRANS_FILE.exists():
+            try:
+                cache = json.loads(TRANS_FILE.read_text('utf-8'))
+            except Exception:
+                cache = {}
+        got = {p['link'] for p in picks10}
+        targets = picks10 + [it for it in picks5 if it['link'] not in got]
+        done = 0
+        for it in targets:
+            it['zh_title'] = translate(it['title'], cache)
+            it['zh_summary'] = translate(it['summary'][:600], cache)
+            if it['zh_title']:
+                done += 1
+        report['translated'] = done
+        STATE_DIR.mkdir(parents=True, exist_ok=True)
+        TRANS_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), 'utf-8')
+        print(f'翻译：{done}/{len(targets)} 条已转中文')
 
     DIGEST_DIR.mkdir(parents=True, exist_ok=True)
     (DIGEST_DIR / f'{today}.md').write_text(
