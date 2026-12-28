@@ -1,0 +1,438 @@
+{
+  "date": "2026-12-29",
+  "generated": "2026-12-28T22:06:19.808458+00:00",
+  "report": {
+    "total": 14,
+    "ok": 14,
+    "hits": 17,
+    "translated": 11,
+    "detail": [
+      {
+        "name": "Aeon",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "Psyche",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "Nautilus",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Farnam Street",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "The Conversation",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 3
+      },
+      {
+        "name": "Greater Good",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 4
+      },
+      {
+        "name": "APS",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Behavioral Scientist",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Psychology Today",
+        "status": "ok",
+        "fetched": 30,
+        "hit": 5
+      },
+      {
+        "name": "The Atlantic",
+        "status": "ok",
+        "fetched": 25,
+        "hit": 4
+      },
+      {
+        "name": "HBR",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 0
+      },
+      {
+        "name": "McKinsey",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 0
+      },
+      {
+        "name": "Pew Research",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 1
+      },
+      {
+        "name": "BBC News",
+        "status": "ok",
+        "fetched": 29,
+        "hit": 0
+      }
+    ]
+  },
+  "top10": [
+    {
+      "title": "The Secret to a Good Jane Austen Adaptation",
+      "link": "https://www.theatlantic.com/culture/2026/12/jane-austen-pride-prejudice-netflix-adaptation/689928/?utm_source=feed",
+      "date": "2026-12-27 13:20:00+00:00",
+      "summary": "With regard to Jane Austen, I’m aligned with Martin Amis, who described the project of adapting her books as “one of artistic midwifery—to get the thing out of the page and onto the screen in as undamaged a state as possible.” The dialogue, as it exists, is fairly perfect. The characters manage themselves. The nation of England will never run out of historically preserved old piles and improbably sunny fields to serve as backdrops. Understandably, directors and writers love to tinker with emotional embellishments—Mr. Darcy’s flexed fingers in the 2005 Pride and Prejudice , for example, or Elinor’s hysterically happy tears at the end of 1995’s Sense and Sensibility —but in general, there simply isn’t that much to do. Dolly Alderton’s six-episode Pride and Prejudice , released earlier this month on Netflix, acknowledges all of this, and then stirs things up anyway, sometimes lovingly and sometimes with cheery incoherence. Bits of it I loved—Longbourn, hungover Mrs. Bennet, the Gardeners’ World –style interstitials of leaves and flowers—while other snippets felt less akin to Jane Austen than Judy Blume. Would young women in 1800s England take pillows onto the roof to talk about boys? ",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "topics": [
+        "女性成长与现实生活",
+        "生活方式与精神生活"
+      ],
+      "primary": "女性成长与现实生活",
+      "score": 5.22,
+      "scores": {
+        "resonance": 5.5,
+        "insight": 3.0,
+        "spread": 7.9
+      },
+      "age_days": 1.4,
+      "raw_score": 3.8,
+      "zh_title": "简·奥斯汀改编作品的秘诀",
+      "zh_summary": "关于简·奥斯汀，我同意马丁·艾米斯的观点，他将改编她的书的项目描述为“艺术助产士——让事物以尽可能完好无损的状态从书页中转移到屏幕上。”就目前而言，对话是相当完美的。角色们自我管理。英国永远不会用完历史上保存完好的老堆和令人难以置信的阳光明媚的田野作为背景。可以理解的是，导演和编剧喜欢修补情感修饰——先生。例如，2005 年《傲慢与偏见》中达西弯曲的手指，或艾琳"
+    },
+    {
+      "title": "The Hottest Book to Carry Around in 2027",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/must-read-book-2027-memoirs-ulysses-grant/689957/?utm_source=feed",
+      "date": "2026-12-28 22:00:00+00:00",
+      "summary": "Do you need to get anyone a gift for any reason whatsoever? Your mother, your husband, your landlord, a passing acquaintance, an enemy, yourself? Consider The Personal Memoirs of Ulysses S. Grant . It is guaranteed to delight. First, it is a sturdy book, with heft to it, even if you get it in paperback, as I did. This means that it combines all the benefits of a book with the benefits of a brick. In a pinch, it can be used as a bludgeon or hurled as a projectile (it also contains useful information about battle tactics, which can help you in weaponizing it). If you are a woman reading in a bar or on the subway, and the fact that you are reading The Personal Memoirs of Ulysses S. Grant attracts the attention of, say, a man who wants to engage you in conversation, robbing you of precious minutes that could be spent reading about the Battle of Cerro Gordo, you can brandish the book menacingly in a way that you simply cannot do with The Sun Also Rises . Also, Ernest Hemingway wishes he could write like Ulysses S. Grant. Gertrude Stein (whose approval Hemingway sought) liked the former president’s book so much that she said, “I cannot think of Ulysses Simpson Grant without tears.” Anyon",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "topics": [
+        "生活方式与精神生活",
+        "女性成长与现实生活",
+        "心理学哲学与认知"
+      ],
+      "primary": "生活方式与精神生活",
+      "score": 3.98,
+      "scores": {
+        "resonance": 5.2,
+        "insight": 1.5,
+        "spread": 5.5
+      },
+      "age_days": 0.0,
+      "raw_score": 7.8,
+      "zh_title": "2027 年最热门的随身携带书籍",
+      "zh_summary": "您是否需要出于任何原因给别人送礼物？你的母亲，你的丈夫，你的房东，一个熟人，一个敌人，还是你自己？考虑一下尤利西斯·S·格兰特的个人回忆录。保证让您满意。首先，它是一本坚固的书，有分量，即使你像我一样是平装本。这意味着它结合了书的所有优点和积木的优点。在紧要关头，它可以用作棍棒或作为射弹投掷（它还包含有关战斗策略的有用信息，可以帮助您将其武器化）。如果你是一位在酒吧读书的女性"
+    },
+    {
+      "title": "There’s More to Resilience Than Bouncing Back From Hardship",
+      "link": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
+      "date": "2026-12-04 12:48:00+00:00",
+      "summary": "Resilience can sound empowering. Yet it can also become a responsibility, a socially imposed burden that people are expected to demonstrate when they are ill, aging, or struggling. We are often told to be resilient. Mental health guidance , the media , and even governments encourage us to become more resilient, as though resilience is something that we can build up and draw upon when life becomes difficult. But resilience is not a superpower possessed by a fortunate few , nor simply a predetermined psychological resource that people carry with them. Rather, it is constituted through the relationships, routines, past experiences, and opportunities to adapt. We don’t do it alone. This matters because social conditions can make adapting to adversity easier or harder. Secure work, supportive relationships, accessible health care, and financial resources can make it easier to to cope. Insecurity, isolation, poor health, and limited alternatives can constrain our capacity to adapt. In our research , we followed people aged over 50 living with long COVID through three interviews conducted over 18 months. Their accounts take us beyond the popular idea of resilience as “ bouncing back .” In",
+      "source": "Greater Good",
+      "kind": "学术研究",
+      "topics": [
+        "人生与个人成长"
+      ],
+      "primary": "人生与个人成长",
+      "score": 3.87,
+      "scores": {
+        "resonance": 4.0,
+        "insight": 5.0,
+        "spread": 2.1
+      },
+      "age_days": 24.4,
+      "raw_score": 7.5,
+      "zh_title": "韧性不仅仅是从困难中恢复过来",
+      "zh_summary": "韧性听起来让人充满力量。然而，它也可能成为一种责任，一种社会强加的负担，人们在生病、衰老或挣扎时应该表现出这种负担。我们经常被告知要保持韧性。心理健康指导、媒体、甚至政府都鼓励我们变得更有韧性，就好像当生活变得困难时，我们可以建立和利用韧性一样。但韧性并不是少数幸运者所拥有的超能力，也不是人们随身携带的一种预先确定的心理资源。相反，它是通过关系构成的。"
+    },
+    {
+      "title": "Finding Your Way Back to One Another While Raising Teenagers",
+      "link": "https://www.psychologytoday.com/us/blog/love-revised/202612/finding-your-way-back-to-one-another-while-raising-teenagers",
+      "date": "2026-12-28 19:31:00+00:00",
+      "summary": "What do you do when life feels full but your marriage feels empty? Learn how to shift your relational dynamic amid the demands of raising teens to cultivate a more profound love.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "topics": [
+        "女性成长与现实生活"
+      ],
+      "primary": "女性成长与现实生活",
+      "score": 3.67,
+      "scores": {
+        "resonance": 5.5,
+        "insight": 1.0,
+        "spread": 4.5
+      },
+      "age_days": 0.1,
+      "raw_score": 2.0,
+      "zh_title": "在养育青少年子女的过程中重拾夫妻间的亲密关系",
+      "zh_summary": "当你的生活很充实，但你的婚姻却很空虚时，你会怎么做？了解如何在抚养青少年的需求中改变您的关系动态，以培养更深厚的爱。"
+    },
+    {
+      "title": "Moving Beyond Family Estrangement",
+      "link": "https://www.psychologytoday.com/us/blog/the-secular-mystic-path/202612/moving-beyond-family-estrangement",
+      "date": "2026-12-28 16:39:40+00:00",
+      "summary": "Family estrangement need not be necessary. Families can take concrete steps to understand love as supporting both a loving connection to the self and to others.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "topics": [
+        "女性成长与现实生活"
+      ],
+      "primary": "女性成长与现实生活",
+      "score": 3.67,
+      "scores": {
+        "resonance": 5.5,
+        "insight": 1.0,
+        "spread": 4.5
+      },
+      "age_days": 0.2,
+      "raw_score": 5.0,
+      "zh_title": "超越家庭疏远",
+      "zh_summary": "家庭疏远不一定是必要的。家庭可以采取具体步骤将爱理解为支持与自我和他人的爱的联系。"
+    },
+    {
+      "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
+      "link": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
+      "date": "2026-12-03 17:57:34+00:00",
+      "summary": "Many Jews will commemorate the holidays with extended family or friends (81%), donate to those in need (67%) or watch holiday movies (49%).",
+      "source": "Pew Research",
+      "kind": "调查数据",
+      "topics": [
+        "女性成长与现实生活"
+      ],
+      "primary": "女性成长与现实生活",
+      "score": 3.67,
+      "scores": {
+        "resonance": 4.0,
+        "insight": 4.5,
+        "spread": 2.0
+      },
+      "age_days": 25.2,
+      "raw_score": 2.8,
+      "zh_title": "犹太人如何庆祝节日？光明节的马铃薯饼，圣诞节的中餐",
+      "zh_summary": "许多犹太人会与家人或朋友一起庆祝节日（81%）、向有需要的人捐款（67%）或观看节日电影（49%）。"
+    },
+    {
+      "title": "Did Agatha Christie have a fugue state? A neuropsychiatrist examines her 11 missing days in 1926",
+      "link": "https://theconversation.com/did-agatha-christie-have-a-fugue-state-a-neuropsychiatrist-examines-her-11-missing-days-in-1926-297452",
+      "date": "2026-12-01 13:43:52+00:00",
+      "summary": "One hundred years ago, on December 3, 1926, Agatha Christie disappeared. Her car was found at the bottom of a steep slope in Surrey, poised on the edge of a chalk pit, her fur coat and driving licence on the back seat. For 11 days the novelist’s whereabouts were unknown until she was discovered in a Harrogate hotel, registered as Mrs Teresa Neele. Christie’s husband and doctors made public statements that she had lost her memory . The episode has long prompted debate: had she experienced a rare psychiatric condition, known as a “fugue state”, or was her disappearance a deliberate strategy to spite and humiliate her adulterous husband, Archie? Fugue is a sudden loss of autobiographical memory and personal identity . People may forget who they are and wander, sometimes ending up far from home. The amnesia usually lasts a few hours, days or weeks. When it ends, people often cannot remember what happened during the episode, although they may recover a few vague fragments of memory. Christie gave only one public account of what had happened, in an interview with the Daily Mail two years later. She described leaving home that night in a state of extreme distress, intending to do somethin",
+      "source": "The Conversation",
+      "kind": "学术研究",
+      "topics": [
+        "人生与个人成长"
+      ],
+      "primary": "人生与个人成长",
+      "score": 3.52,
+      "scores": {
+        "resonance": 3.5,
+        "insight": 3.0,
+        "spread": 4.3
+      },
+      "age_days": 27.3,
+      "raw_score": 2.5,
+      "zh_title": "阿加莎克里斯蒂有神游状态吗？ 1926 年，一名神经精神病学家检查了她失踪的 11 天",
+      "zh_summary": "一百年前的1926年12月3日，阿加莎·克里斯蒂失踪了。她的车被发现在萨里一个陡坡的底部，停在一个粉笔坑的边缘，她的毛皮大衣和驾驶执照放在后座上。在接下来的 11 天里，这位小说家的行踪一直无人知晓，直到她在哈罗盖特的一家酒店被发现，登记的身份是特蕾莎·尼尔夫人。克里斯蒂的丈夫和医生公开声明她失去了记忆。这一事件长期以来引发了争论：她是否经历了一种罕见的精神疾病，即所谓的“神游状态”，或者她的失踪是否是一种故意的策略？"
+    },
+    {
+      "title": "Lessons in Realistic Optimism From Young Activists",
+      "link": "https://greatergood.berkeley.edu/article/item/lessons_in_realistic_optimism_from_young_activists",
+      "date": "2026-12-28 12:12:00+00:00",
+      "summary": "At a time when many people are worried about the future of U.S. democracy, the environment, social justice, and the well-being of younger generations, hope may seem increasingly difficult to sustain. Yet there is an important source of hope that deserves more attention: the young people who commit themselves to making the world a better place. My recent conversations with activists aged 18 to 24 reveal that many young people are not waiting for adults to solve the world’s problems. For these activists, hope is more than the belief that something good will happen. Instead, realistic optimism is the cornerstone to a critical form of hope. This dynamic vision of the future compels young activists to confront systemic problems while taking collective action to build a better world. Critical hope is informed and inspired by a historical perspective on the systemic conditions that need to be addressed. Activists with critical hope envision a more equitable society, challenge the status quo, and build alliances to bring about social change that will enable people—including future generations—to flourish. In short, their hope is grounded in two overarching principles: environmental sustain",
+      "source": "Greater Good",
+      "kind": "学术研究",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "primary": "心理学哲学与认知",
+      "score": 3.36,
+      "scores": {
+        "resonance": 3.0,
+        "insight": 3.0,
+        "spread": 4.5
+      },
+      "age_days": 0.4,
+      "raw_score": 3.5,
+      "zh_title": "年轻活动人士的现实乐观主义教训",
+      "zh_summary": "当许多人担心美国民主、环境、社会正义和年轻一代福祉的未来时，希望似乎越来越难以维持。然而，有一个重要的希望源泉值得更多关注：致力于让世界变得更美好的年轻人。我最近与 18 至 24 岁的活动人士的对话表明，许多年轻人并不等待成年人来解决世界问题。对于这些积极分子来说，希望不仅仅是相信好事会发生。相反，现实的乐观主义是"
+    },
+    {
+      "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
+      "link": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
+      "date": "2026-12-03 22:19:34+00:00",
+      "summary": "When I was studying Japanese at a university in China in the early 2000s, one of my teachers was a retired Japanese language teacher from Nagasaki, in his seventies. I will never forget how he stood before the class, holding up photos of atomic bomb victims, tears welling in his eyes. As Chinese, we were shocked and deeply saddened by the pain and loss caused by the atomic bomb. On August 6 1945, the first atomic bomb in human history was dropped on Hiroshima, followed three days later by a second atomic bomb on Nagasaki. By the end of 1945, around 150,000 to 246,000 people died, while tens of thousands of hibakusha (atomic bomb survivors) continued to suffer from radiation-related illnesses and social discrimination. My teacher’s message was earnest: he wanted his Chinese students to know what had happened in Hiroshima and Nagasaki – and ultimately, to look beyond historical animosities and work together for world peace. Review: Hiroshima 8:15: The Lost Memoir by Kiyoshi Tanimoto (Ebury Press) Those memories returned to me while reading Hiroshima 8:15: The Lost Memoir , by Kiyoshi Tanimoto (1909–1986), a Hiroshima survivor described as a “rescuing angel” for his tremendous efforts",
+      "source": "The Conversation",
+      "kind": "学术研究",
+      "topics": [
+        "生活方式与精神生活"
+      ],
+      "primary": "生活方式与精神生活",
+      "score": 3.26,
+      "scores": {
+        "resonance": 2.7,
+        "insight": 3.0,
+        "spread": 4.5
+      },
+      "age_days": 25.0,
+      "raw_score": 2.5,
+      "zh_title": "“一道尖锐的闪光”：一名广岛幸存者遗失的回忆录生动地回忆了这次爆炸",
+      "zh_summary": "2000年代初，当我在中国的一所大学学习日语时，我的一位老师是一位来自长崎的70多岁的退休日语老师。我永远不会忘记他站在全班同学面前，举着原子弹受害者的照片，眼里噙着泪水。作为中国人，我们对原子弹造成的痛苦和损失感到震惊和悲痛。 1945 年 8 月 6 日，人类历史上第一颗原子弹在广岛投下，三天后，第二颗原子弹又投在长崎。到 1945 年底，约有 150,000 至 246,000 人死亡，数十人死亡。"
+    },
+    {
+      "title": "The $1,915 Hair Appointment",
+      "link": "https://www.theatlantic.com/ideas/2026/12/hair-salon-black-women-styling-cost/689920/?utm_source=feed",
+      "date": "2026-12-27 13:00:00+00:00",
+      "summary": "W hen I was in my 20s , I spent every other Saturday at a hair salon in Harlem, waiting my turn for a wash, conditioning, and blowout as the clock changed from morning to afternoon. Like many Black women, I’ve never been able to do my own hair, but making sure it looks good is an important part of my identity. I’d sooner skip lunch than skip my appointment. And sometimes, I did have to skip lunch: Getting my hair done in 2010 cost $40 to $60, but even that was a stretch for my unpredictable freelance checks. Every year, I pay more and more. Last fall, I booked an appointment at a salon near my apartment in Maryland for a braid removal, wash, color correction, trim, and extensions. I was happy with how my hair looked, but when I got the bill, I was shocked: It came to $765, not including tip. This wasn’t a particularly fancy salon. I chalked up the cost to the number of services I needed, but lately even just the regular wash, dry, and color rinse to maintain my hair comes to $300 a month—more than I pay for parking. Beauty salons hold a special place in Black cultural history. For much of the 20th century, they were the only enterprises that were “Black women through and through—fr",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "topics": [
+        "女性成长与现实生活",
+        "人生与个人成长",
+        "生活方式与精神生活"
+      ],
+      "primary": "女性成长与现实生活",
+      "score": 3.84,
+      "scores": {
+        "resonance": 4.0,
+        "insight": 1.5,
+        "spread": 6.9
+      },
+      "age_days": 1.4,
+      "raw_score": 5.8,
+      "zh_title": "1,915 美元的头发预约",
+      "zh_summary": "当我 20 多岁的时候，我每隔一个周六都会在哈莱姆区的一家美发沙龙里，随着时钟从早上到下午的变化，等待轮到我洗头、调理和吹发。像许多黑人女性一样，我从来无法自己做头发，但确保它看起来不错是我身份的重要组成部分。我宁愿不吃午餐，也不愿不去约会。有时，我确实不得不不吃午饭：2010 年做头发要花 40 到 60 美元，但即便如此，对于我不可预测的自由职业支票来说，这还是一个负担。年复一年，我付出的代价越来越多。去年秋天，我在我家附近的一家沙龙预约了"
+    }
+  ],
+  "picks5": [
+    {
+      "title": "The Secret to a Good Jane Austen Adaptation",
+      "link": "https://www.theatlantic.com/culture/2026/12/jane-austen-pride-prejudice-netflix-adaptation/689928/?utm_source=feed",
+      "date": "2026-12-27 13:20:00+00:00",
+      "summary": "With regard to Jane Austen, I’m aligned with Martin Amis, who described the project of adapting her books as “one of artistic midwifery—to get the thing out of the page and onto the screen in as undamaged a state as possible.” The dialogue, as it exists, is fairly perfect. The characters manage themselves. The nation of England will never run out of historically preserved old piles and improbably sunny fields to serve as backdrops. Understandably, directors and writers love to tinker with emotional embellishments—Mr. Darcy’s flexed fingers in the 2005 Pride and Prejudice , for example, or Elinor’s hysterically happy tears at the end of 1995’s Sense and Sensibility —but in general, there simply isn’t that much to do. Dolly Alderton’s six-episode Pride and Prejudice , released earlier this month on Netflix, acknowledges all of this, and then stirs things up anyway, sometimes lovingly and sometimes with cheery incoherence. Bits of it I loved—Longbourn, hungover Mrs. Bennet, the Gardeners’ World –style interstitials of leaves and flowers—while other snippets felt less akin to Jane Austen than Judy Blume. Would young women in 1800s England take pillows onto the roof to talk about boys? ",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "topics": [
+        "女性成长与现实生活",
+        "生活方式与精神生活"
+      ],
+      "primary": "女性成长与现实生活",
+      "score": 5.22,
+      "scores": {
+        "resonance": 5.5,
+        "insight": 3.0,
+        "spread": 7.9
+      },
+      "age_days": 1.4,
+      "raw_score": 3.8,
+      "zh_title": "简·奥斯汀改编作品的秘诀",
+      "zh_summary": "关于简·奥斯汀，我同意马丁·艾米斯的观点，他将改编她的书的项目描述为“艺术助产士——让事物以尽可能完好无损的状态从书页中转移到屏幕上。”就目前而言，对话是相当完美的。角色们自我管理。英国永远不会用完历史上保存完好的老堆和令人难以置信的阳光明媚的田野作为背景。可以理解的是，导演和编剧喜欢修补情感修饰——先生。例如，2005 年《傲慢与偏见》中达西弯曲的手指，或艾琳"
+    },
+    {
+      "title": "There’s More to Resilience Than Bouncing Back From Hardship",
+      "link": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
+      "date": "2026-12-04 12:48:00+00:00",
+      "summary": "Resilience can sound empowering. Yet it can also become a responsibility, a socially imposed burden that people are expected to demonstrate when they are ill, aging, or struggling. We are often told to be resilient. Mental health guidance , the media , and even governments encourage us to become more resilient, as though resilience is something that we can build up and draw upon when life becomes difficult. But resilience is not a superpower possessed by a fortunate few , nor simply a predetermined psychological resource that people carry with them. Rather, it is constituted through the relationships, routines, past experiences, and opportunities to adapt. We don’t do it alone. This matters because social conditions can make adapting to adversity easier or harder. Secure work, supportive relationships, accessible health care, and financial resources can make it easier to to cope. Insecurity, isolation, poor health, and limited alternatives can constrain our capacity to adapt. In our research , we followed people aged over 50 living with long COVID through three interviews conducted over 18 months. Their accounts take us beyond the popular idea of resilience as “ bouncing back .” In",
+      "source": "Greater Good",
+      "kind": "学术研究",
+      "topics": [
+        "人生与个人成长"
+      ],
+      "primary": "人生与个人成长",
+      "score": 3.87,
+      "scores": {
+        "resonance": 4.0,
+        "insight": 5.0,
+        "spread": 2.1
+      },
+      "age_days": 24.4,
+      "raw_score": 7.5,
+      "zh_title": "韧性不仅仅是从困难中恢复过来",
+      "zh_summary": "韧性听起来让人充满力量。然而，它也可能成为一种责任，一种社会强加的负担，人们在生病、衰老或挣扎时应该表现出这种负担。我们经常被告知要保持韧性。心理健康指导、媒体、甚至政府都鼓励我们变得更有韧性，就好像当生活变得困难时，我们可以建立和利用韧性一样。但韧性并不是少数幸运者所拥有的超能力，也不是人们随身携带的一种预先确定的心理资源。相反，它是通过关系构成的。"
+    },
+    {
+      "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
+      "link": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
+      "date": "2026-12-03 22:19:34+00:00",
+      "summary": "When I was studying Japanese at a university in China in the early 2000s, one of my teachers was a retired Japanese language teacher from Nagasaki, in his seventies. I will never forget how he stood before the class, holding up photos of atomic bomb victims, tears welling in his eyes. As Chinese, we were shocked and deeply saddened by the pain and loss caused by the atomic bomb. On August 6 1945, the first atomic bomb in human history was dropped on Hiroshima, followed three days later by a second atomic bomb on Nagasaki. By the end of 1945, around 150,000 to 246,000 people died, while tens of thousands of hibakusha (atomic bomb survivors) continued to suffer from radiation-related illnesses and social discrimination. My teacher’s message was earnest: he wanted his Chinese students to know what had happened in Hiroshima and Nagasaki – and ultimately, to look beyond historical animosities and work together for world peace. Review: Hiroshima 8:15: The Lost Memoir by Kiyoshi Tanimoto (Ebury Press) Those memories returned to me while reading Hiroshima 8:15: The Lost Memoir , by Kiyoshi Tanimoto (1909–1986), a Hiroshima survivor described as a “rescuing angel” for his tremendous efforts",
+      "source": "The Conversation",
+      "kind": "学术研究",
+      "topics": [
+        "生活方式与精神生活"
+      ],
+      "primary": "生活方式与精神生活",
+      "score": 3.26,
+      "scores": {
+        "resonance": 2.7,
+        "insight": 3.0,
+        "spread": 4.5
+      },
+      "age_days": 25.0,
+      "raw_score": 2.5,
+      "zh_title": "“一道尖锐的闪光”：一名广岛幸存者遗失的回忆录生动地回忆了这次爆炸",
+      "zh_summary": "2000年代初，当我在中国的一所大学学习日语时，我的一位老师是一位来自长崎的70多岁的退休日语老师。我永远不会忘记他站在全班同学面前，举着原子弹受害者的照片，眼里噙着泪水。作为中国人，我们对原子弹造成的痛苦和损失感到震惊和悲痛。 1945 年 8 月 6 日，人类历史上第一颗原子弹在广岛投下，三天后，第二颗原子弹又投在长崎。到 1945 年底，约有 150,000 至 246,000 人死亡，数十人死亡。"
+    },
+    {
+      "title": "The Arrival Trap",
+      "link": "https://www.psychologytoday.com/us/blog/the-other-side-of-the-white-coat/202612/the-arrival-trap",
+      "date": "2026-12-28 16:53:46+00:00",
+      "summary": "I thought becoming a doctor would finally make me happy. Here is why it didn't, and the lessons I have learned about where happiness is actually found.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "primary": "心理学哲学与认知",
+      "score": 3.04,
+      "scores": {
+        "resonance": 3.0,
+        "insight": 1.0,
+        "spread": 6.0
+      },
+      "age_days": 0.2,
+      "raw_score": 2.0,
+      "zh_title": "到达陷阱",
+      "zh_summary": "我以为成为一名医生最终会让我快乐。这就是为什么没有实现的原因，以及我学到的关于真正找到幸福的教训。"
+    },
+    {
+      "title": "The Hottest Book to Carry Around in 2027",
+      "link": "https://www.theatlantic.com/newsletters/2026/12/must-read-book-2027-memoirs-ulysses-grant/689957/?utm_source=feed",
+      "date": "2026-12-28 22:00:00+00:00",
+      "summary": "Do you need to get anyone a gift for any reason whatsoever? Your mother, your husband, your landlord, a passing acquaintance, an enemy, yourself? Consider The Personal Memoirs of Ulysses S. Grant . It is guaranteed to delight. First, it is a sturdy book, with heft to it, even if you get it in paperback, as I did. This means that it combines all the benefits of a book with the benefits of a brick. In a pinch, it can be used as a bludgeon or hurled as a projectile (it also contains useful information about battle tactics, which can help you in weaponizing it). If you are a woman reading in a bar or on the subway, and the fact that you are reading The Personal Memoirs of Ulysses S. Grant attracts the attention of, say, a man who wants to engage you in conversation, robbing you of precious minutes that could be spent reading about the Battle of Cerro Gordo, you can brandish the book menacingly in a way that you simply cannot do with The Sun Also Rises . Also, Ernest Hemingway wishes he could write like Ulysses S. Grant. Gertrude Stein (whose approval Hemingway sought) liked the former president’s book so much that she said, “I cannot think of Ulysses Simpson Grant without tears.” Anyon",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "topics": [
+        "生活方式与精神生活",
+        "女性成长与现实生活",
+        "心理学哲学与认知"
+      ],
+      "primary": "生活方式与精神生活",
+      "score": 3.98,
+      "scores": {
+        "resonance": 5.2,
+        "insight": 1.5,
+        "spread": 5.5
+      },
+      "age_days": 0.0,
+      "raw_score": 7.8,
+      "zh_title": "2027 年最热门的随身携带书籍",
+      "zh_summary": "您是否需要出于任何原因给别人送礼物？你的母亲，你的丈夫，你的房东，一个熟人，一个敌人，还是你自己？考虑一下尤利西斯·S·格兰特的个人回忆录。保证让您满意。首先，它是一本坚固的书，有分量，即使你像我一样是平装本。这意味着它结合了书的所有优点和积木的优点。在紧要关头，它可以用作棍棒或作为射弹投掷（它还包含有关战斗策略的有用信息，可以帮助您将其武器化）。如果你是一位在酒吧读书的女性"
+    }
+  ]
+}
