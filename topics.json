@@ -1,68 +1,103 @@
 {
-  "version": 5,
-  "note": "五个统一领域，一条管线。kw 为英文关键词，用于把每条信息归到最匹配的一个主领域；关键词只做归类与过滤，不参与打分，评分由大模型按五维口径判断。",
+  "version": 6,
+  "note": "六个方向，一条管线。high 为高信号词，命中即视为相关；weak 为弱通用词，单独命中不足以归类，必须同时有 high 命中。关键词只做归类与过滤，不参与五维评分；评分由大模型/人工按五维口径判断。",
   "topics": [
     {
-      "topic": "人生与个人成长",
-      "kw": [
-        "midlife", "middle age", "middle-aged", "second act", "reinvent",
-        "career change", "career pivot", "career transition", "identity",
-        "purpose", "meaning", "regret", "uncertainty", "resilience",
-        "transition", "starting over", "empty nest", "retirement",
-        "personal growth", "self-worth", "self-esteem", "loss", "grief",
-        "personal possibility", "longevity of mind", "reinventing", "coming back",
-        "working life", "burnout", "midlife crisis", "self"
+      "topic": "中年生活与人生转变",
+      "high": [
+        "midlife", "middle age", "middle-aged", "menopause", "empty nest",
+        "retirement", "career change", "career pivot", "career transition",
+        "unemployment", "laid off", "redundancy", "re-employment", "reinvent",
+        "second act", "second career", "starting over", "identity", "self-worth",
+        "self-esteem", "regret", "uncertainty", "life transition", "aging",
+        "older adults", "sandwich generation", "caregiving", "aging parents",
+        "widow", "bereavement", "grief", "grieving", "career loss",
+        "career grief", "life purpose", "personal growth",
+        "burnout", "midlife crisis", "workforce age", "later life", "loss",
+        "physical activity", "exercise", "walking", "running", "strength training",
+        "muscle mass", "sleep", "body composition", "longevity", "lifespan", "steps"
+      ],
+      "weak": [
+        "loss", "change", "choice", "meaning", "transition", "life", "rest"
       ]
     },
     {
-      "topic": "女性成长与现实生活",
-      "kw": [
-        "women", "woman", "female", "mother", "daughter", "caregiver",
-        "caregiving", "sandwich generation", "divorce", "marriage",
-        "friendship", "friends", "family", "independence", "financial independence",
-        "household", "gender", "working mother", "aging parents", "menopause",
-        "women's role", "women's health", "intergenerational", "partner",
-        "relationships", "kinship", "care work", "girl"
+      "topic": "心理学与行为研究",
+      "high": [
+        "psychology", "psychological", "behavior", "behavioral", "cognition",
+        "cognitive", "attention", "memory", "focus", "concentration", "bias",
+        "emotion", "emotional", "regulation", "stress", "loneliness", "wellbeing",
+        "well-being", "happiness", "habit", "decision", "decision-making",
+        "attachment", "self-compassion", "compassion", "shame", "guilt", "fear",
+        "anxiety", "depression", "mood", "resilience", "mindset", "motivation",
+        "perception", "social comparison", "self-awareness", "empathy",
+        "mindfulness", "meditation", "stoicism", "anger", "catharsis", "belonging",
+        "procrastination", "willpower", "self-control", "gratitude", "forgiveness",
+        "relationship", "relationships", "psychotherapy", "trauma",
+        "belong", "attached", "happier", "happiest", "ritual", "connection",
+        "intimacy", "closeness", "vulnerability", "trust", "solitude", "attachment",
+        "teenager", "teenagers", "raising", "parenting", "estrangement",
+        "family conflict"
+      ],
+      "weak": [
+        "mind", "thought", "emotion", "behavior", "feeling"
       ]
     },
     {
-      "topic": "运动、身体与健康新知",
-      "kw": [
-        "exercise", "physical activity", "strength training", "resistance training",
-        "weight training", "walking", "running", "brisk walking", "hiking",
-        "swimming", "cycling", "cardio", "aerobic", "endurance", "muscle",
-        "muscular", "recovery", "overtraining", "injury", "balance", "flexibility",
-        "stretch", "steps", "nutrition", "diet", "weight loss", "body fat",
-        "protein", "fasting", "intermittent fasting", "gut microbiome",
-        "metabolism", "muscle mass", "body composition", "bone density",
-        "sarcopenia", "sleep", "circadian", "cortisol", "resting heart rate",
-        "hrv", "sedentary", "longevity", "lifespan", "mobility"
+      "topic": "女性与现实生活",
+      "high": [
+        "women", "woman", "female", "gender", "mother", "daughter", "wife",
+        "working mother", "working women", "women's career", "women's role",
+        "women's health", "intergenerational", "kinship", "female leadership",
+        "gender gap", "work-family", "work-life", "women's economic",
+        "daughter-in-law", "mother-in-law", "women's choices",
+        "divorce", "marriage", "friendship", "care work", "family estrangement"
+      ],
+      "weak": [
+        "family", "partner", "household", "relationships", "independence"
       ]
     },
     {
-      "topic": "阅读、心理学与哲学",
-      "kw": [
-        "psychology", "philosophy", "happiness", "wellbeing", "well-being",
-        "emotion", "cognition", "bias", "attention", "stoicism", "free will",
-        "time perception", "mortality", "acceptance", "compassion",
-        "self-compassion", "habit", "motivation", "mindfulness", "meditation",
-        "reading", "books", "literature", "history", "sociology", "behavior",
-        "anxiety", "fear", "shame", "guilt", "hope", "joy", "loneliness",
-        "wisdom", "grief", "meaning"
+      "topic": "社会变化与消费观察",
+      "high": [
+        "demographics", "population", "aging society", "employment", "labor market",
+        "gig economy", "remote work", "inequality", "social trust", "public opinion",
+        "generational", "generation", "cost of living", "consumption", "consumer",
+        "lifestyle", "family structure", "parenting", "childhood", "marriage trend",
+        "fertility", "social media", "community", "urban", "workforce",
+        "retirement age", "work trend", "consumer behavior", "housing", "care work",
+        "digital consumption", "workplace", "job market", "unemployment", "social trend"
+      ],
+      "weak": [
+        "society", "culture", "economy", "consumer", "career"
       ]
     },
     {
-      "topic": "社会变化与生活观察",
-      "kw": [
-        "loneliness", "social isolation", "consumption", "lifestyle",
-        "demographics", "population", "aging society", "employment",
-        "retirement age", "inequality", "social media", "community",
-        "generational", "work-life", "gig economy", "cost of living",
-        "urban", "public opinion", "social trust", "work trend",
-        "family structure", "technology impact", "culture trend",
-        "relationship", "marriage trend", "childhood", "parenting",
-        "remote work", "career", "economy", "consumer", "society",
-        "culture trend"
+      "topic": "文化、阅读与思想",
+      "high": [
+        "book", "books", "literature", "reading", "novel", "philosophy",
+        "philosopher", "history", "art", "memoir", "essay", "writer", "poetry",
+        "meaning of life", "mortality", "time", "memory", "free will", "wisdom",
+        "moral", "ethics", "biography", "literary", "fiction", "author",
+        "cultural commentary", "book review", "culture", "belief", "stoic"
+      ],
+      "weak": [
+        "thought", "mind", "wisdom", "belief", "beliefs"
+      ]
+    },
+    {
+      "topic": "科技与信息时代",
+      "high": [
+        "artificial intelligence", "ai", "algorithm", "algorithmic", "recommendation",
+        "information overload", "information age", "digital", "misinformation",
+        "filter bubble", "attention economy", "screen time", "online", "automation",
+        "machine learning", "generative", "internet", "information diet",
+        "smartphone", "platform", "tech addiction", "social platform", "digital life",
+        "information source", "cyber", "virtual", "automated",
+        "ai agent", "ai agents", "generative ai"
+      ],
+      "weak": [
+        "technology", "digital", "online", "tech"
       ]
     }
   ]

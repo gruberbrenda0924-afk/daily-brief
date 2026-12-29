@@ -5,7 +5,7 @@
     "parser": "rss",
     "kind": "文化评论",
     "lang": "en",
-    "note": "哲学、心理学长文，观点密度高；学者/作者评论，归文化评论，引用前区分作者观点与事实"
+    "note": "哲学、心理、人生议题长文；学者/作者评论，归文化评论或心理，引用前区分作者观点与事实"
   },
   {
     "name": "Psyche",
@@ -13,7 +13,7 @@
     "parser": "rss",
     "kind": "文化评论",
     "lang": "en",
-    "note": "Aeon 姊妹站，心理学概念与自我调节；作者观点为主，需核实研究出处"
+    "note": "心理学概念与自我调节；作者观点为主，需核实研究出处，区分相关与因果"
   },
   {
     "name": "Nautilus",
@@ -21,7 +21,7 @@
     "parser": "rss",
     "kind": "深度报道",
     "lang": "en",
-    "note": "科学与人性交界；媒体报道，结论需回溯原始研究"
+    "note": "科学与人性交界；硬科学/生态类由过滤词剔除，结论需回溯原始研究"
   },
   {
     "name": "Farnam Street",
@@ -29,7 +29,7 @@
     "parser": "rss",
     "kind": "个人随笔",
     "lang": "en",
-    "note": "判断力、决策、长期主义；个人观点，适合讲中年以后怎么想事"
+    "note": "判断力、决策、长期主义；播客/访谈剧集由格式过滤剔除，只留非虚构随笔"
   },
   {
     "name": "The Conversation",
@@ -45,7 +45,7 @@
     "parser": "rss",
     "kind": "研究解读",
     "lang": "en",
-    "note": "伯克利幸福科学中心，幸福、共情、意义感；解读类，需核对引用的研究"
+    "note": "伯克利幸福科学中心；解读类，需核对引用的研究；日历/推广页由格式过滤剔除"
   },
   {
     "name": "APS",
@@ -53,7 +53,7 @@
     "parser": "rss",
     "kind": "研究解读",
     "lang": "en",
-    "note": "心理科学协会官方通讯；注意是协会报道，不等于论文原文"
+    "note": "心理科学协会官方通讯；协会报道不等于论文原文"
   },
   {
     "name": "Behavioral Scientist",
@@ -61,7 +61,7 @@
     "parser": "rss",
     "kind": "研究解读",
     "lang": "en",
-    "note": "行为科学长文，社会现象解释力强；学者撰稿，仍属解读与评论"
+    "note": "行为科学长文；「What It's Like to Be」职业画像系列由标题过滤剔除"
   },
   {
     "name": "Psychology Today",
@@ -86,7 +86,7 @@
     "parser": "rss",
     "kind": "专业分析",
     "lang": "en",
-    "note": "领导力、职场与转型；专业分析，相对链接靠 base 拼绝对地址"
+    "note": "职场、转型、职业身份；只取与普通人工作处境相关的，高管/融资叙事剔除"
   },
   {
     "name": "McKinsey",
@@ -102,7 +102,7 @@
     "parser": "rss",
     "kind": "调查报道",
     "lang": "en",
-    "note": "生活方式、家庭、工作、老龄化的权威调查，数据可信度相对高"
+    "note": "生活方式、家庭、工作、老龄化权威调查；通讯刊、致谢页由格式过滤剔除"
   },
   {
     "name": "BBC News",
@@ -126,7 +126,7 @@
     "parser": "rss",
     "kind": "文化评论",
     "lang": "en",
-    "note": "书评与文学阅读；适合阅读、哲学类选题"
+    "note": "书评与文学阅读；适合文化、阅读与思想类选题"
   },
   {
     "name": "Conversation Health",
@@ -134,7 +134,7 @@
     "parser": "rss",
     "kind": "研究解读",
     "lang": "en",
-    "note": "学者撰写的健康科普，带研究出处；解读类，需回溯原始研究"
+    "note": "学者撰写的健康科普；只留与普通人生活方式相关的，临床/疾病类剔除"
   },
   {
     "name": "ScienceDaily",
@@ -142,22 +142,22 @@
     "parser": "rss",
     "kind": "深度报道",
     "lang": "en",
-    "note": "科学新闻全量流，按身体/运动/营养关键词过滤；报道必须回溯原始研究"
+    "note": "科学新闻全量流；动物/生态/硬科学由过滤词剔除，报道必须回溯原始研究"
   },
   {
     "name": "PubMed",
     "parser": "eutils",
     "kind": "原始研究",
     "lang": "en",
-    "query": "(\"physical activity\" OR exercise OR walking OR running OR \"strength training\" OR \"resistance training\" OR \"weight loss\" OR \"intermittent fasting\" OR sleep OR \"muscle mass\" OR menopause OR \"bone density\" OR metabolism OR sedentary OR meditation OR mindfulness) AND human[Species] NOT (cancer OR tumor OR patient OR therapy OR treatment OR drug OR surgery OR infection OR vaccine OR virus OR pregnancy OR infant OR pediatric OR dementia OR stroke OR schizophrenia OR plant OR ecology OR molecular OR diabetes OR hypertension OR cardiovascular)",
-    "note": "原始论文库（E-utilities 官方接口）；只取人体研究，摘要用于判断研究类型与局限"
+    "query": "(\"middle aged\" OR midlife OR menopause OR women OR \"older adults\" OR aging OR wellbeing OR wellbeing OR loneliness OR resilience OR caregiving OR \"physical activity\" OR walking OR sleep OR exercise OR burnout OR retirement OR grief OR stress) AND human[Species] NOT (cancer OR tumor OR tumour OR patient OR therapy OR treatment OR drug OR surgery OR infection OR vaccine OR virus OR pregnancy OR infant OR pediatric OR dementia OR stroke OR schizophrenia OR plant OR ecology OR molecular OR diabetes OR hypertension OR cardiovascular OR animal OR mouse OR rat OR rodent OR clinical OR trial)",
+    "note": "原始论文库（E-utilities 官方接口）；只取人体研究、行为/生活方式相关，摘要判断类型与局限"
   },
   {
     "name": "Europe PMC",
     "parser": "europepmc",
     "kind": "原始研究",
     "lang": "en",
-    "query": "(midlife OR menopause OR \"older adults\" OR aging OR resilience OR wellbeing OR loneliness OR \"work-life\" OR caregiving OR \"physical activity\" OR walking OR sleep OR \"muscle mass\") AND (human OR \"human study\")",
+    "query": "(midlife OR menopause OR women OR \"older adults\" OR aging OR wellbeing OR loneliness OR resilience OR caregiving OR \"physical activity\" OR walking OR sleep OR exercise OR burnout OR retirement OR grief) AND (human OR \"human study\")",
     "note": "开放学术元数据与摘要；覆盖 PubMed 与 PMC，默认取摘要，全文开放状态以 inPMC/isOpenAccess 为准"
   },
   {
@@ -165,7 +165,7 @@
     "parser": "crossref",
     "kind": "原始研究",
     "lang": "en",
-    "query": "midlife wellbeing women career resilience loneliness sleep exercise aging",
-    "note": "文献元数据接口；常无摘要，默认标记「仅获取部分内容」，只能看题录与作者年份，不可据此高置信度推荐"
+    "query": "midlife wellbeing women career resilience loneliness sleep exercise aging burnout",
+    "note": "文献元数据接口；常无摘要，默认标记「仅获取部分内容」，只留题录参考，不可作为候选推荐"
   }
 ]
