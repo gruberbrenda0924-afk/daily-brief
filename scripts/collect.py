@@ -1,24 +1,17 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 '''
-「观自在の闲里拾趣」每日选题采集器（统一管线）
+「观自在の闲里拾趣」每日选题采集器（精修管线）
 
-一条管线，五个领域：人生与个人成长 / 女性成长与现实生活 / 运动身体与健康新知 /
-阅读心理学与哲学 / 社会变化与生活观察。
+一条管线，六个方向：中年生活与人生转变 / 心理学与行为研究 / 女性与现实生活 /
+社会变化与消费观察 / 文化阅读与思想 / 科技与信息时代。
 
 分工：
-  - 脚本负责：抓取、去重、来源与类型识别、正文/摘要提取、领域归类、时效分层、
-    基础信息整理；不做词频打分，不自动把文章转成视频。
+  - 脚本负责：抓取、去重、来源与类型识别、正文/摘要提取、方向归类、时效分层、
+    相关性门槛与基础质量信号；不做五维语义打分，不自动把文章转成视频。
   - 大模型/人工负责：五维评分、评分理由、可信度评定、优先推荐选题。
 
-五维评分（满分 10，权重）：受众共鸣 25 / 认知价值 25 / 账号契合度 25 /
-个人表达空间 15 / 传播潜力 10。
-
-产物：
-  digests/YYYY-MM-DD.md        统一日报（五部分）
-  digests/YYYY-MM-DD.json      结构化数据
-  state/seen.json              已推荐链接，避免重复
-  state/translations.json      翻译缓存
+五维评分（满分 10，权重）：共鸣 25 / 认知 25 / 契合 25 / 表达空间 15 / 传播 10。
 '''
 
 import argparse
@@ -43,46 +36,138 @@ TRANS_FILE = STATE_DIR / 'translations.json'
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/122 Safari/537.36')
 
-# ---------- 过滤词表（只做排除，不参与打分） ----------
+# ---------- 格式黑名单：元信息 / 播客 / 通讯 / 日历 / 推广 / 合集 ----------
 BAD_TITLE = re.compile(
-    r'^\s*(methodology|methods|appendix|about|data|executive summary|'
-    r'table of contents|correction|editor.s note|how we did|survey methodology)',
-    re.I)
+    r'(methodology|methods|appendix|executive summary|table of contents|'
+    r'contents|correction|editor.s note|how we did|survey methodology|'
+    r'acknowledg?e?ments|credits|affiliations|newsletter|digest|calendar|'
+    r'what it.s like to be|obituary|obit|episode|podcast|encore|series|'
+    r'member spotlight|spotlight|profile of|meet our|staff profile)', re.I)
+BAD_URL = re.compile(
+    r'/podcast(s)?/|/episode/|buzzsprout|knowledge-project|/newsletter/|'
+    r'newsletter/|/episode-', re.I)
+FORMAT_BODY = re.compile(
+    r'\{embed=|\[buzzsprout|player=\'true\'|player="true"|subscribe\s*↗|'
+    r'click here to subscribe|follow us on|happiness calendar|'
+    r'daily happiness guide|sign up for our newsletter|episode transcript', re.I)
 LISTICLE = re.compile(
     r'(our favorite|most-read|most read|most popular|best of|book list|'
-    r'books of 20|roundup|top \d+|podcast episodes|things to read|'
-    r'what we.re reading|crossword|sudoku|puzzle)', re.I)
-POLITICS = ['united nations', 'sudan', 'gaza', 'israel', 'ukraine', 'trump',
+    r'books of 20|roundup|top \d+|top (six|five|ten|seven|eight|nine|three|four|two)|'
+    r'podcast episodes|things to read|six insights|five insights|'
+    r'what we.re reading|crossword|sudoku|puzzle|hottest book|book to carry)', re.I)
+
+# ---------- 主题黑名单：时政 / 动物生态 / 临床疾病 / 金融创业 / 娱乐体育 / 工程设备 / 灾害 ----------
+POLITICS = ['united nations', 'un still fit', 'un fit for purpose',
+            'sudan', 'gaza', 'israel', 'ukraine', 'trump',
             'biden', 'election', 'parliament', 'senate', 'congress', 'nato',
             'putin', 'ceasefire', 'military', 'war in', 'white house',
-            'secretary-general', 'sanctions', 'government shutdown', 'vote']
-OFFTOPIC = ['black hole', 'gravitational wave', 'galaxy', 'universe', 'nasa',
-            'spacecraft', 'asteroid', 'quantum', 'particle', 'semiconductor',
-            'saas', 'valuation', 'ipo', 'funding round', 'cloud computing',
-            'cybersecurity', 'supply chain', 'tariff', 'crypto', 'blockchain',
-            'nfl', 'football', 'olympic', 'box office', 'celebrity', 'recipe',
-            'startup', 'enterprise software', 'marketing funnel', 'elephant',
-            'ant-plant', 'fungus-farming', 'forest', 'ecosystem', 'bird',
-            'marine', 'plant', 'bacterial', 'cancer', 'tumor', 'tumour',
-            'therapy', 'treatment', 'infection', 'virus', 'vaccine', 'pregnancy',
-            'infant', 'pediatric', 'children', 'adolescent', 'clinical',
-            'abortion', 'diabetes', 'liver', 'renal', 'kidney', 'triglyceride',
-            'cholesterol', 'hypertension', 'blood pressure', 'syndrome',
-            'biomarker', 'suicide', 'gun', 'ebola', 'malaria', 'flu',
-            'glp-1', 'semaglutide', 'ozempic', 'alzheimer', 'parkinson',
-            'plaque', 'antarctica', 'moon', 'baboon', 'fish', 'canine',
-            'tsunami', 'earthquake', 'volcano', 'hurricane', 'wildfire',
-            'flood', 'drought', 'disaster', 'catastrophe', 'amphibian',
-            'fossil', 'dinosaur', 'extinct', 'panda', 'canary', 'ant ',
-            'fungus', 'mammal', 'reptile', 'pet ', 'diplocaulus', 'prehistoric',
-            'hubble', 'telescope', 'dark matter', 'orbit', 'hip-hop', 'rap ',
-            'album', 'concert', 'actor', 'actress', 'film review', 'movie review']
+            'secretary-general', 'sanctions', 'government shutdown', 'vote',
+            'russia', 'ukraine war', 'syria', 'iran', 'israeli', 'palestinian',
+            'cuba', 'menace', 'threat to the us', 'tariff', 'president',
+            'pep band', 'marine band', 'first lady']
 
-MONTHS = {m: i for i, m in enumerate(
-    ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep',
-     'Oct', 'Nov', 'Dec'], 1)}
+OFFTOPIC = {
+    '动物/生态/硬科学': [
+        'bee', 'bees', 'colony', 'honey', 'pollinator', 'ant', 'ant-plant',
+        'fungus', 'fish', 'bird', 'panda', 'dinosaur', 'fossil', 'extinct',
+        'amphibian', 'reptile', 'mammal', 'canine', 'pet ', 'puppy', 'kitten',
+        'dog', 'dogs', 'cat', 'collie', 'breed', 'crufts', 'baboon',
+        'penguin', 'shark', 'elephant', 'wildlife', 'species', 'animal',
+        'hyena', 'hyenas',
+        'mouse', 'mice', 'rat', 'rodent', 'zebrafish', 'monkey', 'chimp',
+        'prehistoric', 'canary', 'diplocaulus', 'frog', 'snake', 'turtle',
+        'deer', 'insect', 'worm', 'coral', 'hive', 'caterpillar', 'butterfly',
+        'black hole', 'gravitational wave', 'galaxy', 'universe', 'nasa',
+        'spacecraft', 'asteroid', 'quantum', 'particle', 'semiconductor',
+        'dark matter', 'hubble', 'telescope', 'orbit', 'moon', 'antarctica',
+        'moiré', 'kondo', 'lattice', 'physics', 'forest',
+        'ecosystem', 'marine', 'plant', 'bacterial', 'fungus-farming',
+        'ant-plant', 'amphibian', 'wildfire',
+        'genome', 'draft genome', 'genome sequence', 'lactobacillus',
+        'plantibacillus', 'lactiplantibacillus', 'bacterium', 'bacteria',
+        'microbiome', 'microbial', 'cell line', 'in vitro', 'in vitro study',
+        'theorem', 'riemann', 'mathematics', 'million lines', 'benchmark',
+        'neural network', 'algorithm proof', 'plateau', 'tibetan',
+        'climate-adaptive', 'sojourning', 'rhythmanalysis', 'pastoral',
+        'adaptation ecology', 'math', 'mathematical', 'proof', 'greatest mystery',
+        'exomoon', 'exoplanet', 'orbiting', 'planets beyond', 'solar system'],
+    '临床/疾病/用药': [
+        'cancer', 'tumor', 'tumour', 'therapy', 'treatment', 'infection',
+        'virus', 'vaccine', 'pregnancy', 'infant', 'pediatric',
+        'clinical', 'abortion', 'diabetes', 'liver', 'renal',
+        'kidney', 'triglyceride', 'cholesterol', 'hypertension',
+        'blood pressure', 'syndrome', 'biomarker', 'suicide', 'gun',
+        'ebola', 'malaria', 'flu', 'glp-1', 'semaglutide', 'ozempic',
+        'alzheimer', 'parkinson', 'plaque', 'dementia', 'stroke',
+        'schizophrenia', 'patient', 'surgery', 'drug', 'heart', 'cardiac',
+        'cardiovascular', 'reverse aging', 'anti-aging', 'cardiology',
+        'cooking fuel', 'unclean', 'indoor air', 'stove', 'biomass fuel',
+        'pollution', 'lung', 'respiratory', 'spinal', 'occupational health',
+        'computer vision', 'spinal health', 'occupational injury', 'fall risk',
+        'heartbeat', 'fibrillation', 'atrial', 'heart rhythm', 'meningitis',
+        'electricity', 'health facility', 'reduces deaths', 'save lives',
+        'power supply', 'sterilisation', 'diagnostic equipment', 'mortality',
+        'developing country', 'vaccines'],
+    '金融/创业/企业叙事': [
+        'saas', 'valuation', 'ipo', 'funding round', 'startup',
+        'enterprise software', 'marketing funnel', 'equity', 'stock',
+        'investor', 'investment', 'hedge fund', 'acquisition', 'acquirer',
+        'turnaround', 'ceo', 'founder', 'venture', 'billionaire', 'market cap',
+        'crypto', 'blockchain', 'tariff', 'supply chain', 'cybersecurity',
+        'cloud computing', 'enterprise', 'private equity', 'earnings',
+        'revenue', 'opendoor', 'ackman', 'billion', 'synergy', 'm&a',
+        'merger', 'acquirers', 'shareholder', 'board', 'boardroom',
+        'activist', 'nvidia', 'buffett', 'warren', 'second-in-command',
+        'activist investor', 'board review', 'ecommerce', 'agentic',
+        'customer care', 'customer service', 'frontrunner', 'data quality',
+        'identity intelligence', 'data problem', 'customer outcome',
+        'customer experience', 'state of customer', 'telecom',
+        'telecommunications', 'market share', 'value proposition',
+        'unique advantage', 'competitors', 'escalation era',
+        'multinational', 'global market', 'emerging market', 'compete with',
+        'competitive edge', 'brand strategy', 'go-to-market',
+        'game theory', 'competitor’s next', 'anticipate your competitor',
+        'fashion', 'luxury brand', 'domestic champion', 'global challenger',
+        'fashion company', 'brand competition', 'out-invent', 'out-execute',
+        'cofounder', 'co-founder', 'entrepreneur', 'future-back',
+        'turning ideas into companies', 'moderna', 'flagship pioneering',
+        'cpg', 'consumer packaged goods', 'growth equation', 'global ceo',
+        'local brands', 'global ceo’s perspective'],
+    '娱乐/体育/影视': [
+        'nfl', 'football', 'olympic', 'box office', 'celebrity', 'actor',
+        'actress', 'film review', 'movie review', 'recipe', 'hip-hop',
+        'rap', 'album', 'concert', 'film', 'movie', 'sports', 'soccer',
+        'tennis', 'basketball', 'baseball', 'racing', 'singer', 'song',
+        'boxing', 'championship', 'soft power', 'sovereignty', 'geopolitics',
+        'ferrari', 'formula 1', 'formula one', 'team boss', 'grand prix', 'f1',
+        'hollywood', 'eastwood', 'actor, producer', 'grossed', 'legend who',
+        'film legend', 'director', 'obituary of'],
+    '工程/设备/康复器械': [
+        'mechanical cost', 'gait monitoring', 'inertial measurement',
+        'prosthetic', 'prosthetic', 'implant', 'wearable device', 'sensor',
+        'robotics', 'exoskeleton', 'rehabilitation device',
+        'transportation', 'civil aviation', 'aviation engineer'],
+    '灾害/事故': [
+        'tsunami', 'earthquake', 'volcano', 'hurricane', 'flood', 'drought',
+        'disaster', 'catastrophe', 'tornado', 'avalanche',
+        'climate change', 'climate', 'global warming', 'heatwave', 'heat wave',
+        'unprecedented heat', 'recorded history', 'heat like'],
+    '宏观宗教/地缘': [
+        'religious', 'buddhist', 'buddhism', 'church', 'denomination',
+        'scripture', 'scriptural', 'landscape globally', 'proselytize',
+        'geopolitical', 'foreign policy', 'sovereignty', 'soft power',
+        'battleship', 'warship', 'havana', 'spanish-american', 'naval',
+        'uss maine', 'naval history'],
+    '伤害/犯罪': [
+        'violence', 'perpetration', 'assault', 'murder', 'abuse', 'crime',
+        'stabbing', 'shooting', 'harassment', 'homicide', 'sexual assault',
+        'racism', 'racial', 'racist', 'racial discrimination'],
+}
 
 TOPICS = []
+
+# 正文命中即排除的硬离题类（安全/地缘/伤害/灾害）；其余为软离题类，允许标题保护
+HARD_OFFTOPIC = {'宏观宗教/地缘', '伤害/犯罪', '灾害/事故'}
 
 
 # ---------- 基础工具 ----------
@@ -112,6 +197,18 @@ def strip_html(s):
     s = re.sub(r'<(script|style)[^>]*>.*?</\1>', ' ', s, flags=re.S | re.I)
     s = re.sub(r'<[^>]+>', ' ', s)
     s = html.unescape(s)
+    return re.sub(r'\s+', ' ', s).strip()
+
+
+def clean_summary(s):
+    """去掉订阅/嵌入/播客导航等网页 boilerplate，只保留可读正文。"""
+    if not s:
+        return ''
+    s = FORMAT_BODY.sub(' ', s)
+    s = re.sub(r'\{embed="[^"]*"\}', ' ', s)
+    s = re.sub(r'\[buzzsprout[^\]]*\]', ' ', s)
+    s = re.sub(r'subscribe[^.]*\.?', ' ', s, flags=re.I)
+    s = strip_html(s)
     return re.sub(r'\s+', ' ', s).strip()
 
 
@@ -148,7 +245,7 @@ def parse_year_month(y, m, d):
 def parse_feed(raw, base_url=''):
     text = raw.decode('utf-8', 'ignore')
     text = re.sub(r'[\x00-\x08\x0b\x0c\x0e-\x1f]', '', text)
-    text = text.lstrip('\ufeff').strip()
+    text = text.lstrip('﻿').strip()
     root = ET.fromstring(text)
     items = []
     for el in root.iter():
@@ -288,39 +385,74 @@ def fetch_crossref(feed, retmax=15):
     return out
 
 
-# ---------- 归类与过滤 ----------
-def count_hits(text, kw):
-    return len(re.findall(r'\b' + re.escape(kw) + r'\b', text, re.I))
-
-
-def distinct_hits(text, kws):
-    return sum(1 for k in kws if count_hits(text, k))
+# ---------- 归类：high 信号必须至少命中 1 个 ----------
+def hits(text, kws):
+    return [k for k in kws if re.search(r'\b' + re.escape(k) + r'\b', text, re.I)]
 
 
 def classify(blob):
     scored = []
     for t in TOPICS:
-        s = sum(3 * count_hits(blob, k) for k in t['kw']) + \
-            sum(1 * count_hits(blob, k) for k in t['kw'])
-        if s > 0:
-            scored.append((t['topic'], s))
-    scored.sort(key=lambda x: -x[1])
-    return scored[0][0] if scored else None
+        high = hits(blob, t['high'])
+        weak = hits(blob, t.get('weak', []))
+        if not high:
+            continue
+        score = 3 * len(high) + len(weak)
+        scored.append((t['topic'], score, len(high)))
+    if not scored:
+        return None
+    scored.sort(key=lambda x: (-x[2], -x[1]))
+    return scored[0][0]
+
+
+def _word_hit(word, blob):
+    if ' ' in word or '-' in word:
+        return word in blob
+    variants = [word, word + 's', word + 'es', word + 'ed', word + 'ing',
+                word + 'er', word + 'ers']
+    if word.endswith('y'):
+        variants += [word[:-1] + 'ies', word[:-1] + 'ier']
+    alt = '|'.join(re.escape(v) for v in variants)
+    return re.search(r'\b(?:' + alt + r')\b', blob) is not None
+
+
+def off_topic_cats(blob):
+    return [cat for cat, words in OFFTOPIC.items()
+            if any(_word_hit(w, blob) for w in words)]
 
 
 def filter_reason(it):
-    title, body = it['title'], it['body']
+    title, body, link = it['title'], it['body'], it['link']
+    title_l = title.lower()
     blob = (title + ' ' + body).lower()
-    if BAD_TITLE.match(title):
-        return '标题为方法/附录/说明类，非选题'
+    if BAD_TITLE.search(title):
+        return '格式为元信息/合集/通讯/日历/访谈，非选题'
+    if BAD_URL.search(link):
+        return '播客/访谈剧集或通讯链接，不可直接成稿'
+    if FORMAT_BODY.search(body):
+        return '页面含订阅/嵌入/播客推广等无效内容'
     if LISTICLE.search(title):
         return '清单体/合集，不适合单条选题'
-    if any(w in blob for w in POLITICS):
+    topic = classify(blob)
+
+    def title_hit(words):
+        return any(_word_hit(w, title_l) for w in words)
+
+    # 时政：严格判定，标题/正文出现敏感词即排除（安全优先，不为放宽牺牲准确性）。
+    if any(_word_hit(w, blob) for w in POLITICS):
         return '时政敏感话题，偏离账号定位'
-    if any(w in blob for w in OFFTOPIC):
-        return '主题偏离（医疗/生态/体育/商业科技等无关内容）'
-    if classify(blob) is None:
-        return '未归入五大领域'
+    cats = off_topic_cats(blob)
+    if cats:
+        hard = [c for c in cats if c in HARD_OFFTOPIC]
+        if hard:
+            return '主题偏离（%s）' % hard[0]
+        title_cats = [c for c in cats if title_hit(OFFTOPIC[c])]
+        # 软离题类：仅当离题词出现在标题、或文章无方向信号时排除；
+        # 仅正文偶然提及、且标题归入某方向的条目保留。
+        if topic is None or title_cats:
+            return '主题偏离（%s）' % (title_cats[0] if title_cats else cats[0])
+    if topic is None:
+        return '仅弱通用词，未归入六个方向'
     return None
 
 
@@ -367,7 +499,7 @@ def translate(text, cache):
     for fn in (_tr_google, _tr_mymemory):
         try:
             zh = fn(text)
-            if zh and re.search(r'[\u4e00-\u9fff]', zh):
+            if zh and re.search(r'[一-鿿]', zh):
                 cache[key] = zh
                 return zh
         except Exception:
@@ -404,11 +536,29 @@ def fetch_source(feed):
     return parse_feed(fetch(feed['url']), base)
 
 
+STUDY_RE = re.compile(
+    r'\b(study|studies|research|researchers|participants|sample|survey|'
+    r'surveyed|cohort|experiment|analysis|analyzed|trial|interviewed)\b', re.I)
+DATA_RE = re.compile(r'\d+(?:\.\d+)?%|\b\d{2,}\b')
+
+
+def clean_author(a):
+    if not a:
+        return ''
+    a = re.sub(r'https?://\S+', '', a)
+    a = re.split(r'\s+(is the|is author|president|managing editor|author of|'
+                 'professor|founder|CEO|is the author)', a)[0]
+    return re.sub(r'\s+', ' ', strip_html(a)).strip()
+
+
 def normalize(feed, raw, now):
     it = dict(raw)
     it['source'] = feed['name']
     it['kind'] = feed['kind']
     it['lang'] = feed.get('lang', 'en')
+    it['author'] = clean_author(it.get('author', ''))
+    it['body'] = clean_summary(it.get('body', ''))
+    it['summary'] = clean_summary(it.get('summary', ''))
     blob = (it['title'] + ' ' + it['body']).strip()
     it['topic'] = classify(blob)
     if it['date']:
@@ -416,21 +566,24 @@ def normalize(feed, raw, now):
     else:
         it['age_days'] = None
     it['age_tier'] = age_tier(it['age_days'])
-    # 全文可读判定：正文足够长，且不是纯元数据
+    it['has_study'] = bool(STUDY_RE.search(it['body']))
+    it['has_data'] = bool(DATA_RE.search(it['body']))
     body_ok = len(it['body']) >= 200 and not it.get('meta_only')
     it['full_text'] = body_ok
     if not body_ok:
         it['partial'] = True
         if it.get('meta_only'):
             it['partial_note'] = '仅获取题录元数据，无摘要/正文，不可高置信度推荐'
-        elif len(it['body']) < 200:
-            it['partial_note'] = '仅获取 RSS 摘要，未读到全文，结论需核实原文'
+        elif len(it['body']) < 120:
+            it['partial_note'] = '未获取全文，仅有短摘要，结论需核实原文'
         else:
-            it['partial_note'] = '正文不完整'
+            it['partial_note'] = '正文不完整，未获取全文'
     else:
         it['partial'] = False
         it['partial_note'] = ''
     it['reason'] = filter_reason(it)
+    if it['reason'] is None and len(it['body']) < 80 and not (it['has_study'] or it['has_data']):
+        it['reason'] = '内容过短，仅有标题或导航信息，无具体内容'
     if it.get('meta_only') and it['reason'] is None:
         it['reason'] = '仅获取题录元数据，无可读摘要，不可作为候选'
     return it
@@ -447,11 +600,12 @@ def translate_targets(targets, cache):
 
 
 def select_candidates(pool, cap, per_source=2, per_topic=3):
-    # 可读全文的条目优先，其次按时间新旧；此为基础排序，不做质量打分
-    pool = sorted(pool, key=lambda x: (
-        1 if x['full_text'] else 0,
-        x['date'] or dt.datetime(1970, 1, 1, tzinfo=dt.timezone.utc)),
-        reverse=True)
+    # 基础排序：全文 > 有研究/数据 > 近期；此为相关性排序，不做五维打分
+    def rank_key(x):
+        concrete = 1 if (x['has_study'] or x['has_data']) else 0
+        return (1 if x['full_text'] else 0, concrete,
+                x['date'] or dt.datetime(1970, 1, 1, tzinfo=dt.timezone.utc))
+    pool = sorted(pool, key=rank_key, reverse=True)
     out, src_n, topic_n = [], {}, {}
     for it in pool:
         s, t = it['source'], it['topic']
@@ -474,6 +628,19 @@ def select_candidates(pool, cap, per_source=2, per_topic=3):
 
 
 # ---------- 日报渲染 ----------
+def quality_tags(it):
+    tags = []
+    if it['full_text']:
+        tags.append('已读正文')
+    else:
+        tags.append('未获取全文')
+    if it['has_study']:
+        tags.append('含研究/调查')
+    if it['has_data']:
+        tags.append('含具体数据')
+    return '、'.join(tags)
+
+
 def item_block(it, idx):
     zh = it.get('zh_title') or it['title']
     lines = ['### %d. %s' % (idx, zh), '']
@@ -482,8 +649,9 @@ def item_block(it, idx):
     meta = '- 来源：%s（%s）' % (it['source'], it['kind'])
     if it.get('author'):
         meta += '　｜　作者：%s' % it['author']
-    meta += '　｜　%s　｜　领域：%s' % (it['age_tier'], it['topic'])
+    meta += '　｜　%s　｜　方向：%s' % (it['age_tier'], it['topic'])
     lines.append(meta)
+    lines.append('- 质量信号：%s' % quality_tags(it))
     body_zh = it.get('zh_summary') or it['body']
     if body_zh:
         lines.append('- 内容概述：%s' % body_zh[:400])
@@ -502,7 +670,8 @@ def item_block(it, idx):
     return lines
 
 
-def render_digest(today, candidates, excluded, report, cache_n):
+def render_digest(today, candidates, excluded, report, cache_n, classics=None):
+    classics = classics or []
     now_utc = dt.datetime.now(dt.timezone.utc)
     L = []
     L.append('# 观自在の闲里拾趣 · 每日选题 %s' % today)
@@ -517,7 +686,6 @@ def render_digest(today, candidates, excluded, report, cache_n):
              '脚本不自动把文章转成视频。五维：共鸣 25 / 认知 25 / 契合 25 / 表达空间 15 / 传播 10。')
     L.append('')
 
-    # 一、概览
     L.append('## 一、今日信息概览')
     L.append('')
     L.append('| 来源 | 类型 | 抓取 | 有效 | 全文可读 | 状态/备注 |')
@@ -528,8 +696,7 @@ def render_digest(today, candidates, excluded, report, cache_n):
             r['name'], r['kind'], r['fetched'], r['hit'], r['full_text'], note))
     L.append('')
 
-    # 二、优质信息（按领域分组）
-    L.append('## 二、今日优质信息（候选，按领域分组）')
+    L.append('## 二、今日优质信息（候选，按方向分组）')
     L.append('')
     if not candidates:
         L.append('今天没有达到候选标准的内容，不为凑数保留条目。')
@@ -545,7 +712,6 @@ def render_digest(today, candidates, excluded, report, cache_n):
             L += item_block(it, idx)
             idx += 1
 
-    # 三、优先推荐选题（≤3）
     L.append('## 三、今日优先推荐选题（最多 3 条，可为 0）')
     L.append('')
     L.append('以下条目由大模型依据上方候选池评定，必须来自当天候选；未达标准时可以不推荐。')
@@ -558,8 +724,8 @@ def render_digest(today, candidates, excluded, report, cache_n):
     L.append('- **推荐标题方向**：2—3 个，不标题党。')
     L.append('')
     L.append('```')
-    L.append('你是「观自在の闲里拾趣」的选题编辑。作者是年过半百的普通女性，'
-             '不是医生、营养师、健身教练或心理咨询师。受众 35—55 岁。')
+    L.append('你是「观自在の闲里拾趣」的选题编辑。作者是年过半百、做过图书编辑的普通女性，'
+             '喜欢阅读、跑步、徒步，不是医生、营养师、健身教练或心理咨询师。受众 35—55 岁。')
     L.append('红线：不制造年龄/身材焦虑，不卖成功学，不写鸡汤；不提供诊断治疗用药建议；')
     L.append('区分相关与因果；争议同时呈现两方；不编造个人经历。')
     L.append('')
@@ -574,23 +740,27 @@ def render_digest(today, candidates, excluded, report, cache_n):
     L.append('')
     for it in candidates:
         L.append('- 标题：%s' % (it.get('zh_title') or it['title']))
-        L.append('  来源：%s（%s）｜领域：%s｜时效：%s｜全文：%s' % (
-            it['source'], it['kind'], it['topic'], it['age_tier'],
-            '正文' if it['full_text'] else '部分内容'))
+        L.append('  来源：%s（%s）｜方向：%s｜时效：%s｜%s' % (
+            it['source'], it['kind'], it['topic'], it['age_tier'], quality_tags(it)))
         L.append('  摘要：%s' % (it.get('zh_summary') or it['body'])[:300])
         L.append('  链接：%s' % it['link'])
         L.append('')
     L.append('```')
     L.append('')
 
-    # 四、持续关注
     L.append('## 四、值得持续关注的主题')
     L.append('')
     L.append('记录暂不适合做成视频、但值得以后继续跟踪的研究、现象和话题：缺什么素材、'
              '何时条件成熟再考虑。')
     L.append('')
+    if classics:
+        L.append('### 长期阅读素材（30 天以上，不进入今日最新候选）')
+        L.append('')
+        for it in classics[:10]:
+            L.append('- %s（%s，%s）｜%s' % (
+                it['title'], it['source'], it['age_tier'], it['link']))
+        L.append('')
 
-    # 五、不推荐
     L.append('## 五、今日不推荐的内容')
     L.append('')
     if excluded:
@@ -607,7 +777,7 @@ def render_digest(today, candidates, excluded, report, cache_n):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--top', type=int, default=10, help='候选条目上限（5—10）')
+    ap.add_argument('--top', type=int, default=12, help='候选条目上限（10—15）')
     ap.add_argument('--no-seen', action='store_true')
     ap.add_argument('--no-translate', action='store_true')
     args = ap.parse_args()
@@ -670,23 +840,25 @@ def main():
             report['ok'] += 1
         print('[%s] %s: %d items, %d hits' % (status, name, len(items), hit))
 
-    # 翻译
     trans_n = 0
     if not args.no_translate:
         trans_n = translate_targets(pool, cache)
         STATE_DIR.mkdir(parents=True, exist_ok=True)
         TRANS_FILE.write_text(json.dumps(cache, ensure_ascii=False, indent=0), 'utf-8')
 
-    candidates = select_candidates(pool, args.top)
+    recent_pool = [x for x in pool if x['age_days'] is None or x['age_days'] <= 30]
+    classic_pool = [x for x in pool if x['age_days'] is not None and x['age_days'] > 30]
+    candidates = select_candidates(recent_pool, args.top)
 
     DIGEST_DIR.mkdir(parents=True, exist_ok=True)
     (DIGEST_DIR / ('%s.md' % today)).write_text(
-        render_digest(today, candidates, excluded, report, trans_n), 'utf-8')
+        render_digest(today, candidates, excluded, report, trans_n, classic_pool), 'utf-8')
     slim_excluded = [{'title': i['title'], 'source': i['source'],
                       'reason': i['reason']} for i in excluded]
     (DIGEST_DIR / ('%s.json' % today)).write_text(json.dumps(
         {'date': today, 'generated': now.isoformat(), 'report': report,
-         'candidates': candidates, 'excluded': slim_excluded},
+         'candidates': candidates, 'classics': classic_pool,
+         'excluded': slim_excluded},
         ensure_ascii=False, indent=2, default=str), 'utf-8')
 
     for it in candidates:
