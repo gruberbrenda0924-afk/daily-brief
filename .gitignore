@@ -1,5 +1,5 @@
 __pycache__/
 *.pyc
-run.txt
+run*.txt
 tree.txt
 .DS_Store
