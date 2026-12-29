@@ -1,108 +1,68 @@
 {
-  "version": 3,
-  "note": "方向按 category 分两组：life 为生活观察线，health 为健康/营养/减肥线。kw 是英文关键词，命中标题算 3 分、命中摘要算 1 分。",
+  "version": 5,
+  "note": "五个统一领域，一条管线。kw 为英文关键词，用于把每条信息归到最匹配的一个主领域；关键词只做归类与过滤，不参与打分，评分由大模型按五维口径判断。",
   "topics": [
     {
-      "category": "life",
       "topic": "人生与个人成长",
       "kw": [
         "midlife", "middle age", "middle-aged", "second act", "reinvent",
-        "career change", "career pivot", "identity", "purpose", "meaning",
-        "regret", "uncertainty", "resilience", "transition", "starting over",
-        "empty nest", "retirement", "personal growth", "self-worth"
+        "career change", "career pivot", "career transition", "identity",
+        "purpose", "meaning", "regret", "uncertainty", "resilience",
+        "transition", "starting over", "empty nest", "retirement",
+        "personal growth", "self-worth", "self-esteem", "loss", "grief",
+        "personal possibility", "longevity of mind", "reinventing", "coming back",
+        "working life", "burnout", "midlife crisis", "self"
       ]
     },
     {
-      "category": "life",
       "topic": "女性成长与现实生活",
       "kw": [
         "women", "woman", "female", "mother", "daughter", "caregiver",
         "caregiving", "sandwich generation", "divorce", "marriage",
-        "friendship", "family", "independence", "financial independence",
-        "household", "gender", "working mother", "aging parents", "menopause"
+        "friendship", "friends", "family", "independence", "financial independence",
+        "household", "gender", "working mother", "aging parents", "menopause",
+        "women's role", "women's health", "intergenerational", "partner",
+        "relationships", "kinship", "care work", "girl"
       ]
     },
     {
-      "category": "life",
-      "topic": "社会现象与生活观察",
+      "topic": "运动、身体与健康新知",
+      "kw": [
+        "exercise", "physical activity", "strength training", "resistance training",
+        "weight training", "walking", "running", "brisk walking", "hiking",
+        "swimming", "cycling", "cardio", "aerobic", "endurance", "muscle",
+        "muscular", "recovery", "overtraining", "injury", "balance", "flexibility",
+        "stretch", "steps", "nutrition", "diet", "weight loss", "body fat",
+        "protein", "fasting", "intermittent fasting", "gut microbiome",
+        "metabolism", "muscle mass", "body composition", "bone density",
+        "sarcopenia", "sleep", "circadian", "cortisol", "resting heart rate",
+        "hrv", "sedentary", "longevity", "lifespan", "mobility"
+      ]
+    },
+    {
+      "topic": "阅读、心理学与哲学",
+      "kw": [
+        "psychology", "philosophy", "happiness", "wellbeing", "well-being",
+        "emotion", "cognition", "bias", "attention", "stoicism", "free will",
+        "time perception", "mortality", "acceptance", "compassion",
+        "self-compassion", "habit", "motivation", "mindfulness", "meditation",
+        "reading", "books", "literature", "history", "sociology", "behavior",
+        "anxiety", "fear", "shame", "guilt", "hope", "joy", "loneliness",
+        "wisdom", "grief", "meaning"
+      ]
+    },
+    {
+      "topic": "社会变化与生活观察",
       "kw": [
         "loneliness", "social isolation", "consumption", "lifestyle",
         "demographics", "population", "aging society", "employment",
         "retirement age", "inequality", "social media", "community",
         "generational", "work-life", "gig economy", "cost of living",
-        "urban", "public opinion", "social trust"
-      ]
-    },
-    {
-      "category": "life",
-      "topic": "心理学哲学与认知",
-      "kw": [
-        "psychology", "philosophy", "happiness", "wellbeing", "well-being",
-        "emotion", "cognition", "bias", "attention", "stoicism",
-        "free will", "time perception", "mortality", "acceptance",
-        "compassion", "self-compassion", "habit", "motivation", "mindfulness"
-      ]
-    },
-    {
-      "category": "life",
-      "topic": "生活方式与精神生活",
-      "kw": [
-        "walking", "running", "hiking", "travel", "nature", "outdoors",
-        "reading", "books", "art", "music", "craft", "garden",
-        "simple life", "slow living", "solitude", "rest", "sleep",
-        "body", "exercise", "stillness", "beauty"
-      ]
-    },
-    {
-      "category": "health",
-      "topic": "运动科学与健身",
-      "kw": [
-        "exercise", "physical activity", "strength training", "resistance training",
-        "weight training", "walking", "running", "brisk walking", "swimming",
-        "cycling", "hiit", "zone 2", "cardio", "aerobic", "endurance",
-        "muscle", "muscular", "training", "recovery", "overtraining",
-        "injury", "balance", "flexibility", "stretch", "steps"
-      ]
-    },
-    {
-      "category": "health",
-      "topic": "营养与体重管理",
-      "kw": [
-        "nutrition", "diet", "weight loss", "body fat", "calorie", "protein",
-        "carbohydrate", "fiber", "fasting", "intermittent fasting",
-        "meal timing", "gut microbiome", "metabolism", "muscle mass",
-        "basal metabolism", "supplement", "sugar", "glycemic",
-        "insulin resistance", "glucose", "obesity", "body composition", "eating"
-      ]
-    },
-    {
-      "category": "health",
-      "topic": "女性与年龄增长",
-      "kw": [
-        "women", "female", "menopause", "perimenopause", "midlife",
-        "middle-aged", "aging", "age-related", "bone density", "sarcopenia",
-        "hormone", "body composition", "women's health", "longevity",
-        "lifespan", "frailty", "older adults", "cognitive", "memory",
-        "brain", "flexibility"
-      ]
-    },
-    {
-      "category": "health",
-      "topic": "睡眠恢复与代谢",
-      "kw": [
-        "sleep", "circadian", "cortisol", "stress", "resting", "recovery",
-        "sedentary", "resting heart rate", "melatonin", "sleep quality",
-        "fatigue", "rest", "meditation", "mindfulness", "relaxation",
-        "breathing", "wellbeing"
-      ]
-    },
-    {
-      "category": "health",
-      "topic": "健康科技与趋势",
-      "kw": [
-        "wearable", "smartwatch", "smart watch", "hrv", "heart rate variability",
-        "tracker", "app", "device", "ai fitness", "algorithm", "personalized",
-        "sensor", "gadget", "digital health"
+        "urban", "public opinion", "social trust", "work trend",
+        "family structure", "technology impact", "culture trend",
+        "relationship", "marriage trend", "childhood", "parenting",
+        "remote work", "career", "economy", "consumer", "society",
+        "culture trend"
       ]
     }
   ]
