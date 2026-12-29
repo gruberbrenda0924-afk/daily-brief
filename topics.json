@@ -1,17 +1,19 @@
 {
-  "version": 2,
-  "note": "方向与关键词按「观自在の闲里拾趣」账号定位设定：35-55 岁女性，生活观察 / 个人成长 / 人生思考。一个方向被命中越多，选题越优先。",
+  "version": 3,
+  "note": "方向按 category 分两组：life 为生活观察线，health 为健康/营养/减肥线。kw 是英文关键词，命中标题算 3 分、命中摘要算 1 分。",
   "topics": [
     {
+      "category": "life",
       "topic": "人生与个人成长",
       "kw": [
-        "midlife", "middle age", "second act", "reinvent", "career change",
-        "career pivot", "identity", "purpose", "meaning", "regret",
-        "uncertainty", "resilience", "transition", "starting over",
+        "midlife", "middle age", "middle-aged", "second act", "reinvent",
+        "career change", "career pivot", "identity", "purpose", "meaning",
+        "regret", "uncertainty", "resilience", "transition", "starting over",
         "empty nest", "retirement", "personal growth", "self-worth"
       ]
     },
     {
+      "category": "life",
       "topic": "女性成长与现实生活",
       "kw": [
         "women", "woman", "female", "mother", "daughter", "caregiver",
@@ -21,16 +23,18 @@
       ]
     },
     {
+      "category": "life",
       "topic": "社会现象与生活观察",
       "kw": [
         "loneliness", "social isolation", "consumption", "lifestyle",
         "demographics", "population", "aging society", "employment",
         "retirement age", "inequality", "social media", "community",
         "generational", "work-life", "gig economy", "cost of living",
-        "urban", "rural", "public opinion", "social trust"
+        "urban", "public opinion", "social trust"
       ]
     },
     {
+      "category": "life",
       "topic": "心理学哲学与认知",
       "kw": [
         "psychology", "philosophy", "happiness", "wellbeing", "well-being",
@@ -40,12 +44,65 @@
       ]
     },
     {
+      "category": "life",
       "topic": "生活方式与精神生活",
       "kw": [
         "walking", "running", "hiking", "travel", "nature", "outdoors",
         "reading", "books", "art", "music", "craft", "garden",
         "simple life", "slow living", "solitude", "rest", "sleep",
         "body", "exercise", "stillness", "beauty"
+      ]
+    },
+    {
+      "category": "health",
+      "topic": "运动科学与健身",
+      "kw": [
+        "exercise", "physical activity", "strength training", "resistance training",
+        "weight training", "walking", "running", "brisk walking", "swimming",
+        "cycling", "hiit", "zone 2", "cardio", "aerobic", "endurance",
+        "muscle", "muscular", "training", "recovery", "overtraining",
+        "injury", "balance", "flexibility", "stretch", "steps"
+      ]
+    },
+    {
+      "category": "health",
+      "topic": "营养与体重管理",
+      "kw": [
+        "nutrition", "diet", "weight loss", "body fat", "calorie", "protein",
+        "carbohydrate", "fiber", "fasting", "intermittent fasting",
+        "meal timing", "gut microbiome", "metabolism", "muscle mass",
+        "basal metabolism", "supplement", "sugar", "glycemic",
+        "insulin resistance", "glucose", "obesity", "body composition", "eating"
+      ]
+    },
+    {
+      "category": "health",
+      "topic": "女性与年龄增长",
+      "kw": [
+        "women", "female", "menopause", "perimenopause", "midlife",
+        "middle-aged", "aging", "age-related", "bone density", "sarcopenia",
+        "hormone", "body composition", "women's health", "longevity",
+        "lifespan", "frailty", "older adults", "cognitive", "memory",
+        "brain", "flexibility"
+      ]
+    },
+    {
+      "category": "health",
+      "topic": "睡眠恢复与代谢",
+      "kw": [
+        "sleep", "circadian", "cortisol", "stress", "resting", "recovery",
+        "sedentary", "resting heart rate", "melatonin", "sleep quality",
+        "fatigue", "rest", "meditation", "mindfulness", "relaxation",
+        "breathing", "wellbeing"
+      ]
+    },
+    {
+      "category": "health",
+      "topic": "健康科技与趋势",
+      "kw": [
+        "wearable", "smartwatch", "smart watch", "hrv", "heart rate variability",
+        "tracker", "app", "device", "ai fitness", "algorithm", "personalized",
+        "sensor", "gadget", "digital health"
       ]
     }
   ]
