@@ -1,438 +1,3381 @@
 {
   "date": "2026-12-29",
-  "generated": "2026-12-28T22:06:19.808458+00:00",
+  "generated": "2026-12-29T04:14:51.364381+00:00",
   "report": {
-    "total": 14,
-    "ok": 14,
-    "hits": 17,
-    "translated": 11,
+    "total": 21,
+    "ok": 21,
+    "fetched": 749,
+    "hits": 105,
+    "full_text": 27,
+    "partial": 78,
     "detail": [
       {
         "name": "Aeon",
-        "status": "ok",
+        "kind": "文化评论",
         "fetched": 20,
-        "hit": 0
+        "hit": 2,
+        "full_text": 0,
+        "status": "ok"
       },
       {
         "name": "Psyche",
-        "status": "ok",
+        "kind": "文化评论",
         "fetched": 20,
-        "hit": 0
+        "hit": 5,
+        "full_text": 1,
+        "status": "ok"
       },
       {
         "name": "Nautilus",
-        "status": "ok",
+        "kind": "深度报道",
         "fetched": 10,
-        "hit": 0
+        "hit": 1,
+        "full_text": 0,
+        "status": "ok"
       },
       {
         "name": "Farnam Street",
-        "status": "ok",
+        "kind": "个人随笔",
         "fetched": 20,
-        "hit": 0
+        "hit": 4,
+        "full_text": 4,
+        "status": "ok"
       },
       {
         "name": "The Conversation",
-        "status": "ok",
+        "kind": "研究解读",
         "fetched": 50,
-        "hit": 3
+        "hit": 0,
+        "full_text": 0,
+        "status": "ok"
       },
       {
         "name": "Greater Good",
-        "status": "ok",
+        "kind": "研究解读",
         "fetched": 50,
-        "hit": 4
+        "hit": 9,
+        "full_text": 4,
+        "status": "ok"
       },
       {
         "name": "APS",
-        "status": "ok",
+        "kind": "研究解读",
         "fetched": 10,
-        "hit": 0
+        "hit": 0,
+        "full_text": 0,
+        "status": "ok"
       },
       {
         "name": "Behavioral Scientist",
-        "status": "ok",
+        "kind": "研究解读",
         "fetched": 10,
-        "hit": 0
+        "hit": 3,
+        "full_text": 3,
+        "status": "ok"
       },
       {
         "name": "Psychology Today",
-        "status": "ok",
+        "kind": "个人随笔",
         "fetched": 30,
-        "hit": 5
+        "hit": 6,
+        "full_text": 0,
+        "status": "ok"
       },
       {
         "name": "The Atlantic",
-        "status": "ok",
+        "kind": "深度报道",
         "fetched": 25,
-        "hit": 4
+        "hit": 0,
+        "full_text": 0,
+        "status": "ok"
       },
       {
         "name": "HBR",
-        "status": "ok",
+        "kind": "专业分析",
         "fetched": 100,
-        "hit": 0
+        "hit": 13,
+        "full_text": 0,
+        "status": "ok"
       },
       {
         "name": "McKinsey",
-        "status": "ok",
+        "kind": "调查报道",
         "fetched": 50,
-        "hit": 0
+        "hit": 14,
+        "full_text": 1,
+        "status": "ok"
       },
       {
         "name": "Pew Research",
-        "status": "ok",
+        "kind": "调查报道",
         "fetched": 100,
-        "hit": 1
+        "hit": 19,
+        "full_text": 5,
+        "status": "ok"
       },
       {
         "name": "BBC News",
-        "status": "ok",
-        "fetched": 29,
-        "hit": 0
+        "kind": "深度报道",
+        "fetched": 32,
+        "hit": 2,
+        "full_text": 0,
+        "status": "ok"
+      },
+      {
+        "name": "Guardian Life&Style",
+        "kind": "文化评论",
+        "fetched": 54,
+        "hit": 7,
+        "full_text": 0,
+        "status": "ok"
+      },
+      {
+        "name": "Guardian Books",
+        "kind": "文化评论",
+        "fetched": 28,
+        "hit": 8,
+        "full_text": 0,
+        "status": "ok"
+      },
+      {
+        "name": "Conversation Health",
+        "kind": "研究解读",
+        "fetched": 25,
+        "hit": 0,
+        "full_text": 0,
+        "status": "ok"
+      },
+      {
+        "name": "ScienceDaily",
+        "kind": "深度报道",
+        "fetched": 60,
+        "hit": 5,
+        "full_text": 5,
+        "status": "ok"
+      },
+      {
+        "name": "PubMed",
+        "kind": "原始研究",
+        "fetched": 20,
+        "hit": 3,
+        "full_text": 3,
+        "status": "ok"
+      },
+      {
+        "name": "Europe PMC",
+        "kind": "原始研究",
+        "fetched": 20,
+        "hit": 3,
+        "full_text": 0,
+        "status": "ok"
+      },
+      {
+        "name": "Crossref",
+        "kind": "原始研究",
+        "fetched": 15,
+        "hit": 1,
+        "full_text": 1,
+        "status": "ok"
       }
     ]
   },
-  "top10": [
+  "candidates": [
     {
-      "title": "The Secret to a Good Jane Austen Adaptation",
-      "link": "https://www.theatlantic.com/culture/2026/12/jane-austen-pride-prejudice-netflix-adaptation/689928/?utm_source=feed",
-      "date": "2026-12-27 13:20:00+00:00",
-      "summary": "With regard to Jane Austen, I’m aligned with Martin Amis, who described the project of adapting her books as “one of artistic midwifery—to get the thing out of the page and onto the screen in as undamaged a state as possible.” The dialogue, as it exists, is fairly perfect. The characters manage themselves. The nation of England will never run out of historically preserved old piles and improbably sunny fields to serve as backdrops. Understandably, directors and writers love to tinker with emotional embellishments—Mr. Darcy’s flexed fingers in the 2005 Pride and Prejudice , for example, or Elinor’s hysterically happy tears at the end of 1995’s Sense and Sensibility —but in general, there simply isn’t that much to do. Dolly Alderton’s six-episode Pride and Prejudice , released earlier this month on Netflix, acknowledges all of this, and then stirs things up anyway, sometimes lovingly and sometimes with cheery incoherence. Bits of it I loved—Longbourn, hungover Mrs. Bennet, the Gardeners’ World –style interstitials of leaves and flowers—while other snippets felt less akin to Jane Austen than Judy Blume. Would young women in 1800s England take pillows onto the roof to talk about boys? ",
-      "source": "The Atlantic",
-      "kind": "媒体报道",
-      "topics": [
-        "女性成长与现实生活",
-        "生活方式与精神生活"
-      ],
-      "primary": "女性成长与现实生活",
-      "score": 5.22,
-      "scores": {
-        "resonance": 5.5,
-        "insight": 3.0,
-        "spread": 7.9
-      },
-      "age_days": 1.4,
-      "raw_score": 3.8,
-      "zh_title": "简·奥斯汀改编作品的秘诀",
-      "zh_summary": "关于简·奥斯汀，我同意马丁·艾米斯的观点，他将改编她的书的项目描述为“艺术助产士——让事物以尽可能完好无损的状态从书页中转移到屏幕上。”就目前而言，对话是相当完美的。角色们自我管理。英国永远不会用完历史上保存完好的老堆和令人难以置信的阳光明媚的田野作为背景。可以理解的是，导演和编剧喜欢修补情感修饰——先生。例如，2005 年《傲慢与偏见》中达西弯曲的手指，或艾琳"
+      "title": "How just 20 minutes of meditation could help you make fewer mistakes",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261221234333.htm",
+      "date": "2026-12-28 17:07:57+00:00",
+      "summary": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "body": "Just 20 minutes of meditation can strengthen brain activity associated with recognizing mistakes. The discovery suggests that regular mindfulness practice could potentially improve attention and reduce everyday errors.",
+      "author": "",
+      "journal": "",
+      "source": "ScienceDaily",
+      "kind": "深度报道",
+      "lang": "en",
+      "topic": "阅读、心理学与哲学",
+      "age_days": 0.4631292173726852,
+      "age_tier": "7 天内",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "20 分钟的冥想如何帮助您减少犯错",
+      "zh_summary": "只需 20 分钟的冥想就可以增强与识别错误相关的大脑活动。这一发现表明，定期的正念练习可能会提高注意力并减少日常错误。"
     },
     {
-      "title": "The Hottest Book to Carry Around in 2027",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/must-read-book-2027-memoirs-ulysses-grant/689957/?utm_source=feed",
-      "date": "2026-12-28 22:00:00+00:00",
-      "summary": "Do you need to get anyone a gift for any reason whatsoever? Your mother, your husband, your landlord, a passing acquaintance, an enemy, yourself? Consider The Personal Memoirs of Ulysses S. Grant . It is guaranteed to delight. First, it is a sturdy book, with heft to it, even if you get it in paperback, as I did. This means that it combines all the benefits of a book with the benefits of a brick. In a pinch, it can be used as a bludgeon or hurled as a projectile (it also contains useful information about battle tactics, which can help you in weaponizing it). If you are a woman reading in a bar or on the subway, and the fact that you are reading The Personal Memoirs of Ulysses S. Grant attracts the attention of, say, a man who wants to engage you in conversation, robbing you of precious minutes that could be spent reading about the Battle of Cerro Gordo, you can brandish the book menacingly in a way that you simply cannot do with The Sun Also Rises . Also, Ernest Hemingway wishes he could write like Ulysses S. Grant. Gertrude Stein (whose approval Hemingway sought) liked the former president’s book so much that she said, “I cannot think of Ulysses Simpson Grant without tears.” Anyon",
-      "source": "The Atlantic",
-      "kind": "媒体报道",
-      "topics": [
-        "生活方式与精神生活",
-        "女性成长与现实生活",
-        "心理学哲学与认知"
-      ],
-      "primary": "生活方式与精神生活",
-      "score": 3.98,
-      "scores": {
-        "resonance": 5.2,
-        "insight": 1.5,
-        "spread": 5.5
-      },
-      "age_days": 0.0,
-      "raw_score": 7.8,
-      "zh_title": "2027 年最热门的随身携带书籍",
-      "zh_summary": "您是否需要出于任何原因给别人送礼物？你的母亲，你的丈夫，你的房东，一个熟人，一个敌人，还是你自己？考虑一下尤利西斯·S·格兰特的个人回忆录。保证让您满意。首先，它是一本坚固的书，有分量，即使你像我一样是平装本。这意味着它结合了书的所有优点和积木的优点。在紧要关头，它可以用作棍棒或作为射弹投掷（它还包含有关战斗策略的有用信息，可以帮助您将其武器化）。如果你是一位在酒吧读书的女性"
+      "title": "Stanford scientists discover a surprising way to reverse memory loss through the gut",
+      "link": "https://www.sciencedaily.com/releases/2026/12/261218221310.htm",
+      "date": "2026-12-24 05:33:48+00:00",
+      "summary": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "body": "Researchers have discovered that aging gut bacteria can disrupt a critical communication pathway between the gut and brain, driving memory decline in mice. Restoring this connection remarkably reversed memory loss, suggesting a potential new way to combat cognitive aging.",
+      "author": "",
+      "journal": "",
+      "source": "ScienceDaily",
+      "kind": "深度报道",
+      "lang": "en",
+      "topic": "人生与个人成长",
+      "age_days": 4.945177828483796,
+      "age_tier": "7 天内",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "斯坦福大学的科学家发现了一种通过肠道逆转记忆丧失的令人惊讶的方法",
+      "zh_summary": "研究人员发现，老化的肠道细菌会破坏肠道和大脑之间的关键通讯途径，导致小鼠记忆力下降。恢复这种联系可以显着逆转记忆丧失，这表明有一种潜在的对抗认知衰老的新方法。"
     },
     {
-      "title": "There’s More to Resilience Than Bouncing Back From Hardship",
-      "link": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
-      "date": "2026-12-04 12:48:00+00:00",
-      "summary": "Resilience can sound empowering. Yet it can also become a responsibility, a socially imposed burden that people are expected to demonstrate when they are ill, aging, or struggling. We are often told to be resilient. Mental health guidance , the media , and even governments encourage us to become more resilient, as though resilience is something that we can build up and draw upon when life becomes difficult. But resilience is not a superpower possessed by a fortunate few , nor simply a predetermined psychological resource that people carry with them. Rather, it is constituted through the relationships, routines, past experiences, and opportunities to adapt. We don’t do it alone. This matters because social conditions can make adapting to adversity easier or harder. Secure work, supportive relationships, accessible health care, and financial resources can make it easier to to cope. Insecurity, isolation, poor health, and limited alternatives can constrain our capacity to adapt. In our research , we followed people aged over 50 living with long COVID through three interviews conducted over 18 months. Their accounts take us beyond the popular idea of resilience as “ bouncing back .” In",
-      "source": "Greater Good",
-      "kind": "学术研究",
-      "topics": [
-        "人生与个人成长"
-      ],
-      "primary": "人生与个人成长",
-      "score": 3.87,
-      "scores": {
-        "resonance": 4.0,
-        "insight": 5.0,
-        "spread": 2.1
-      },
-      "age_days": 24.4,
-      "raw_score": 7.5,
-      "zh_title": "韧性不仅仅是从困难中恢复过来",
-      "zh_summary": "韧性听起来让人充满力量。然而，它也可能成为一种责任，一种社会强加的负担，人们在生病、衰老或挣扎时应该表现出这种负担。我们经常被告知要保持韧性。心理健康指导、媒体、甚至政府都鼓励我们变得更有韧性，就好像当生活变得困难时，我们可以建立和利用韧性一样。但韧性并不是少数幸运者所拥有的超能力，也不是人们随身携带的一种预先确定的心理资源。相反，它是通过关系构成的。"
-    },
-    {
-      "title": "Finding Your Way Back to One Another While Raising Teenagers",
-      "link": "https://www.psychologytoday.com/us/blog/love-revised/202612/finding-your-way-back-to-one-another-while-raising-teenagers",
-      "date": "2026-12-28 19:31:00+00:00",
-      "summary": "What do you do when life feels full but your marriage feels empty? Learn how to shift your relational dynamic amid the demands of raising teens to cultivate a more profound love.",
-      "source": "Psychology Today",
-      "kind": "个人观点",
-      "topics": [
-        "女性成长与现实生活"
-      ],
-      "primary": "女性成长与现实生活",
-      "score": 3.67,
-      "scores": {
-        "resonance": 5.5,
-        "insight": 1.0,
-        "spread": 4.5
-      },
-      "age_days": 0.1,
-      "raw_score": 2.0,
-      "zh_title": "在养育青少年子女的过程中重拾夫妻间的亲密关系",
-      "zh_summary": "当你的生活很充实，但你的婚姻却很空虚时，你会怎么做？了解如何在抚养青少年的需求中改变您的关系动态，以培养更深厚的爱。"
-    },
-    {
-      "title": "Moving Beyond Family Estrangement",
-      "link": "https://www.psychologytoday.com/us/blog/the-secular-mystic-path/202612/moving-beyond-family-estrangement",
-      "date": "2026-12-28 16:39:40+00:00",
-      "summary": "Family estrangement need not be necessary. Families can take concrete steps to understand love as supporting both a loving connection to the self and to others.",
-      "source": "Psychology Today",
-      "kind": "个人观点",
-      "topics": [
-        "女性成长与现实生活"
-      ],
-      "primary": "女性成长与现实生活",
-      "score": 3.67,
-      "scores": {
-        "resonance": 5.5,
-        "insight": 1.0,
-        "spread": 4.5
-      },
-      "age_days": 0.2,
-      "raw_score": 5.0,
-      "zh_title": "超越家庭疏远",
-      "zh_summary": "家庭疏远不一定是必要的。家庭可以采取具体步骤将爱理解为支持与自我和他人的爱的联系。"
-    },
-    {
-      "title": "How Do Jews Mark the Holidays? Latkes on Hanukkah, Chinese Food on Christmas",
-      "link": "https://www.pewresearch.org/short-reads/2026/12/03/how-do-jews-mark-the-holidays-latkes-on-hanukkah-chinese-food-on-christmas/",
-      "date": "2026-12-03 17:57:34+00:00",
-      "summary": "Many Jews will commemorate the holidays with extended family or friends (81%), donate to those in need (67%) or watch holiday movies (49%).",
+      "title": "China’s Shrinking Population and the Global Religious Landscape",
+      "link": "https://www.pewresearch.org/newsletter/religion-weekly/religion-weekly-update-dec-23-2026/",
+      "date": "2026-12-23 19:50:00+00:00",
+      "summary": "Religion & Public Life A weekly digest of the Center’s latest research on religion and public life in the U.S. and around the world · Subscribe ↗ Also read: Pew Research Center’s Striking Findings from 2026. Our religion newsletter will be on break until Jan. 6. Happy New Year! Media mentions College students may be bucking U.S. […]",
+      "body": "Religion & Public Life A weekly digest of the Center’s latest research on religion and public life in the U.S. and around the world · Subscribe ↗ Also read: Pew Research Center’s Striking Findings from 2026. Our religion newsletter will be on break until Jan. 6. Happy New Year! Media mentions College students may be bucking U.S. […]",
+      "author": "Jeffrey Diamant",
+      "journal": "",
       "source": "Pew Research",
-      "kind": "调查数据",
-      "topics": [
-        "女性成长与现实生活"
-      ],
-      "primary": "女性成长与现实生活",
-      "score": 3.67,
-      "scores": {
-        "resonance": 4.0,
-        "insight": 4.5,
-        "spread": 2.0
-      },
-      "age_days": 25.2,
-      "raw_score": 2.8,
-      "zh_title": "犹太人如何庆祝节日？光明节的马铃薯饼，圣诞节的中餐",
-      "zh_summary": "许多犹太人会与家人或朋友一起庆祝节日（81%）、向有需要的人捐款（67%）或观看节日电影（49%）。"
+      "kind": "调查报道",
+      "lang": "en",
+      "topic": "社会变化与生活观察",
+      "age_days": 5.350594495150463,
+      "age_tier": "7 天内",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "中国人口减少与全球宗教格局",
+      "zh_summary": "宗教与公共生活 该中心关于美国和世界各地宗教和公共生活的最新研究的每周摘要 · 订阅 ↗ 另请阅读：皮尤研究中心 2026 年的惊人发现。我们的宗教通讯将暂停至 1 月 6 日。新年快乐！媒体提到大学生可能会反对美国[...]"
     },
     {
-      "title": "Did Agatha Christie have a fugue state? A neuropsychiatrist examines her 11 missing days in 1926",
-      "link": "https://theconversation.com/did-agatha-christie-have-a-fugue-state-a-neuropsychiatrist-examines-her-11-missing-days-in-1926-297452",
-      "date": "2026-12-01 13:43:52+00:00",
-      "summary": "One hundred years ago, on December 3, 1926, Agatha Christie disappeared. Her car was found at the bottom of a steep slope in Surrey, poised on the edge of a chalk pit, her fur coat and driving licence on the back seat. For 11 days the novelist’s whereabouts were unknown until she was discovered in a Harrogate hotel, registered as Mrs Teresa Neele. Christie’s husband and doctors made public statements that she had lost her memory . The episode has long prompted debate: had she experienced a rare psychiatric condition, known as a “fugue state”, or was her disappearance a deliberate strategy to spite and humiliate her adulterous husband, Archie? Fugue is a sudden loss of autobiographical memory and personal identity . People may forget who they are and wander, sometimes ending up far from home. The amnesia usually lasts a few hours, days or weeks. When it ends, people often cannot remember what happened during the episode, although they may recover a few vague fragments of memory. Christie gave only one public account of what had happened, in an interview with the Daily Mail two years later. She described leaving home that night in a state of extreme distress, intending to do somethin",
-      "source": "The Conversation",
-      "kind": "学术研究",
-      "topics": [
-        "人生与个人成长"
-      ],
-      "primary": "人生与个人成长",
-      "score": 3.52,
-      "scores": {
-        "resonance": 3.5,
-        "insight": 3.0,
-        "spread": 4.3
-      },
-      "age_days": 27.3,
-      "raw_score": 2.5,
-      "zh_title": "阿加莎克里斯蒂有神游状态吗？ 1926 年，一名神经精神病学家检查了她失踪的 11 天",
-      "zh_summary": "一百年前的1926年12月3日，阿加莎·克里斯蒂失踪了。她的车被发现在萨里一个陡坡的底部，停在一个粉笔坑的边缘，她的毛皮大衣和驾驶执照放在后座上。在接下来的 11 天里，这位小说家的行踪一直无人知晓，直到她在哈罗盖特的一家酒店被发现，登记的身份是特蕾莎·尼尔夫人。克里斯蒂的丈夫和医生公开声明她失去了记忆。这一事件长期以来引发了争论：她是否经历了一种罕见的精神疾病，即所谓的“神游状态”，或者她的失踪是否是一种故意的策略？"
+      "title": "Afterimages",
+      "link": "https://psyche.co/portraits/black-and-white-south-africa-photographer-lindokuhle-sobekwa",
+      "date": "2026-12-21 11:00:00+00:00",
+      "summary": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+      "body": "Drawing on apartheid-era documentary photography, Lindokuhle Sobekwa turns the camera on his own family and township, showing how South Africa’s history lives on in private lives - by Bongani Kona Read on Psyche",
+      "author": "Bongani Kona",
+      "journal": "",
+      "source": "Psyche",
+      "kind": "文化评论",
+      "lang": "en",
+      "topic": "女性成长与现实生活",
+      "age_days": 7.718650050706019,
+      "age_tier": "30 天内",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "残像",
+      "zh_summary": "Lindokuhle Sobekwa 借鉴种族隔离时代的纪实摄影，将镜头转向自己的家庭和城镇，展示南非的历史如何在私人生活中延续 - 作者：Bongani Kona 在 Psyche 上阅读"
     },
     {
-      "title": "Lessons in Realistic Optimism From Young Activists",
-      "link": "https://greatergood.berkeley.edu/article/item/lessons_in_realistic_optimism_from_young_activists",
-      "date": "2026-12-28 12:12:00+00:00",
-      "summary": "At a time when many people are worried about the future of U.S. democracy, the environment, social justice, and the well-being of younger generations, hope may seem increasingly difficult to sustain. Yet there is an important source of hope that deserves more attention: the young people who commit themselves to making the world a better place. My recent conversations with activists aged 18 to 24 reveal that many young people are not waiting for adults to solve the world’s problems. For these activists, hope is more than the belief that something good will happen. Instead, realistic optimism is the cornerstone to a critical form of hope. This dynamic vision of the future compels young activists to confront systemic problems while taking collective action to build a better world. Critical hope is informed and inspired by a historical perspective on the systemic conditions that need to be addressed. Activists with critical hope envision a more equitable society, challenge the status quo, and build alliances to bring about social change that will enable people—including future generations—to flourish. In short, their hope is grounded in two overarching principles: environmental sustain",
+      "title": "Americans’ views of AI turned more negative in 2026",
+      "link": "https://www.pewresearch.org/newsletter/internet-science-and-tech/americans-views-of-ai-turned-more-negative-in-2026/",
+      "date": "2026-12-18 17:00:00+00:00",
+      "summary": "Internet, Science & Tech A monthly digest of the Center’s latest research on how the internet, science and technology are impacting society · Subscribe ↗ Media mentions Americans Are Increasingly Getting Their News From AI Chatbots Yahoo Finance Public Sentiment Sours On AI As Americans Weigh Its Promise And Peril The National News Desk Americans […]",
+      "body": "Internet, Science & Tech A monthly digest of the Center’s latest research on how the internet, science and technology are impacting society · Subscribe ↗ Media mentions Americans Are Increasingly Getting Their News From AI Chatbots Yahoo Finance Public Sentiment Sours On AI As Americans Weigh Its Promise And Peril The National News Desk Americans […]",
+      "author": "Sara Atske",
+      "journal": "",
+      "source": "Pew Research",
+      "kind": "调查报道",
+      "lang": "en",
+      "topic": "社会变化与生活观察",
+      "age_days": 10.46865005070602,
+      "age_tier": "30 天内",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "2026 年美国人对人工智能的看法变得更加负面",
+      "zh_summary": "互联网、科学与技术 该中心关于互联网、科学和技术如何影响社会的最新研究的每月摘要 · 订阅 ↗ 媒体提到美国人越来越多地从人工智能聊天机器人获取新闻 雅虎财经 当美国人权衡人工智能的前景和危险时，公众对人工智能的情绪恶化 国家新闻台美国人 [...]"
+    },
+    {
+      "title": "What Does Flourishing Mean to Educators?",
+      "link": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators",
+      "date": "2026-12-11 13:46:00+00:00",
+      "summary": "What does flourishing mean in the context of education, and how do we create school climates that promote flourishing for adults and students alike? According to scientists, flourishing is defined as “the relative attainment of a state in which all aspects of a person’s life are good, including the contexts in which that person lives.” But perhaps more importantly, how do educators—the ones who are actually doing the hard work of building classrooms and schools where everyone flourishes—define this somewhat nebulous term? To find out, we asked our readers to share their thoughts on flourishing in education. Each response reflected rich and diverse experiences across grade levels, roles, and parts of the world, and a deep commitment to educating the whole child. We received many more responses than we can print, and for that, we are incredibly grateful and inspired. It’s about more than grades Florinda (Cambridge, MA): Flourishing in education means helping people do well, feel well, become their best selves, and live meaningful lives through learning. It brings together achievement and well-being, recognizing that educational success involves not only what students know but also wh",
+      "body": "What does flourishing mean in the context of education, and how do we create school climates that promote flourishing for adults and students alike? According to scientists, flourishing is defined as “the relative attainment of a state in which all aspects of a person’s life are good, including the contexts in which that person lives.” But perhaps more importantly, how do educators—the ones who are actually doing the hard work of building classrooms and schools where everyone flourishes—define this somewhat nebulous term? To find out, we asked our readers to share their thoughts on flourishing in education. Each response reflected rich and diverse experiences across grade levels, roles, and parts of the world, and a deep commitment to educating the whole child. We received many more responses than we can print, and for that, we are incredibly grateful and inspired. It’s about more than grades Florinda (Cambridge, MA): Flourishing in education means helping people do well, feel well, become their best selves, and live meaningful lives through learning. It brings together achievement and well-being, recognizing that educational success involves not only what students know but also who they become. Lawrent (Malawi): Not only about grades but becoming who you really are in different and diverse environments. Thanh Dat (Austin, TX): An education that gives you not only the knowledge but helps you grow intellectually, emotionally, and spiritually. Anh (Ho Chi Minh, Vietnam): It’s the education that cares about human well-being and how to help them to flourish in different aspects of their life, including social, emotional, and physical, not just academics. Rodney (Oakland, CA): To inspire minds, hearts, and hands and be moved by that work. To be seen, heard, and supported in a way that doesn’t create, but instead, removes barriers and restrictions to living a fulfilled life. A life backed by education, and fueled by self-determination. It’s about feeling supported to grow and be yourself Mounia (Berkeley, CA): To me, flourishing in education means students and teachers feel valued, supported, and able to grow. For students, it means belonging, having their strengths recognized, and being challenged with the right support. Chandana (Melbourne, Australia): To me, flourishing in education means that every learner gets the opportunity to learn and develop in their unique way. Strengths and areas for improvement may vary by individual, but everyone gets equity-based opportunities to develop and contribute to communities and the world we live in in their unique ways. In this way, everyone brings their best selves (most creative, ethical, and compassionate selves) to all social encounters. Flourishing is also a collective function in which we all have to empower each other to become our best selves. We can hold each other compassionately accountable for this. Mike (Chicago, IL): It means that youth are receiving the supports that they need to achieve their full potential in learning: tapping into their innate talents, developing new skills, and being inspired by a broadened imagination. Patricia (Pittsburgh, PA): Flourishing in education means learning environments where every student has the opportunity to develop skills, experience joy, establish relationships, and build a life of meaning. Chimi (Bhutan): Developing mindfully and catering to needs of individual difference with utmost respect, genuineness, and compassion. Gayle (Cold Spring, KY): Students of all ages learn what their strengths are and how to contribute them to the world. It’s about joy and connection Liz (Bellingham, WA): Young people excited about being in school and what is happening in school tomorrow! Nuria (Spain): Making the most of your gifts and using them to make you and others happy. Nicole (St. Louis, MO): It means that the well-being of all stakeholders in the school community is a priority! Donna (Dripping Springs, TX): It means a community of students and educators that care about each other deeply and hold each other in their hearts, words, and actions. Julie (Walla Walla, WA): Environments where quality connections and meaningful interactions provide dynamic spaces for learning. An environment where each student has the opportunity to grow as an individual while feeling valued as a member of their learning community. It’s about the adults, too Juliet (El Cerrito, CA): Finding joy and purpose in the daily act of serving my students. It’s forgetting the endless complaints about what’s wrong and looking inward, inside myself…to keep stoking that flame inside that keeps me going and makes the days in the classroom mean something for me and my students. Flourishing connotes some sort of extravagance, as though it’s an extra bonus if you’re lucky. Most of us just try to get by, but for something to flourish, it usually has to be in a nourishing environment. I suppose one must create that environment from within when you’re a teacher, as opposed to from the outside, because that nourishment is hard to find. Stacy (San Anselmo, CA): Flourishing means a sustainable workload—a comprehensive care and salary package that allows me to save for retirement and sustained living in Nor Cal. Flourishing means time for researching best practices, progressive new ideas, and time to think, plan, and strategize. I dream of a place where I can do my best work, feel psychologically safe, and the best of me is valued. I have had this before, so I know it exists. Barb (Cranbrook, BC, Canada): It means to thrive—to feel positive energy, to feel accepted, honored, and valued, to be respected for your past and present knowledge and experience, to work with colleagues who are like-minded but will push you to learn and be more—it is constantly learning and growing and supporting students in all of these ways as well. It means to be genuinely happy in your everyday work. To feel like you are fulfilling your purpose in life and using your gifts to their fullest. Mounia (Berkeley, CA): For teachers, it means having the trust, time, and resources to teach thoughtfully, continue learning, and find joy in their work. For me, flourishing means creating conditions where students and teachers can succeed without sacrificing their well-being. Thank you, again, to everyone who contributed to this article. At Greater Good , we are always striving to uplift the strengths and meet the needs of educators around the world. If you have 10 minutes, please consider filling out our annual survey . Your feedback helps us to shape programs and resources that will continue to build schools where everyone can flourish and belong. Greater Good Education Resources Our online resource hub houses a blog as well as over 350 well-being practices for students and adults that you can access anytime for free. Our semester-long communities of practice offer a supportive learning space to explore keys to well-being such as purpose, compassion, and awe with educators around the world. Our free, interactive community meetings bring educators together to learn from researchers and practitioners in the field of prosocial education. Our next community meeting on February 4, 2027, will ask the question, “What does it mean to educate for the greater good?” Join us for a rich panel discussion! Free! Registration required . This article was originally published on the Greater Good in Education blog . Read the original article .",
+      "author": "",
+      "journal": "",
       "source": "Greater Good",
-      "kind": "学术研究",
-      "topics": [
-        "心理学哲学与认知"
-      ],
-      "primary": "心理学哲学与认知",
-      "score": 3.36,
-      "scores": {
-        "resonance": 3.0,
-        "insight": 3.0,
-        "spread": 4.5
-      },
-      "age_days": 0.4,
-      "raw_score": 3.5,
-      "zh_title": "年轻活动人士的现实乐观主义教训",
-      "zh_summary": "当许多人担心美国民主、环境、社会正义和年轻一代福祉的未来时，希望似乎越来越难以维持。然而，有一个重要的希望源泉值得更多关注：致力于让世界变得更美好的年轻人。我最近与 18 至 24 岁的活动人士的对话表明，许多年轻人并不等待成年人来解决世界问题。对于这些积极分子来说，希望不仅仅是相信好事会发生。相反，现实的乐观主义是"
+      "kind": "研究解读",
+      "lang": "en",
+      "topic": "阅读、心理学与哲学",
+      "age_days": 17.60337227292824,
+      "age_tier": "30 天内",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "蓬勃发展对教育工作者意味着什么？",
+      "zh_summary": "在教育背景下，繁荣意味着什么？我们如何创造促进成人和学生繁荣的学校氛围？根据科学家的说法，繁荣被定义为“一个人生活的各个方面，包括这个人生活的环境，相对达到的良好状态”。但也许更重要的是，教育工作者——那些实际上正在努力建设每个人都能蓬勃发展的教室和学校的人——如何定义这个有点模糊的术语？为了找到答案，我们请读者分享他们对繁荣的看法"
     },
     {
-      "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
-      "link": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
-      "date": "2026-12-03 22:19:34+00:00",
-      "summary": "When I was studying Japanese at a university in China in the early 2000s, one of my teachers was a retired Japanese language teacher from Nagasaki, in his seventies. I will never forget how he stood before the class, holding up photos of atomic bomb victims, tears welling in his eyes. As Chinese, we were shocked and deeply saddened by the pain and loss caused by the atomic bomb. On August 6 1945, the first atomic bomb in human history was dropped on Hiroshima, followed three days later by a second atomic bomb on Nagasaki. By the end of 1945, around 150,000 to 246,000 people died, while tens of thousands of hibakusha (atomic bomb survivors) continued to suffer from radiation-related illnesses and social discrimination. My teacher’s message was earnest: he wanted his Chinese students to know what had happened in Hiroshima and Nagasaki – and ultimately, to look beyond historical animosities and work together for world peace. Review: Hiroshima 8:15: The Lost Memoir by Kiyoshi Tanimoto (Ebury Press) Those memories returned to me while reading Hiroshima 8:15: The Lost Memoir , by Kiyoshi Tanimoto (1909–1986), a Hiroshima survivor described as a “rescuing angel” for his tremendous efforts",
-      "source": "The Conversation",
-      "kind": "学术研究",
-      "topics": [
-        "生活方式与精神生活"
-      ],
-      "primary": "生活方式与精神生活",
-      "score": 3.26,
-      "scores": {
-        "resonance": 2.7,
-        "insight": 3.0,
-        "spread": 4.5
-      },
-      "age_days": 25.0,
-      "raw_score": 2.5,
-      "zh_title": "“一道尖锐的闪光”：一名广岛幸存者遗失的回忆录生动地回忆了这次爆炸",
-      "zh_summary": "2000年代初，当我在中国的一所大学学习日语时，我的一位老师是一位来自长崎的70多岁的退休日语老师。我永远不会忘记他站在全班同学面前，举着原子弹受害者的照片，眼里噙着泪水。作为中国人，我们对原子弹造成的痛苦和损失感到震惊和悲痛。 1945 年 8 月 6 日，人类历史上第一颗原子弹在广岛投下，三天后，第二颗原子弹又投在长崎。到 1945 年底，约有 150,000 至 246,000 人死亡，数十人死亡。"
+      "title": "Your Happiness Calendar for December 2026",
+      "link": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_december_2026",
+      "date": "2026-12-01 13:33:00+00:00",
+      "summary": "Our monthly Happiness Calendar is a day-by-day guide to well-being. This month, we hope it helps you contribute to your community. To open the clickable calendar, click on the image below. (Please note: If you are having trouble clicking on calendar links with the Chrome browser, try these tips to fix the issue or try a different browser.) {embed=\"happiness_calendar/subscribe\"} View the latest calendar here.",
+      "body": "Our monthly Happiness Calendar is a day-by-day guide to well-being. This month, we hope it helps you contribute to your community. To open the clickable calendar, click on the image below. (Please note: If you are having trouble clicking on calendar links with the Chrome browser, try these tips to fix the issue or try a different browser.) {embed=\"happiness_calendar/subscribe\"} View the latest calendar here .",
+      "author": "",
+      "journal": "",
+      "source": "Greater Good",
+      "kind": "研究解读",
+      "lang": "en",
+      "topic": "阅读、心理学与哲学",
+      "age_days": 27.612400050706018,
+      "age_tier": "30 天内",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "您 2026 年 12 月的幸福日历",
+      "zh_summary": "我们每月的幸福日历是每日幸福指南。这个月，我们希望它能帮助您为社区做出贡献。要打开可点击的日历，请点击下图。 （请注意：如果您在使用 Chrome 浏览器点击日历链接时遇到问题，请尝试这些提示来解决问题或尝试使用其他浏览器。） {embed=\"happiness_calendar/subscribe\"} 在此处查看最新的日历。"
     },
     {
-      "title": "The $1,915 Hair Appointment",
-      "link": "https://www.theatlantic.com/ideas/2026/12/hair-salon-black-women-styling-cost/689920/?utm_source=feed",
-      "date": "2026-12-27 13:00:00+00:00",
-      "summary": "W hen I was in my 20s , I spent every other Saturday at a hair salon in Harlem, waiting my turn for a wash, conditioning, and blowout as the clock changed from morning to afternoon. Like many Black women, I’ve never been able to do my own hair, but making sure it looks good is an important part of my identity. I’d sooner skip lunch than skip my appointment. And sometimes, I did have to skip lunch: Getting my hair done in 2010 cost $40 to $60, but even that was a stretch for my unpredictable freelance checks. Every year, I pay more and more. Last fall, I booked an appointment at a salon near my apartment in Maryland for a braid removal, wash, color correction, trim, and extensions. I was happy with how my hair looked, but when I got the bill, I was shocked: It came to $765, not including tip. This wasn’t a particularly fancy salon. I chalked up the cost to the number of services I needed, but lately even just the regular wash, dry, and color rinse to maintain my hair comes to $300 a month—more than I pay for parking. Beauty salons hold a special place in Black cultural history. For much of the 20th century, they were the only enterprises that were “Black women through and through—fr",
-      "source": "The Atlantic",
-      "kind": "媒体报道",
-      "topics": [
-        "女性成长与现实生活",
-        "人生与个人成长",
-        "生活方式与精神生活"
-      ],
-      "primary": "女性成长与现实生活",
-      "score": 3.84,
-      "scores": {
-        "resonance": 4.0,
-        "insight": 1.5,
-        "spread": 6.9
-      },
-      "age_days": 1.4,
-      "raw_score": 5.8,
-      "zh_title": "1,915 美元的头发预约",
-      "zh_summary": "当我 20 多岁的时候，我每隔一个周六都会在哈莱姆区的一家美发沙龙里，随着时钟从早上到下午的变化，等待轮到我洗头、调理和吹发。像许多黑人女性一样，我从来无法自己做头发，但确保它看起来不错是我身份的重要组成部分。我宁愿不吃午餐，也不愿不去约会。有时，我确实不得不不吃午饭：2010 年做头发要花 40 到 60 美元，但即便如此，对于我不可预测的自由职业支票来说，这还是一个负担。年复一年，我付出的代价越来越多。去年秋天，我在我家附近的一家沙龙预约了"
+      "title": "The Science of Doing Your Best Work | Steven Kotler",
+      "link": "https://fs.blog/knowledge-project-podcast/steven-kotler/",
+      "date": "2026-10-22 09:50:00+00:00",
+      "summary": "Steven Kotler is a bestselling author and the executive director of the Flow Research Collective, where he studies the science of peak performance. Most of us have felt it. Hours disappear, everything else fades away, and the work seems to do itself. But what’s actually happening in those moments, and can you make them happen … The post The Science of Doing Your Best Work | Steven Kotler appeared first on Farnam Street .",
+      "body": "Steven Kotler is a bestselling author and the executive director of the Flow Research Collective, where he studies the science of peak performance. Play Featured clips 00:58 What Is a Flow State? 08:33 The Burnout Mistake High Performers Make 16:22 Why ADHD Can Be a Flow Advantage 33:51 Why Frustration Helps You Learn 51:13 The Moment Your Brain Learns Best Most of us have felt it. Hours disappear, everything else fades away, and the work seems to do itself. But what’s actually happening in those moments, and can you make them happen on purpose? Kotler has spent decades studying flow, and he makes the case that it’s far more trainable than most people think. We talk about what brings it on, how hard a task should be before it pulls you in, and why the hobby you gave up as an adult might matter more than you realize. We also get into what frustration is really telling you when you’re learning, how play compares with practice, how to focus on work you’d rather not be doing, and how to think clearly when there’s more information than ever and fewer people checking it. Available Now: YouTube | Spotify | Apple Podcasts | X | Transcript + Members get the longer, extended version of this conversation, with additional content not included in the public release. Learn more: ⁠⁠https://fs.blog/membership/⁠⁠ The post The Science of Doing Your Best Work | Steven Kotler appeared first on Farnam Street .",
+      "author": "Vicky",
+      "journal": "",
+      "source": "Farnam Street",
+      "kind": "个人随笔",
+      "lang": "en",
+      "topic": "人生与个人成长",
+      "age_days": 67.76726116181713,
+      "age_tier": "经典/长期（68 天前）",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "尽最大努力的科学|史蒂文·科特勒",
+      "zh_summary": "史蒂文·科特勒（Steven Kotler）是畅销书作家，也是 Flow Research Collective 的执行董事，他在那里研究巅峰表现的科学。我们大多数人都感受到了。时间消失了，其他一切都消失了，工作似乎自然而然地完成了。但那些时刻实际上发生了什么，你能让它们发生吗？史蒂文·科特勒首先出现在法纳姆街。"
+    },
+    {
+      "title": "Bill Ackman: The Biggest Fight of His Life",
+      "link": "https://fs.blog/knowledge-project-podcast/bill-ackman-2/",
+      "date": "2026-09-24 09:50:00+00:00",
+      "summary": "Bill Ackman is the founder and CEO of Pershing Square Capital Management, one of the most closely watched investment firms in the world. In this conversation, he breaks down the difference between real innovation and hype, how he invests, and his plan to build a modern-day Berkshire Hathaway. But more importantly, Bill shows another side … The post Bill Ackman: The Biggest Fight of His Life appeared first on Farnam Street .",
+      "body": "Bill Ackman is the founder and CEO of Pershing Square Capital Management, one of the most closely watched investment firms in the world. Play Featured clips 00:53 The Night His Daughter Nearly Died 30:05 Who Actually Profits From AI? 48:20 Netflix: Why He Changed His Mind 01:00:02 Berkshire’s Most Overlooked Advantage In this conversation, he breaks down the difference between real innovation and hype, how he invests, and his plan to build a modern-day Berkshire Hathaway. But more importantly, Bill shows another side of himself when he opens up about his daughter Lucy’s sudden brain hemorrhage, the hours before surgery, and her ongoing recovery. He describes running his business from a hospital room and the institute he and his wife are building to help others facing similar challenges. Available Now: YouTube | Spotify | Apple Podcasts | X | Transcript + Members get the longer, extended version of this conversation, with additional content not included in the public release. + Note: Shane and guests may hold positions in assets discussed in this episode. This podcast is not investment advice and is intended for informational and entertainment purposes only. Nothing in this conversation should be considered investment advice, financial guidance, or a recommendation to buy or sell any security. Always do your own due diligence or consult with a qualified financial advisor before making investment decisions. + Note: This episode discusses health and medical topics for informational purposes only. Shane and his guest are not medical professionals, and nothing in this conversation should be considered medical advice. Please do your own research and consult a qualified healthcare professional before making decisions about your health. The post Bill Ackman: The Biggest Fight of His Life appeared first on Farnam Street .",
+      "author": "Vicky",
+      "journal": "",
+      "source": "Farnam Street",
+      "kind": "个人随笔",
+      "lang": "en",
+      "topic": "女性成长与现实生活",
+      "age_days": 95.76726116181713,
+      "age_tier": "经典/长期（96 天前）",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "比尔·阿克曼：他一生中最大的一场战斗",
+      "zh_summary": "比尔·阿克曼是潘兴广场资本管理公司的创始人兼首席执行官，潘兴广场资本管理公司是世界上最受关注的投资公司之一。在这次谈话中，他详细分析了真正的创新和炒作之间的区别、他的投资方式以及他打造现代伯克希尔哈撒韦公司的计划。但更重要的是，比尔展示了另一面……帖子《比尔·阿克曼：他一生中最大的一场战斗》首先出现在法纳姆街。"
+    },
+    {
+      "title": "What It’s Like to Be…an Airport CEO",
+      "link": "https://behavioralscientist.org/what-its-like-to-be-an-airport-ceo/",
+      "date": "2026-07-14 16:47:00+00:00",
+      "summary": "Pitching airline executives during route-planning speed dates, opening a $1.7 billion new terminal, and making space for emotional airport reunions with Christina Cassotis , CEO of Pittsburgh International Airport. Why does she have a beekeeper on contract? And what did a missing freight elevator teach her about leadership? [buzzsprout episode='19294751' player='true'] View the episode transcript About What It's Like to Be... In each episode of What It's Like to Be..., bestselling author Dan Heath speaks with someone about what it's like to walk in their (work) shoes. Behavioral Scientist serves as a distribution partner with episodes released every other week. Learn more about the podcast's mission of \"slow curiosity\" here , and head here to get Dan's reflections on how the mission is going after a year of conversations . The “Airport CEO” episode of What It’s Like To Be… featured Christina Cassotis. It was produced and edited by Matt Purdy. Copyright © 2026 by Dan Heath . All rights reserved. The post What It’s Like to Be…an Airport CEO appeared first on Behavioral Scientist .",
+      "body": "Pitching airline executives during route-planning speed dates, opening a $1.7 billion new terminal, and making space for emotional airport reunions with Christina Cassotis , CEO of Pittsburgh International Airport. Why does she have a beekeeper on contract? And what did a missing freight elevator teach her about leadership? [buzzsprout episode='19294751' player='true'] View the episode transcript About What It's Like to Be... In each episode of What It's Like to Be..., bestselling author Dan Heath speaks with someone about what it's like to walk in their (work) shoes. Behavioral Scientist serves as a distribution partner with episodes released every other week. Learn more about the podcast's mission of \"slow curiosity\" here , and head here to get Dan's reflections on how the mission is going after a year of conversations . The “Airport CEO” episode of What It’s Like To Be… featured Christina Cassotis. It was produced and edited by Matt Purdy. Copyright © 2026 by Dan Heath . All rights reserved. The post What It’s Like to Be…an Airport CEO appeared first on Behavioral Scientist .",
+      "author": "Dan Heath",
+      "journal": "",
+      "source": "Behavioral Scientist",
+      "kind": "研究解读",
+      "lang": "en",
+      "topic": "女性成长与现实生活",
+      "age_days": 167.4776778284838,
+      "age_tier": "经典/长期（167 天前）",
+      "full_text": true,
+      "partial": false,
+      "partial_note": "",
+      "reason": null,
+      "zh_title": "成为一名机场首席执行官是什么感觉",
+      "zh_summary": "在航线规划快速约会期间向航空公司高管推介，开设耗资 17 亿美元的新航站楼，并为与匹兹堡国际机场首席执行官克里斯蒂娜·卡索蒂斯 (Christina Cassotis) 激动人心的机场聚会腾出空间。为什么她和养蜂人签了合同？失踪的货梯让她学到了什么领导力？ [buzzsprout Episode='19294751' player='true'] 查看剧集文字记录 《What It's Like to Be...》 在《What It's Like to Be...》的每一集中，畅销书作者 Dan Heath 都会与某人谈论穿着他们（工作）鞋走路的感觉。行为科学家服务"
     }
   ],
-  "picks5": [
+  "excluded": [
     {
-      "title": "The Secret to a Good Jane Austen Adaptation",
-      "link": "https://www.theatlantic.com/culture/2026/12/jane-austen-pride-prejudice-netflix-adaptation/689928/?utm_source=feed",
-      "date": "2026-12-27 13:20:00+00:00",
-      "summary": "With regard to Jane Austen, I’m aligned with Martin Amis, who described the project of adapting her books as “one of artistic midwifery—to get the thing out of the page and onto the screen in as undamaged a state as possible.” The dialogue, as it exists, is fairly perfect. The characters manage themselves. The nation of England will never run out of historically preserved old piles and improbably sunny fields to serve as backdrops. Understandably, directors and writers love to tinker with emotional embellishments—Mr. Darcy’s flexed fingers in the 2005 Pride and Prejudice , for example, or Elinor’s hysterically happy tears at the end of 1995’s Sense and Sensibility —but in general, there simply isn’t that much to do. Dolly Alderton’s six-episode Pride and Prejudice , released earlier this month on Netflix, acknowledges all of this, and then stirs things up anyway, sometimes lovingly and sometimes with cheery incoherence. Bits of it I loved—Longbourn, hungover Mrs. Bennet, the Gardeners’ World –style interstitials of leaves and flowers—while other snippets felt less akin to Jane Austen than Judy Blume. Would young women in 1800s England take pillows onto the roof to talk about boys? ",
-      "source": "The Atlantic",
-      "kind": "媒体报道",
-      "topics": [
-        "女性成长与现实生活",
-        "生活方式与精神生活"
-      ],
-      "primary": "女性成长与现实生活",
-      "score": 5.22,
-      "scores": {
-        "resonance": 5.5,
-        "insight": 3.0,
-        "spread": 7.9
-      },
-      "age_days": 1.4,
-      "raw_score": 3.8,
-      "zh_title": "简·奥斯汀改编作品的秘诀",
-      "zh_summary": "关于简·奥斯汀，我同意马丁·艾米斯的观点，他将改编她的书的项目描述为“艺术助产士——让事物以尽可能完好无损的状态从书页中转移到屏幕上。”就目前而言，对话是相当完美的。角色们自我管理。英国永远不会用完历史上保存完好的老堆和令人难以置信的阳光明媚的田野作为背景。可以理解的是，导演和编剧喜欢修补情感修饰——先生。例如，2005 年《傲慢与偏见》中达西弯曲的手指，或艾琳"
+      "title": "Gatorville",
+      "source": "Aeon",
+      "reason": "未归入五大领域"
     },
     {
-      "title": "There’s More to Resilience Than Bouncing Back From Hardship",
-      "link": "https://greatergood.berkeley.edu/article/item/theres_more_to_resilience_than_bouncing_back_from_hardship",
-      "date": "2026-12-04 12:48:00+00:00",
-      "summary": "Resilience can sound empowering. Yet it can also become a responsibility, a socially imposed burden that people are expected to demonstrate when they are ill, aging, or struggling. We are often told to be resilient. Mental health guidance , the media , and even governments encourage us to become more resilient, as though resilience is something that we can build up and draw upon when life becomes difficult. But resilience is not a superpower possessed by a fortunate few , nor simply a predetermined psychological resource that people carry with them. Rather, it is constituted through the relationships, routines, past experiences, and opportunities to adapt. We don’t do it alone. This matters because social conditions can make adapting to adversity easier or harder. Secure work, supportive relationships, accessible health care, and financial resources can make it easier to to cope. Insecurity, isolation, poor health, and limited alternatives can constrain our capacity to adapt. In our research , we followed people aged over 50 living with long COVID through three interviews conducted over 18 months. Their accounts take us beyond the popular idea of resilience as “ bouncing back .” In",
-      "source": "Greater Good",
-      "kind": "学术研究",
-      "topics": [
-        "人生与个人成长"
-      ],
-      "primary": "人生与个人成长",
-      "score": 3.87,
-      "scores": {
-        "resonance": 4.0,
-        "insight": 5.0,
-        "spread": 2.1
-      },
-      "age_days": 24.4,
-      "raw_score": 7.5,
-      "zh_title": "韧性不仅仅是从困难中恢复过来",
-      "zh_summary": "韧性听起来让人充满力量。然而，它也可能成为一种责任，一种社会强加的负担，人们在生病、衰老或挣扎时应该表现出这种负担。我们经常被告知要保持韧性。心理健康指导、媒体、甚至政府都鼓励我们变得更有韧性，就好像当生活变得困难时，我们可以建立和利用韧性一样。但韧性并不是少数幸运者所拥有的超能力，也不是人们随身携带的一种预先确定的心理资源。相反，它是通过关系构成的。"
+      "title": "What is a non-foolish risk?",
+      "source": "Aeon",
+      "reason": "未归入五大领域"
     },
     {
-      "title": "‘A sharp flash of light’: the lost memoir of a Hiroshima survivor vividly recalls the blast",
-      "link": "https://theconversation.com/a-sharp-flash-of-light-the-lost-memoir-of-a-hiroshima-survivor-vividly-recalls-the-blast-296512",
-      "date": "2026-12-03 22:19:34+00:00",
-      "summary": "When I was studying Japanese at a university in China in the early 2000s, one of my teachers was a retired Japanese language teacher from Nagasaki, in his seventies. I will never forget how he stood before the class, holding up photos of atomic bomb victims, tears welling in his eyes. As Chinese, we were shocked and deeply saddened by the pain and loss caused by the atomic bomb. On August 6 1945, the first atomic bomb in human history was dropped on Hiroshima, followed three days later by a second atomic bomb on Nagasaki. By the end of 1945, around 150,000 to 246,000 people died, while tens of thousands of hibakusha (atomic bomb survivors) continued to suffer from radiation-related illnesses and social discrimination. My teacher’s message was earnest: he wanted his Chinese students to know what had happened in Hiroshima and Nagasaki – and ultimately, to look beyond historical animosities and work together for world peace. Review: Hiroshima 8:15: The Lost Memoir by Kiyoshi Tanimoto (Ebury Press) Those memories returned to me while reading Hiroshima 8:15: The Lost Memoir , by Kiyoshi Tanimoto (1909–1986), a Hiroshima survivor described as a “rescuing angel” for his tremendous efforts",
+      "title": "Lost and found",
+      "source": "Aeon",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Doulas at the threshold",
+      "source": "Aeon",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The search for dark matter",
+      "source": "Aeon",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The afterlife of certainty",
+      "source": "Aeon",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Plato’s ship of state",
+      "source": "Aeon",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Liberal absolutism",
+      "source": "Aeon",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The vindication of Ernst Mach?",
+      "source": "Aeon",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Ani",
+      "source": "Aeon",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Our vital systems",
+      "source": "Aeon",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The mystery of ‘Green Arabia’",
+      "source": "Aeon",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The roots weaver",
+      "source": "Aeon",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Permission to belong",
+      "source": "Aeon",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "What does it take to see the world with a skater’s eye?",
+      "source": "Psyche",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Understanding seasonal affective disorder",
+      "source": "Psyche",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The last heresy",
+      "source": "Psyche",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Grinding is making you worse",
+      "source": "Psyche",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The happiest people in the world?",
+      "source": "Psyche",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Why catharsis isn’t the answer to anger",
+      "source": "Psyche",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "I think about birds",
+      "source": "Psyche",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The ride of his life",
+      "source": "Psyche",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How to find your way through a cancer diagnosis",
+      "source": "Psyche",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Karl Ove Knausgård: writing for myself",
+      "source": "Psyche",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "What an ancient Chinese parable tells us about caring well",
+      "source": "Psyche",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "More People Keep Their New Year’s Resolutions Than You Might Think",
+      "source": "Nautilus",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Why Did We Put Canaries in Coal Mines?",
+      "source": "Nautilus",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Hubble Spots a Host Star Dramatically Stripping Away a Planet’s Atmosphere",
+      "source": "Nautilus",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Zombie-Ant Fungus Victims Tend to Linger in “Graveyards”",
+      "source": "Nautilus",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All",
+      "source": "Nautilus",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "750-Year-Old Key Lime Found in Ancient Cave",
+      "source": "Nautilus",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Check Out the World’s Largest Telescope Dome Perform Its First Ever Half-Turn",
+      "source": "Nautilus",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The Ultra-Rare, All-White Giant Panda Has Finally Been Captured on Camera",
+      "source": "Nautilus",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Watch the Drift of the Sun’s Arc Over a Full Year",
+      "source": "Nautilus",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Ron Johnson: Building the Apple Store with Steve Jobs",
+      "source": "Farnam Street",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "[Outliers] How to Persuade Like David Ogilvy",
+      "source": "Farnam Street",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Bing Gordon: Learning From Bezos, Jobs, and Spielberg",
+      "source": "Farnam Street",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Jon McNeill: How Elon Musk Makes Decisions",
+      "source": "Farnam Street",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "[Outliers] K.C. Irving: Competing with Giants",
+      "source": "Farnam Street",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Ryan Serhant: How to Get People to Say Yes",
+      "source": "Farnam Street",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "[Outliers] Charlie Munger’s Interview with Todd Combs",
+      "source": "Farnam Street",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Tobi Lütke: AI Agents, Better Decisions, and the Future of Work",
+      "source": "Farnam Street",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Steve Jobs in Exile",
+      "source": "Farnam Street",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Roblox CEO David Baszucki: How to Make Better Decisions by Fixing Yourself First",
+      "source": "Farnam Street",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "The Mindset Behind Building a Great Little Business | Brad Jacobs",
+      "source": "Farnam Street",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "[Outliers] John D. Rockefeller: The Principles Behind The Greatest Fortune in History",
+      "source": "Farnam Street",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "The Best Summary of Atlas Shrugged",
+      "source": "Farnam Street",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How to Repair and Nourish Your Gut | Dr. Giulia Enders",
+      "source": "Farnam Street",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Mental Models That Change How You Think | Bill Gurley",
+      "source": "Farnam Street",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Cuba strikes underline a Trump return to quasi-feudal imperialism in Latin America",
       "source": "The Conversation",
-      "kind": "学术研究",
-      "topics": [
-        "生活方式与精神生活"
-      ],
-      "primary": "生活方式与精神生活",
-      "score": 3.26,
-      "scores": {
-        "resonance": 2.7,
-        "insight": 3.0,
-        "spread": 4.5
-      },
-      "age_days": 25.0,
-      "raw_score": 2.5,
-      "zh_title": "“一道尖锐的闪光”：一名广岛幸存者遗失的回忆录生动地回忆了这次爆炸",
-      "zh_summary": "2000年代初，当我在中国的一所大学学习日语时，我的一位老师是一位来自长崎的70多岁的退休日语老师。我永远不会忘记他站在全班同学面前，举着原子弹受害者的照片，眼里噙着泪水。作为中国人，我们对原子弹造成的痛苦和损失感到震惊和悲痛。 1945 年 8 月 6 日，人类历史上第一颗原子弹在广岛投下，三天后，第二颗原子弹又投在长崎。到 1945 年底，约有 150,000 至 246,000 人死亡，数十人死亡。"
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Is Cuba a threat to the US? Why yesterday’s menace is not today’s danger",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Why has the US attacked Cuba and what could happen next?",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Dinosaurs: the best of 2026 research",
+      "source": "The Conversation",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Clint Eastwood: the Hollywood legend who was never afraid to take risks",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Kaliningrad: Russia’s plan for military buildup needs to be taken with a pinch of salt",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Impasse over UN chief candidate centers on questions over UAE’s role in Sudan that won’t go away",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "By nixing ‘friendly fire’ in favor of ‘incorrect targeting,’ the Pentagon’s rhetorical whiplash is on full display",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "‘Exomoons’ found orbiting planets beyond the solar system could be places to look for alien life – but astronomers need to confidently detect them first",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Ebola survey in DRC reveals what people know and who they trust with their lives",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Gadi Eisenkot’s fragile new government in Israel faces huge challenges",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Two years after the fall of Assad, many of Syria’s wounds remain unhealed",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "AI is helping solve famous ‘Millennium’ math problems – but what are these problems and why do they matter?",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Where’s AI heading in 2027? The trends that may shape the year ahead",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "One of the world’s rarest sharks rediscovered on YouTube after a 100-year mystery",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Trump and Xi’s G20 dinner signals calm, but US-China tensions aren’t going away",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Armed drones could prolong Africa’s wars – and spark new ones",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Ten of the best books of 2026 – according to experts",
+      "source": "The Conversation",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Canada’s ‘trusted partner’ reset with India risks sidelining security and democratic values",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "AI cheating, from smart glasses to wireless earphones, forces South Korea to redesign national exams",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The African humanist tradition undergirding Nobel Peace laureate Navi Pillay’s career in justice",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Do babies know how to sleep? Or do we need to teach them?",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Nobel laureate Francis Halzen on turning Antarctic ice into a cosmic telescope",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Ukraine’s 5 defense options to counter Russia’s brutal air campaign as winter looms",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Coerced forgetting: how China is erasing the memory of the Tiananmen massacre in Hong Kong",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Ancient human relatives butchered a giant elephant 2.6 million years ago – archaeological site provides unprecedented snapshot of hominin behavior",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "AI plushies: Naughty and unnecessary or a nice way of encouraging language use? A comics journalist explores the research",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What is ‘Q Day’ – and is the world’s digital security ready for it?",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "AfD takes power in Saxony-Anhalt: here’s what first far-right victory since 1945 means for Germany and Europe",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Bundibugyo Ebola and the search for a vaccine: inside the largest outbreak of a rare virus",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Tigray’s war drove families into caves and forests – how they lived off nature",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Poland, Estonia, Lithuania and Latvia are fortifying their borders – but local people have mixed feelings",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Netanyahu brought Israel condemnation and isolation. Here’s what a new leader will (and won’t) mean for the region",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Israel has a new prime minister – but the sidelining of Arab parties continues",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Colombia’s peace deal is 10 years old. Its war economy never left",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "UN finding of likely Israeli war crimes in Lebanon may be non-binding – but that doesn’t mean it isn’t important",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "AI breakthroughs in maths and science are posing existential questions for scientists",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Garment workers in Cambodia are feeling the heat from climate change – fashion brands soon will too",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Is Myanmar’s military regime gaining legitimacy from the international community?",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Hundreds of black holes are revealing secrets of the universe",
+      "source": "The Conversation",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How export controls on Nvidia chips are supposed to work to protect US national security",
+      "source": "The Conversation",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "The Top 10 Insights From the “Science of a Meaningful Life” in 2026",
+      "source": "Greater Good",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "How to Feel More Loved",
+      "source": "Greater Good",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Holiday Memories Evolve Over Time",
+      "source": "Greater Good",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Our Favorite Parenting Books of 2026",
+      "source": "Greater Good",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Awe-Makers: How Small Forests Can Make a Big Difference",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Our Favorite Books of 2026",
+      "source": "Greater Good",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "How to Cultivate Hope in Schools When Society Is in Crisis",
+      "source": "Greater Good",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "How Street Art Brings Neighborhoods to Life",
+      "source": "Greater Good",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Midterms Show That Bridging Differences Is a Winning Political Strategy",
+      "source": "Greater Good",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "When Your Doctor Prescribes a Visit to an Art Gallery",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What Happens When Elders Share Their Stories",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Six Factors That Support Mental Health for Black Youth",
+      "source": "Greater Good",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "36 Questions to Spark Intimacy",
+      "source": "Greater Good",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Becoming a Parent Can Change Your Memories of Your Own Parents",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Most Teens Care, So Why Don’t They Always Help?",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The Surprising Connection Between Grief and Gratitude",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How Couples Create Their Own Unique Microcultures",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Can Well-Being Give You Two More Years of Life?",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Are You Making This Common Mistake With Grief?",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How India Is Embracing Social-Emotional Learning",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How Paternity Leave Policies Help Moms, Babies, and Families",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How Ideas of Masculinity Might Affect a Country’s Well-Being",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How Positive Psychology Can Influence Public Policy",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Why Sending Reels Is More Meaningful Than You Think",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Happiness Break: A Meditation to Help You Sit With Grief",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Four Practices to Help You Feel More Engaged at Work",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How Young People Are Researching Issues That Matter to Them",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Can You Learn to Feel More Loved?",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What’s Important to Us When Making Political Decisions?",
+      "source": "Greater Good",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "How to Stay Informed But Not Overwhelmed by Election News",
+      "source": "Greater Good",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Ten TV Series That Highlight the Best in Humanity: 2026",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What a Fictional Robot Can Teach Us About Care",
+      "source": "Greater Good",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Why Letting Your Mind Wander Is a Boon for Creativity",
+      "source": "APS",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "It Takes More Than the Individual",
+      "source": "APS",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What Does It Mean to Have a Meaningful Life?",
+      "source": "APS",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Student Notebook: What Art Therapy Taught Me About Psychological Methods",
+      "source": "APS",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Moving On Up? Children Understand the Realities of the American Dream",
+      "source": "APS",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Member Spotlight: Olivia Atherton’s Exploration of Personality Across the Lifespan",
+      "source": "APS",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How Do Infants Develop Aesthetic Preferences? And What Is Happening in Their Brains as They Do?",
+      "source": "APS",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "View the I-Frame vs. S-Frame Roundtable Discussion",
+      "source": "Behavioral Scientist",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Frontiers: A Roundtable Discussion on the I-Frame vs. S-Frame Debate",
+      "source": "Behavioral Scientist",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "What It’s Like to Be…a Mail Carrier",
+      "source": "Behavioral Scientist",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What It’s Like to Be…a Hotshot",
+      "source": "Behavioral Scientist",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Journey to Robbers Cave",
+      "source": "Behavioral Scientist",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Behavioral Scientist’s Summer Book List 2026",
+      "source": "Behavioral Scientist",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "What It’s Like to Be…a Flight Attendant",
+      "source": "Behavioral Scientist",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "I’m Afraid to Say I’m Depressed Again",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Stuck in a Rut? Make Your Habits Too Small to Fail",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "5 Lessons Learned After Caring for a Childless Elder",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "What If the Universe Isn’t What We Think It Is?",
+      "source": "Psychology Today",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Create Some Moments of Silence",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Myth of the 32-Hour Day",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Why We Sometimes Listen to Someone Who Knows Less",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "AI Is Catching Bad Science—Here's How to Spot the Good",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Healing Power of Ritual",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Some 'Dating Sunday' Do's and Don'ts for Jan. 3",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How to Care for Your Brain This January—the Scottish Way",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "5 Questions for Courageous Listening",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Dangers of Moral Certainty",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Should You Really Tackle Your Hardest Tasks First?",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "7 Resolutions for Better Sex in 2027",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Who Gets to Decide What Counts as Real Sex?",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "2 Types of Conflict and How to Handle Them",
+      "source": "Psychology Today",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Why \"If We Lose, Evil Wins\" Is So Dangerous",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Is a Childfree Christmas Less Merry?",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
     },
     {
       "title": "The Arrival Trap",
-      "link": "https://www.psychologytoday.com/us/blog/the-other-side-of-the-white-coat/202612/the-arrival-trap",
-      "date": "2026-12-28 16:53:46+00:00",
-      "summary": "I thought becoming a doctor would finally make me happy. Here is why it didn't, and the lessons I have learned about where happiness is actually found.",
       "source": "Psychology Today",
-      "kind": "个人观点",
-      "topics": [
-        "心理学哲学与认知"
-      ],
-      "primary": "心理学哲学与认知",
-      "score": 3.04,
-      "scores": {
-        "resonance": 3.0,
-        "insight": 1.0,
-        "spread": 6.0
-      },
-      "age_days": 0.2,
-      "raw_score": 2.0,
-      "zh_title": "到达陷阱",
-      "zh_summary": "我以为成为一名医生最终会让我快乐。这就是为什么没有实现的原因，以及我学到的关于真正找到幸福的教训。"
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
     },
     {
-      "title": "The Hottest Book to Carry Around in 2027",
-      "link": "https://www.theatlantic.com/newsletters/2026/12/must-read-book-2027-memoirs-ulysses-grant/689957/?utm_source=feed",
-      "date": "2026-12-28 22:00:00+00:00",
-      "summary": "Do you need to get anyone a gift for any reason whatsoever? Your mother, your husband, your landlord, a passing acquaintance, an enemy, yourself? Consider The Personal Memoirs of Ulysses S. Grant . It is guaranteed to delight. First, it is a sturdy book, with heft to it, even if you get it in paperback, as I did. This means that it combines all the benefits of a book with the benefits of a brick. In a pinch, it can be used as a bludgeon or hurled as a projectile (it also contains useful information about battle tactics, which can help you in weaponizing it). If you are a woman reading in a bar or on the subway, and the fact that you are reading The Personal Memoirs of Ulysses S. Grant attracts the attention of, say, a man who wants to engage you in conversation, robbing you of precious minutes that could be spent reading about the Battle of Cerro Gordo, you can brandish the book menacingly in a way that you simply cannot do with The Sun Also Rises . Also, Ernest Hemingway wishes he could write like Ulysses S. Grant. Gertrude Stein (whose approval Hemingway sought) liked the former president’s book so much that she said, “I cannot think of Ulysses Simpson Grant without tears.” Anyon",
+      "title": "8 Million Americans Using Psilocybin. What Could Go Wrong?",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Why New Year's Resolutions Fail (And What to Do Instead)",
+      "source": "Psychology Today",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Remember the Maine",
       "source": "The Atlantic",
-      "kind": "媒体报道",
-      "topics": [
-        "生活方式与精神生活",
-        "女性成长与现实生活",
-        "心理学哲学与认知"
-      ],
-      "primary": "生活方式与精神生活",
-      "score": 3.98,
-      "scores": {
-        "resonance": 5.2,
-        "insight": 1.5,
-        "spread": 5.5
-      },
-      "age_days": 0.0,
-      "raw_score": 7.8,
-      "zh_title": "2027 年最热门的随身携带书籍",
-      "zh_summary": "您是否需要出于任何原因给别人送礼物？你的母亲，你的丈夫，你的房东，一个熟人，一个敌人，还是你自己？考虑一下尤利西斯·S·格兰特的个人回忆录。保证让您满意。首先，它是一本坚固的书，有分量，即使你像我一样是平装本。这意味着它结合了书的所有优点和积木的优点。在紧要关头，它可以用作棍棒或作为射弹投掷（它还包含有关战斗策略的有用信息，可以帮助您将其武器化）。如果你是一位在酒吧读书的女性"
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Trump’s One Moment of Inadvertent Candor",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Why Did Trump Strike Cuba Now?",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Trump’s Attack on Cuba Proves That He’s No Jack Kennedy",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Trump Makes His Move on Cuba",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Put Your TV on Wheels",
+      "source": "The Atlantic",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "America at a Turning Point",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Get Ready for Heat Like Human Civilization Has Never Known",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "The Strange Case of the First Amendment’s Press Clause",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "The President’s Own Pep Band",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "The Questions Trump Needs to Ask Before Invading Cuba",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Cityscape",
+      "source": "The Atlantic",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Do Atheists Have Belief?",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "A Year in Review",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "A Delicious Warning About Clinging to the Past",
+      "source": "The Atlantic",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Photos: The Year in Volcanic Activity",
+      "source": "The Atlantic",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What Americans Ate This Year",
+      "source": "The Atlantic",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The Most Outrageous Member of Congress Hasn’t Even Been Sworn In Yet",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Your AI Agent Isn’t Working for You",
+      "source": "The Atlantic",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "The Most Popular HBR IdeaCast Episodes of 2026",
+      "source": "HBR",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "The Charts That Help Explain 2026",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "When Hedging Makes Marketing Language More Persuasive",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The 10 Most Popular HBR Articles of 2026",
+      "source": "HBR",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "The B2B Acquisition Tactics Fraying Customer Trust",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Our Favorite Management Tips of 2026",
+      "source": "HBR",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Think Scientifically. Act with Confidence.",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "What Does AI Really Mean for SaaS Companies?",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Best of IdeaCast: The Right Way to Form New Habits",
+      "source": "HBR",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "When Green Means Cheaper, Faster, and Better",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Investment Is Pouring into AI. What Does That Mean for Everyone Else?",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "2026: The Year of Overwork and Overwhelm",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "3 M&A Earnout Traps that Can Result in Litigation",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Leading in Your Second Language",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Large Companies Can Reinvigorate Growth and Value Creation",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Nvidia’s Governance Crisis Is a Warning for Boards",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "AI Is Rewriting the Economics of Fraud",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Research: Feedback Can Backfire When It’s Too Specific",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Companies Can’t Just Adopt AI. They Need to Rethink How They’re Organized.",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Buried in “Time Confetti”",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Chatbots Can Build Brand Loyalty—or Break It",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Strategy in the AI Era and the Enterprise’s Decision Architecture",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "When AI Is (and Isn’t) the Right Tool for Understanding Employee Feedback",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Use “Forensic Referencing” to Hire the Right Leader",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Why Aren’t Activist Investors Targeting Nvidia?",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Biggest Return on AI Will Come From People",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "4 Mistakes to Avoid When Launching a Breakthrough Product",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Innovation Summit 2026: IDEO’s Mike Peng on How to Lead Innovation",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Digital Public Infrastructure Is Reshaping Emerging Markets",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Is Your Sales Team Built for the AI Era?",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "AI Is Making Risk Tolerance a Core Leadership Skill",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Tax Authorities May Know More About Your Business Than You Think",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "From Functional Expert to Strategic Thinker",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Inside Bairong’s Bet on a Performance-Based AI Workforce",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "TSMC Founder Morris Chang on Building a Company the World Depends On",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What Made Warren Buffett a Trusted Leader",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Graduating AI Agents: The Data Access Question Every Leader Needs to Answer First",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Help Your Employees Reclaim Focus",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What Every Board Needs to Know About Quantum Computing",
+      "source": "HBR",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Why Skills Determine Who Controls AI in Financial Services",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Board Reviews Should Look Beyond the Boardroom",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Research: How Companies Are Organizing Work Around Agents",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Innovation Summit 2026: HCLTech’s C Vijayakumar on Pivoting for the AI Era",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Can Nvidia’s Board Govern Jensen Huang?",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "What Warren Buffett Taught Us About Management",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Hidden Reason Banking AI Falls Short of Its Promise",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Companies Are Cutting Design Budgets to Pay for AI—and It’s Costing Them",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "AI Makes Individuals Faster but Teams Slower",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The True Cost of AI and the Value Required to Justify It",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Why Organizations Need an Agentic AI Detection and Response Strategy That Protects All Domains",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "AI Agents Are Changing Cybersecurity Risk",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The Ripple Effects of Gratitude",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Convergence Will Reshape Competitive Advantage",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Why More AI Tools Can Make Work Feel Harder",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Cost of Avoiding Difficult Conversations",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "An AI Supplier Wants Your Data. Here’s How to Negotiate.",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Most CEOs Join the Board When They Step Down. That’s a Mistake.",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Gen AI Is Giving Superstar Companies an Even Bigger Edge",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The 10 Most Popular HBR Articles of November 2026",
+      "source": "HBR",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "When Your Employees Resist AI",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Leading Others Without Losing Yourself",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Research: When Leaders Practice Gratitude, It Spreads Through Their Organization",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Innovation Summit 2026: FedEx’s Raj Subramaniam on Innovating at the Speed of Global Commerce",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Do Your Employees Want Time or Money?",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What Will You Stop Doing Under Your New Strategy?",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Recruiting and Retaining Cybersecurity Talent at Walmart",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Who Can Say No to the Founder? A Strong Second-in-Command.",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "What the Volatility of the AI Trade Means for Your Company",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "When a CEO Becomes Bigger Than the Company",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "When CEO Comebacks Succeed—and When They Fail",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "We’re Seeing the Costs of Moving Fast",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How the Best Leaders Develop an Enterprise Mindset",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "A Better Way to Foster Rigorous Debate in the Boardroom",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Case for “Small AI”",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "In Regulated Industries, AI Without Certainty Is Just Risk",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How 3 Brands Bought in on the “Grand Theft Auto VI” Hype",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Our Favorite Management Tips on Managing Change Fatigue",
+      "source": "HBR",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Why Tariffs Aren’t Bringing Factories Back to the U.S.",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Innovation Summit 2026: Block’s Jack Dorsey on Building a Company Around Intelligence",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Position Your Product So Regulators Say Yes Faster",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "5 Habits for Keeping Up with an Ever-Increasing Workload",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Is Your Company Ready for Decentralization?",
+      "source": "HBR",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How to Test Your Startup’s Biggest Assumptions",
+      "source": "HBR",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Five ecommerce trends in 2027: How agentic AI will reshape the way we shop",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Leading change at a legacy institution: Lessons from the World Bank",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Economic conditions outlook, 2026",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "China’s Rising Fashion Stars: From Domestic Champions to Global Challengers",
+      "source": "McKinsey",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How agentic modernization can break the tech-debt spiral to enable AI at scale",
+      "source": "McKinsey",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Beyond backup: The new economics of battery storage at AI data centers",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Agents need master data management, and it needs them",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "McKinsey Global Institute: 2026 in charts",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Europe on the move: A conversation with EQT’s Christian Sinding",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The trust imperative: Getting AI-era financial metrics right",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Rethinking work for the AI era: A conversation with UKG’s Prakash Kota",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Visma is building a software business for the AI era",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "State of Customer Care 2027: Leaders pull ahead in race to agentic value",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "A new way to forecast and shape the future",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "High five: Scrolling through 2026",
+      "source": "McKinsey",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "AI’s next power play: Perspectives on the future of AI infrastructure",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Scaling agentic AI across the healthcare revenue cycle",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Supply chain resilience in a semiconductor-powered world",
+      "source": "McKinsey",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How AI Labs at Salesforce is putting AI to work across the enterprise",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Business value and disruption from AI",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Why OpenAI’s chief economist is bullish on humans",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Muffet McGraw on winning: Let the team own the goal",
+      "source": "McKinsey",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Don’t sell to yesterday’s tourist: Ten new shifts in Chinese travel",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The next phase of AI infrastructure",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Putting AI to work when disaster strikes",
+      "source": "McKinsey",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Where physical and digital AI meet: A talk with Trimble CEO Rob Painter",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Granularity of growth in a turbulent era",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Mastering the high-stakes art of pharma production ramp-ups",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "‘Guardrails before scale’ key to speed in agentic software development",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "2026: The year in charts",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How to succeed in a shifting cementitious, concrete, and aggregates market",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The new CPG growth equation: Global scale, local relevance",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "2026: Overall top ten insights",
+      "source": "McKinsey",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Fit for the race: The anatomy of an AI-native organization",
+      "source": "McKinsey",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "⚡Striking findings from 2026",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Most Americans Have Been to a Concert; Fewer Have Played an Instrument",
+      "source": "Pew Research",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Since 2016, Americans Have Become Much Less Likely to Say They Closely Follow the News",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "🤖 What we learned about AI this year",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "What We Learned About AI in 2026",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Our last newsletter of 2026",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Our Favorite Data Visualizations of 2026",
+      "source": "Pew Research",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Stay-at-home moms and dads in America",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Which U.S. Religious Groups Tend to Have the Most Children?",
+      "source": "Pew Research",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The ‘Religious Left’: A Look at Religion Among Democrats",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Striking Findings From 2026",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Religious Composition by Country, 2010-2020",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "🏠 Who are America’s stay-at-home parents?",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Latter-day Saints Tend to Have More Children, and Atheists and Agnostics Fewer, Than Americans Overall",
+      "source": "Pew Research",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How Americans use search engines to get news",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "About 1 in 5 U.S. Mothers Living With a Partner Are Stay-at-Home Moms",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "What is your civic personality?",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Americans’ Views of AI Turned More Negative in 2026",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Appendix: Detailed tables",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Acknowledgments",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Americans Increasingly Say They See AI Summaries in Search Results",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Share of Americans Who Get News From AI Chatbots Has Ticked Up Since 2025",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Acknowledgments",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "How Americans Use Search Engines to Get News",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Appendix A: Detailed table",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Acknowledgments",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Americans Like Other Countries’ Food, Athletes and Music More Than Their Politics",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "❄️ How Americans celebrate the holidays",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Key finding: Few Americans have confidence in tech company leaders to act in the public’s best interests",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Americans followed the 2026 midterm results",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Americans Celebrate and Feel About the Holidays",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Acknowledgments",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Following the Midterms, Most Latino, Black and Asian Adults View Democrats’ Plans Favorably",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Acknowledgments",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "🔵🔴 Split Senate delegations in the new Congress",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "How Americans feel about the midterms",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Carousel: Americans’ views of economic policy in 2026",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Can AI Research Tools Help Code Data About Restrictions on Religion?",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Acknowledgments",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Americans Increasingly See Strains in U.S.-Germany Ties as Germans Remain Pessimistic",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Americans Followed the 2026 Midterm Results",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Acknowledgments",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "74% of U.S. Latinos Say They’ve Seen or Heard About ICE Activity in Their Local Area",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Democratic Wave Sweeps In More Split Senate Delegations",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "🌍 Projecting the future of world religions",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Democrats Won Senate Races in 10 States Trump Carried in 2024. How Uncommon Is That?",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "How the 2026 Midterms Played Out on Kalshi and Polymarket",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Dating Attitudes of Single Black Americans",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "McClatchy turns to AI after local newspaper layoffs",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Democrats’ Optimism About the Party’s Future Rebounds as GOP Optimism Drops to Decade Low",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Americans View Trump, Key Administration Officials and Democratic Congressional Leaders",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Acknowledgments",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Broad Satisfaction With 2026 Midterm Election Administration",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "In Wake of Democrats’ Midterm Victory, Majority of Americans Approve of the Party’s Policies and Plans",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Can AI Stand In for Human Survey-Takers?",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "The Future of World Religions, 2020-2070",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Data Explorer: The Future of World Religions",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Two-Thirds of Americans Disapprove of Trump’s Handling of the Russia-Ukraine War",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Q&A: How Pew Research Center Projects Religious Groups’ Future Growth or Decline",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Islam Will Soon Be the World’s Largest Religion, but Christianity Will Keep Growing Too",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Key Factors Shaping the Global Future of Religions",
+      "source": "Pew Research",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The Future of the Global Jewish Population",
+      "source": "Pew Research",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "The Future of Religion in the Asia-Pacific Region",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Future of Religion in Europe",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Future of Religion in Latin America and the Caribbean",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Future of Religion in North America",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Acknowledgments",
+      "source": "Pew Research",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Methodology",
+      "source": "Pew Research",
+      "reason": "标题为方法/附录/说明类，非选题"
+    },
+    {
+      "title": "Religious Composition by Country, 2010-2070",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "At Least 10 States Require In-Person Businesses to Accept Cash",
+      "source": "Pew Research",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+      "source": "BBC News",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+      "source": "BBC News",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "What we know so far about US attack on Cuba",
+      "source": "BBC News",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Putin admits Russian cruise missile entered Finnish airspace",
+      "source": "BBC News",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Special educational needs reform rollout 'patchy', minister says",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Be vigilant for end-of-year heart attack spike, NHS warns",
+      "source": "BBC News",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "British couple in Iran sign letter appealing for help",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Sir Tony Robinson to join EastEnders for special appearance",
+      "source": "BBC News",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "'Fireball' meteor shower to end the year and start 2027",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Brilliant Bedingham leaves England needing history",
+      "source": "BBC News",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How Canada is turning its cultural hits into a soft power play",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "I travelled six hours a day to watch my husband die",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Papers: Trump's 'Cuban missile crisis' condemned",
+      "source": "BBC News",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Man accused of teen's murder appears in court",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Hibs hit with double stand closure over pyro displays",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "1,000 goals would top winning Ballon d'Or - Ronaldo",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Former fetish club site could reopen as church",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Download now",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Famous fans celebrate 50 years of Aardman's animation magic",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Stokesian Sonny shows he can handle the heat",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Second seed Van Veen out after superb Gurney comeback",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Horner in the running to be Ferrari team boss",
+      "source": "BBC News",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+      "source": "BBC News",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+      "source": "BBC News",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "McParland hat-trick helps Northampton past Quins",
+      "source": "BBC News",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "We found 16 after-Christmas deals that rival Black Friday prices",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Return, regift, resell: what to do with presents you don’t want",
+      "source": "Guardian Life&Style",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The party that went wrong: my ‘surprise!’ baby shower",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The party that went wrong: the birthday so embarrassing it took me 20 years to recover",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The resolution I kept: I decided to call my dad once a week – and our connection deepened",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How to survive the limbo between Christmas and new year? Never, ever try to change a ‘festive tradition’ | Emma Brockes",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Cider, fire and Morris dancing: the boisterous world of England’s winter Wassail ceremonies",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Why we built a 40ft garden in the shape of a vulva",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Are herbal teas actually good for you? Experts weigh in",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Can getting caught in the rain give you a cold?",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Cadaver fat, boy kibble and parasite cleanses: the 20 biggest wellness trends of 2026",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Coming clean: do you really need to use a washcloth when you shower?",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How not to be overwhelmed",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The horrors of ‘rebel canning’ and how to preserve food safely",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "I tried the new Anydeli plastic-free containers: ‘The perfect food storage finally exists’",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The best blenders in the US: for smoothies, frozen drinks and more",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The laces are a lie. These covert hands-free shoes fool everyone",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "‘Opposites don’t attract’: Adam Grant on how to strengthen friendships and make new ones faster",
+      "source": "Guardian Life&Style",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Tired all the time? What to know about B12 and if it actually boosts energy levels",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Is having urine the color of Mountain Dew normal?",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How to start eating plant-based, without missing out on nutrients or foods you enjoy",
+      "source": "Guardian Life&Style",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "‘It’s about controlling your entire body’: how to start doing handstands",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "‘A rug helps anchor all the pieces’: how to start decorating your home",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Finger shoes, ballhogs and the Napoleon jacket",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Jess Cartner-Morley on fashion: low-slung jeans are back – but don’t panic",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Sali Hughes on beauty: the eyeliners that stay put all day long",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Ski jacket for a stroll in the local park? Welcome to ‘Euro winter’",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How hype culture came for the humble hairbrush",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Jess Cartner-Morley on fashion: how to nail the day-to-night party dressing",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Sali Hughes on beauty: the trout pout is over – here’s how to create a more subtle fuller lip",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "‘Equal parts comfort and cool’: how jeans returned to the fashion limelight",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Lemongrass poussin, celeriac som tam and passion fruit creme brulee: Ravinder Bhogal’s New Year’s Eve recipes",
+      "source": "Guardian Life&Style",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Helen Goh’s recipe for chocolate ice-box tiramisu cake | The sweet spot",
+      "source": "Guardian Life&Style",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "How to make the perfect raw brussels sprout salad – recipe | Felicity Cloake's How to make the perfect…",
+      "source": "Guardian Life&Style",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Georgina Hayden’s recipe for Christmas leftover veg tarte tatin",
+      "source": "Guardian Life&Style",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Can we just not? A manifesto on defeating the AI apocalypse with laziness",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The year the big tech backlash got real",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Cash for cachet: tech bros are buying their way into fashion and film",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Australia’s most memorable red carpet looks of 2026 – in pictures",
+      "source": "Guardian Life&Style",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Yule look great: what to wear on Christmas Day",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Desk to dancefloor: what to wear to the work Christmas party",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Fashion awards 2026 – in pictures",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Cold comfort: what to wear with a cardigan",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "‘A window into imagination’: the magic of Macy’s Thanksgiving Day Parade – in pictures",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Veruschka, one of the world’s first supermodels – a life in pictures",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Indelible art: the punk tattoo artist preserving an ancient Thai tradition – in pictures",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Homes for sale close to cosy pubs in England – in pictures",
+      "source": "Guardian Life&Style",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
+      "source": "Guardian Books",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Tom Gauld’s bookish board game – cartoon",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "How to Begin by Edmund de Waal review – what does it take to become an artist?",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Children’s and teens roundup – the best new picture books and novels",
+      "source": "Guardian Books",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "The 100 best novels of all time",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "What we’re reading: Min Jin Lee, Benjamin Myers, Yiyun Li and Guardian readers on the books they enjoyed in November",
+      "source": "Guardian Books",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Wilderness Songs by Justin Anderson review – a guide to the music of nature",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Music Sets You Free by Ryuichi Sakamoto review – a synth pop pioneer’s testament",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Adventures of Cliff Booth by Quentin Tarantino review – spot the differences from the film",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "The Adventures of Natsuko by Yukio Mishima review – everything about the Japanese great’s early novel is a surprise",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Solace in Winter by Mary Lawson review – ‘the Canadian Elizabeth Strout’",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Children’s and teens roundup – the best new picture books and novels",
+      "source": "Guardian Books",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Children’s and teens roundup – the best new picture books and novels",
+      "source": "Guardian Books",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Children’s and teens roundup – the best new picture books and novels",
+      "source": "Guardian Books",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "Children’s books roundup – the best new picture books and novels",
+      "source": "Guardian Books",
+      "reason": "清单体/合集，不适合单条选题"
+    },
+    {
+      "title": "‘Being hated is very bracing’: Helen Garner on surviving three marriages and being called a ‘rotten feminist’",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Elizabeth Gilbert: ‘The chaos and perversion of Alice in Wonderland creeped me out’",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Can we afford to stop growing?",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Where to start with: John Berger",
+      "source": "Guardian Books",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Experiences of racism are linked to depression and suicidal thoughts among Colorado teens",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What actually prevents school gun violence? Public health research points beyond door locks and security cameras",
+      "source": "Conversation Health",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Nearly 700 flu cases a week in Allegheny County: Why the holidays are sick season in Pittsburgh",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Benin’s progressive abortion law has improved safety and visibility, but barriers still limit access",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Why blaming unvaccinated rural communities for the measles outbreak misses the problem – and maybe even the solution",
+      "source": "Conversation Health",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "How Pittsburgh scientists are helping hospitals catch infections before they spread",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "A natural health service: how national parks can improve health and wellbeing",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Malaria changed us more profoundly than we thought: the impact of malaria on early human populations",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What would Australia’s first Ebola case mean? Do we have a plan?",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Ebola’s return shows the cost of Africa’s broken promise to fund health",
+      "source": "Conversation Health",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Some Pittsburgh families keep heating bills low by living in the cold – and energy aid may miss them",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "What puts children at risk of meningitis B and how can parents protect them? Expert Q&A",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Canada faces interconnected health challenges: 3 ways to set proactive priorities",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Reliable electricity reduces deaths in health facilities: DRC study shows how much is enough to save lives",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Ending AIDS by 2030: five essential reads on Africa’s progress and challenges",
+      "source": "Conversation Health",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Should you correct a friend’s health myth? Ask yourself this question first",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "We need to talk about young people’s sexual wellbeing – here’s why",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Safe baby sleep advice: is it realistic for South African families?",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Young Americans have no memory of AIDS at its worst – they’re still at risk of infection, even when HIV doesn’t feel like a threat",
+      "source": "Conversation Health",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "South Africa’s diabetes crisis calls for people at risk to be identified earlier",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "A brief history of the food pyramid – and its many false starts",
+      "source": "Conversation Health",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Climate change and funding cuts threaten malaria targets: what SADC countries can do",
+      "source": "Conversation Health",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "From Kenya to France: how face masks are becoming a rallying symbol",
+      "source": "Conversation Health",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Are we starting statins too late? A study of nearly 20,000 young adults offers clues",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Scientists discover a strange form of magnetism that exists in just one dimension",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Moon rocks sealed since 1972 reveal a chemical signature unlike anything on Earth",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "A bizarre contagious cancer is spreading from fish to fish",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Strange distortions in cosmic light could unmask dark matter",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "A common mineral may hold the key to shutting down gut inflammation",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Scientists discover a surprisingly human trait in baboons",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "This simple upgrade to the Mediterranean diet cuts diabetes risk by 31%",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Blocking just one protein supercharges the immune system against cancer",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "A common eye health supplement could supercharge cancer treatments",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Hardly anyone uses this surprisingly simple way to lower blood pressure",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "UNESCO warns that a Mediterranean tsunami is inevitable",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Boosting one protein helps the brain clear its own Alzheimer’s plaques",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Stanford scientists discover a surprising seafood that may reverse signs of aging",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Rare 140,000-year-old bone reveals new secrets of a mysterious human relative",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Human skin inspires an ingenious new coating that fights fire and repels water",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "AI may have solved one of math’s greatest mysteries, but no human understands the proof",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Vitamin D could cut cancer deaths by 13%, but only for certain people",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "No colonoscopy needed? New stool test detects 90% of colorectal cancer cases",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "These 3 common sleep habits may be quietly aging your brain",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Autism’s many genetic causes may share a surprising biological connection",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Eating more fiber helps lower blood pressure, and we may finally know why",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "One of the biggest ozone holes in nearly 50 years has formed over Antarctica",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "James Webb’s mysterious Little Red Dots may not be what we thought",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+      "source": "ScienceDaily",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Scientists find a surprisingly effective way to reduce irregular heartbeats",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Two natural molecules could rival Ozempic with fewer side effects",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Ordinary wood transformed into a transparent, flexible supermaterial that rivals aluminum",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Eating less sugar early in life may protect your mental health for decades",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "This bacteria-powered computer gets more powerful as it grows",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Ozempic may become less effective every time you stop and restart it",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Beetroot juice linked to 70% fewer serious complications in high-risk pregnancies",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Scientists discover a bizarre worm that deletes 61% of its own DNA",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Scientists discover a better way to make materials glow in the dark",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Scientists discover a hidden weakness in “forever chemicals”",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "AI can predict your risk of death from just one photo of your face",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Scientists discover the secret behind the tiny sparks that may have started life on Earth",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Why do some people develop an irregular heartbeat 40 years too early?",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Engineers create revolutionary new sound technology that could transform music",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Honeybee semen contains a secret weapon against a deadly parasite",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Ancient “penis worms” hold genetic secrets from the dawn of animal life",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Astronomers accidentally discover the most chemically pristine galaxy ever seen",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Scientists discover a strange Arctic microbe that eats like an animal and captures carbon like a plant",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Arctic sea ice is hiding far more life than scientists expected",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "A star hurtling around a black hole could reveal where Einstein’s theory breaks down",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Scientists may have found a way to stop Parkinson’s in its tracks",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Goodbye plastic? Scientists grow a supermaterial that rivals metal in strength",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "146,000-year-old discovery reveals the hidden genius of ancient humans",
+      "source": "ScienceDaily",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "AI could spot early signs of Alzheimer’s in under a minute",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Scientists discover a hidden cause of diabetes in a long-ignored part of our DNA",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Your pet may not be the stress reliever you think it is",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "source": "ScienceDaily",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Concurrent risks of heat stress and multipollutant exposure.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Endurance exercise in hypoxia elicits post-exercise hypotension despite lower mechanical workload in male adults.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Community-based multicenter investigation of systemic condition and lifestyle risk factors for dry eye disease in Indonesia.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Internalized weight stigma and physical activity among adolescents in mainland China: a systematic review and meta-analysis.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Improving IMU-based energy expenditure estimation: the importance of including age-specific training data.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Association between daily toothbrushing and chronic diseases among older adults in Sichuan, China: a cross-sectional study.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Physical activity and mobile phone dependence in college students: the mediating role of social anxiety and the moderating role of positive psychological capital.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Cost, proximity, and professional support in public sport services: a randomized factorial experiment in China.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "A Saliva-Coated Plate Assay for Modeling Streptococcus mutans-Candida albicans Dual-Species Biofilm Interactions.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Identification of key residues underlying two major functional phenotypes of human MICA polymorphic molecules.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Draft genome sequence of Lactiplantibacillus plantarum RAMULABWGS03 isolated from the human oral cavity: genomic insights into probiotic-associated traits.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Genesis of intrinsic ammonia and its roles in broiler chickens.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Age-related multimodal brain changes in cerebral perfusion, spontaneous activity, gray matter structure, and neurovascular coupling: A cross-sectional study in healthy aging.",
+      "source": "PubMed",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Best practices for inclusive fNIRS research across the research cycle.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "The Specification Gap: What the United Nations Committee on Economic, Social and Cultural Rights Asks States to Measure on the Right to Health, 2014-2024.",
+      "source": "PubMed",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Global trends in research on obesity-related adipose tissue inflammation in the context of weight gain, weight regain, and weight cycling: a dual-database bibliometric analysis.",
+      "source": "PubMed",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Disentangling chemical effects from behavioral confounding: an orthogonal analysis of a urinary biomarker mixture and child hyperactive tendencies.",
+      "source": "PubMed",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Nutrition as a cross-cutting pillar of lifestyle medicine for frailty prevention and healthy aging in older adults.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Relationship Between Social Isolation, Loneliness, and Systemic Inflammation: A Scoping Review of Biological Signatures and Clinical Outcomes.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Associations Between Companion Animal Caregiving Characteristics and Perceived Stress Among Chinese Older Adults: A Multicenter Cross-Sectional Study.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Midlife Vascular and Lifestyle Determinants of Late-Life Cognitive Decline and Dementia: A Life-Course Prevention Framework with a Gulf (GCC) Perspective.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Climate-adaptive health sojourning on the Tibetan Plateau margin: pathways to bridge healthy aging and socio-ecological sustainability.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Obscured Rhythms: Using Rhythmanalysis to Understand How Symptoms Associated With Menopause Shape Everyday Experiences of Physical Activity.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Optimizing Healthspan in Women: A New Paradigm for Successful Aging through the Menopausal Transition.",
+      "source": "Europe PMC",
+      "reason": "时政敏感话题，偏离账号定位"
+    },
+    {
+      "title": "Changes in Body Composition During the Menopausal Transition and Cardiovascular Health Implications: A Contemporary Review.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Associations of perceived discrimination and perceived preferential treatment based on age with life satisfaction, loneliness and self-rated health: results from the 45 and Up Study.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Comprehensive spa care as a multimodal intervention for healthspan-related outcomes: A scoping review.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Lifestyle interventions on Alzheimer's disease and related dementias: Social and structural determinants of implementation effectiveness and sustainability.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Editorial: Enhancing quality of life in long-term care: social, psychological, and technological innovations.",
+      "source": "Europe PMC",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "Changes in sleep quality and body composition following a multimodal lifestyle intervention in older women: a single-arm pilot study.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "A concept analysis of sleep quality among older adults with cognitive frailty.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Toward a multidimensional fitness paradigm: a critical review and agenda for science, practice, and policy.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Qualitative content analysis of mental-behavioral health problems and resilience of the elderly and home caregivers.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Psychological Frailty in Later Life: A Critical Narrative Review of Integrative Interventions and the Proposed RESERVE-7 Heuristic.",
+      "source": "Europe PMC",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "LONELINESS IS INVERSELY ASSOCIATED WITH EXERCISE AND SLEEP APNEA IN OLDER WOMEN AT RISK FOR ALZHEIMER’S DISEASE",
+      "source": "Crossref",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "Work outcomes in midlife women: the impact of menopause, work stress and working environment",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "Women, Work, and the Road to Resilience: Working Women at Midlife and Beyond",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "Race and Financial Strain are Independent Correlates of Sleep in Midlife Women: The SWAN Sleep Study",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "Midlife Career Change",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "Sleep in Midlife Women",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "Resilience in midlife and aging",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "Modeling factors that influence exercise and dietary change among midlife Australian women: Results from the Healthy Aging of Women Study",
+      "source": "Crossref",
+      "reason": "主题偏离（医疗/生态/体育/商业科技等无关内容）"
+    },
+    {
+      "title": "",
+      "source": "Crossref",
+      "reason": "未归入五大领域"
+    },
+    {
+      "title": "On the Move: Exercise, Leisure Activities, and Midlife Women",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "Midlife Women",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "Midlife Career Transitions for Women",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "The day-to-day bidirectional association of sleep with positive and negative affect in midlife postmenopausal women",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
+    },
+    {
+      "title": "Review: The Sociality of Sleep: Conversations with Midlife Working-Class Women from Mexico — R0/PR3",
+      "source": "Crossref",
+      "reason": "仅获取题录元数据，无可读摘要，不可作为候选"
     }
   ]
 }
