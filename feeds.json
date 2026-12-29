@@ -4,6 +4,7 @@
     "url": "https://aeon.co/feed.rss",
     "kind": "个人观点",
     "weight": 2.0,
+    "category": "life",
     "note": "哲学、心理学、长文；观点密度最高，适合做「换一个角度理解一件事」"
   },
   {
@@ -11,6 +12,7 @@
     "url": "https://psyche.co/feed.rss",
     "kind": "个人观点",
     "weight": 2.0,
+    "category": "life",
     "note": "Aeon 姊妹站，心理学概念与自我调节，转化率最高"
   },
   {
@@ -18,6 +20,7 @@
     "url": "https://nautil.us/feed",
     "kind": "媒体报道",
     "weight": 1.0,
+    "category": "life",
     "note": "科学与人性的交界，用来找「反常识的小知识」开场"
   },
   {
@@ -25,6 +28,7 @@
     "url": "https://fs.blog/feed/",
     "kind": "个人观点",
     "weight": 1.2,
+    "category": "life",
     "note": "判断力、决策、长期主义，适合讲「中年以后怎么想事」"
   },
   {
@@ -32,6 +36,7 @@
     "url": "https://theconversation.com/global/articles.atom",
     "kind": "学术研究",
     "weight": 1.5,
+    "category": "life",
     "note": "学者写的科普，带作者与所属大学，可信度可标注"
   },
   {
@@ -39,6 +44,7 @@
     "url": "https://greatergood.berkeley.edu/rss",
     "kind": "学术研究",
     "weight": 1.5,
+    "category": "life",
     "note": "伯克利幸福科学中心，幸福、共情、意义感的一手研究"
   },
   {
@@ -46,6 +52,7 @@
     "url": "https://www.psychologicalscience.org/feed",
     "kind": "学术研究",
     "weight": 1.5,
+    "category": "life",
     "note": "心理科学协会官方，研究结论权威，适合做「有依据的观点」"
   },
   {
@@ -53,6 +60,7 @@
     "url": "https://behavioralscientist.org/feed/",
     "kind": "学术研究",
     "weight": 1.3,
+    "category": "life",
     "note": "行为科学长文，社会现象类的解释力强"
   },
   {
@@ -60,6 +68,7 @@
     "url": "https://www.psychologytoday.com/us/front/feed",
     "kind": "个人观点",
     "weight": 1.0,
+    "category": "life",
     "note": "量大，需过滤；适合找具体情绪与关系议题"
   },
   {
@@ -67,6 +76,7 @@
     "url": "https://www.theatlantic.com/feed/all/",
     "kind": "媒体报道",
     "weight": 1.8,
+    "category": "life",
     "note": "文化与社会观察，标题几乎天生适合做视频标题"
   },
   {
@@ -75,6 +85,7 @@
     "base": "https://hbr.org",
     "kind": "媒体报道",
     "weight": 1.5,
+    "category": "life",
     "note": "领导力、职场与转型；注意该源给的是相对链接，靠 base 拼绝对地址"
   },
   {
@@ -82,6 +93,7 @@
     "url": "https://www.mckinsey.com/insights/rss",
     "kind": "调查数据",
     "weight": 1.3,
+    "category": "life",
     "note": "职场、消费、人口结构的调研数据，用来给社会观察上数据"
   },
   {
@@ -89,6 +101,7 @@
     "url": "https://www.pewresearch.org/feed/",
     "kind": "调查数据",
     "weight": 1.8,
+    "category": "life",
     "note": "美国人生活方式、家庭、工作、老龄化的权威调查，最硬的数据源"
   },
   {
@@ -96,6 +109,32 @@
     "url": "https://www.bbc.co.uk/news/rss.xml",
     "kind": "媒体报道",
     "weight": 1.0,
+    "category": "life",
     "note": "只取非政治、与生活相关的部分；BBC Future/Worklife 的 RSS 已关闭"
+  },
+  {
+    "name": "PubMed",
+    "parser": "eutils",
+    "query": "(\"physical activity\" OR exercise OR walking OR running OR \"strength training\" OR \"resistance training\" OR \"weight loss\" OR \"intermittent fasting\" OR sleep OR \"muscle mass\" OR menopause OR \"bone density\" OR metabolism OR sedentary OR meditation OR mindfulness OR mediterranean) AND human[Species] NOT (cancer OR tumor OR patient OR therapy OR treatment OR drug OR surgery OR infection OR vaccine OR virus OR pregnancy OR infant OR pediatric OR dementia OR stroke OR schizophrenia OR plant OR ant OR species OR ecology OR molecular OR cell development)",
+    "kind": "学术研究",
+    "weight": 2.0,
+    "category": "health",
+    "note": "原始论文库（E-utilities 官方接口）；只取人体研究，摘要用于判断研究类型"
+  },
+  {
+    "name": "Conversation Health",
+    "url": "https://theconversation.com/global/health/articles.atom",
+    "kind": "学术研究",
+    "weight": 1.5,
+    "category": "health",
+    "note": "学者撰写的健康科普，带研究出处"
+  },
+  {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/rss/all.xml",
+    "kind": "媒体报道",
+    "weight": 1.0,
+    "category": "health",
+    "note": "科学新闻全量流，按健康/运动/营养关键词过滤；报道需回溯原始研究"
   }
 ]
