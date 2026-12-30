@@ -162,7 +162,7 @@ def classify_article(item, topics):
         # A specific multi-word phrase can establish a theme. Generic one-word
         # matches need a second independent high signal; weak terms never qualify alone.
         specific_phrase = any(" " in term.strip() for term in matched_high)
-        strong_singletons = {"midlife", "menopause", "poetry"}
+        strong_singletons = {"menopause", "poetry"}
         qualifies = specific_phrase or len(matched_high) >= 2 or any(
             term.lower() in strong_singletons for term in matched_high
         )
