@@ -3,7 +3,7 @@
     "name": "Aeon",
     "url": "https://aeon.co/feed.rss",
     "kind": "个人观点",
-    "weight": 2,
+    "weight": 2.2,
     "note": "哲学、心理学、长文；观点密度最高，适合做「换一个角度理解一件事」",
     "pool": "daily"
   },
@@ -11,7 +11,7 @@
     "name": "Psyche",
     "url": "https://psyche.co/feed.rss",
     "kind": "个人观点",
-    "weight": 2,
+    "weight": 2.2,
     "note": "Aeon 姊妹站，心理学概念与自我调节，转化率最高",
     "pool": "daily"
   },
@@ -21,13 +21,13 @@
     "kind": "媒体报道",
     "weight": 1,
     "note": "科学与人性的交界，用来找「反常识的小知识」开场",
-    "pool": "daily"
+    "pool": "watch"
   },
   {
     "name": "Farnam Street",
     "url": "https://fs.blog/feed/",
     "kind": "个人观点",
-    "weight": 1.2,
+    "weight": 1.5,
     "note": "判断力、决策、长期主义，适合讲「中年以后怎么想事」",
     "pool": "daily"
   },
@@ -37,13 +37,13 @@
     "kind": "学术研究",
     "weight": 1.5,
     "note": "学者写的科普，带作者与所属大学，可信度可标注",
-    "pool": "daily"
+    "pool": "watch"
   },
   {
     "name": "Greater Good",
     "url": "https://greatergood.berkeley.edu/rss",
     "kind": "学术研究",
-    "weight": 1.5,
+    "weight": 2,
     "note": "伯克利幸福科学中心，幸福、共情、意义感的一手研究",
     "pool": "daily"
   },
@@ -51,7 +51,7 @@
     "name": "APS",
     "url": "https://www.psychologicalscience.org/feed",
     "kind": "学术研究",
-    "weight": 1.5,
+    "weight": 1.8,
     "note": "心理科学协会官方，研究结论权威，适合做「有依据的观点」",
     "pool": "daily"
   },
@@ -59,7 +59,7 @@
     "name": "Behavioral Scientist",
     "url": "https://behavioralscientist.org/feed/",
     "kind": "学术研究",
-    "weight": 1.3,
+    "weight": 1.8,
     "note": "行为科学长文，社会现象类的解释力强",
     "pool": "daily"
   },
@@ -67,7 +67,7 @@
     "name": "Psychology Today",
     "url": "https://www.psychologytoday.com/us/front/feed",
     "kind": "个人观点",
-    "weight": 1,
+    "weight": 1.1,
     "note": "量大，需过滤；适合找具体情绪与关系议题",
     "pool": "daily"
   },
@@ -77,14 +77,14 @@
     "kind": "媒体报道",
     "weight": 1.8,
     "note": "文化与社会观察，标题几乎天生适合做视频标题",
-    "pool": "daily"
+    "pool": "watch"
   },
   {
     "name": "HBR",
     "url": "https://feeds.feedburner.com/harvardbusiness",
     "base": "https://hbr.org",
     "kind": "媒体报道",
-    "weight": 1.5,
+    "weight": 1.4,
     "note": "领导力、职场与转型；注意该源给的是相对链接，靠 base 拼绝对地址",
     "pool": "daily"
   },
@@ -94,7 +94,7 @@
     "kind": "调查数据",
     "weight": 1.3,
     "note": "职场、消费、人口结构的调研数据，用来给社会观察上数据",
-    "pool": "daily"
+    "pool": "watch"
   },
   {
     "name": "Pew Research",
@@ -102,7 +102,7 @@
     "kind": "调查数据",
     "weight": 1.8,
     "note": "美国人生活方式、家庭、工作、老龄化的权威调查，最硬的数据源",
-    "pool": "daily"
+    "pool": "watch"
   },
   {
     "name": "BBC News",
@@ -110,6 +110,6 @@
     "kind": "媒体报道",
     "weight": 1,
     "note": "只取非政治、与生活相关的部分；BBC Future/Worklife 的 RSS 已关闭",
-    "pool": "daily"
+    "pool": "watch"
   }
 ]
