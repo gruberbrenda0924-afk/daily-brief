@@ -87,6 +87,22 @@ class PipelineConfigTests(unittest.TestCase):
         self.assertTrue(mod.is_video_candidate(harmless, signals))
         self.assertFalse(mod.is_video_candidate(political, signals))
 
+    def test_video_shortlist_allows_two_items_per_source(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        items = [
+            {"link": "a", "source": "Greater Good"},
+            {"link": "b", "source": "Greater Good"},
+            {"link": "c", "source": "Greater Good"},
+            {"link": "d", "source": "Psyche"},
+        ]
+        selected = mod.select_diverse(items, 3, "video", per_source=2)
+        self.assertEqual(len(selected), 3)
+        self.assertEqual(sum(x["source"] == "Greater Good" for x in selected), 2)
+        self.assertEqual(sum(x["source"] == "Psyche" for x in selected), 1)
+
     def test_video_digest_is_low_burden(self):
         import importlib.util
         spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
