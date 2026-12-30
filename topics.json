@@ -1,52 +1,238 @@
 {
-  "version": 2,
-  "note": "方向与关键词按「观自在の闲里拾趣」账号定位设定：35-55 岁女性，生活观察 / 个人成长 / 人生思考。一个方向被命中越多，选题越优先。",
+  "version": 3,
+  "note": "六方向 high/weak 规则。high可定方向，weak只辅助。多标签分类；不因单个词硬排除跨领域文章。",
   "topics": [
     {
       "topic": "人生与个人成长",
-      "kw": [
-        "midlife", "middle age", "second act", "reinvent", "career change",
-        "career pivot", "identity", "purpose", "meaning", "regret",
-        "uncertainty", "resilience", "transition", "starting over",
-        "empty nest", "retirement", "personal growth", "self-worth"
+      "high": [
+        "midlife",
+        "middle age",
+        "second act",
+        "reinventing yourself",
+        "career change",
+        "career transition",
+        "career pivot",
+        "identity",
+        "purpose",
+        "meaning of life",
+        "starting over",
+        "life transition",
+        "personal growth",
+        "self-worth",
+        "life after work"
+      ],
+      "weak": [
+        "regret",
+        "uncertainty",
+        "resilience",
+        "transition",
+        "empty nest",
+        "retirement",
+        "aging",
+        "ageing",
+        "life stage"
       ]
     },
     {
       "topic": "女性成长与现实生活",
-      "kw": [
-        "women", "woman", "female", "mother", "daughter", "caregiver",
-        "caregiving", "sandwich generation", "divorce", "marriage",
-        "friendship", "family", "independence", "financial independence",
-        "household", "gender", "working mother", "aging parents", "menopause"
+      "high": [
+        "women's lives",
+        "women in the workplace",
+        "gender inequality",
+        "gender roles",
+        "working mothers",
+        "caregiving women",
+        "women's health",
+        "menopause",
+        "maternal health",
+        "financial independence for women",
+        "female friendship"
+      ],
+      "weak": [
+        "women",
+        "woman",
+        "female",
+        "mother",
+        "daughter",
+        "caregiver",
+        "caregiving",
+        "marriage",
+        "divorce",
+        "family",
+        "independence",
+        "aging parents",
+        "household"
       ]
     },
     {
       "topic": "社会现象与生活观察",
-      "kw": [
-        "loneliness", "social isolation", "consumption", "lifestyle",
-        "demographics", "population", "aging society", "employment",
-        "retirement age", "inequality", "social media", "community",
-        "generational", "work-life", "gig economy", "cost of living",
-        "urban", "rural", "public opinion", "social trust"
+      "high": [
+        "social change",
+        "social trends",
+        "consumer behavior",
+        "cost of living",
+        "social isolation",
+        "population aging",
+        "aging society",
+        "labor market",
+        "workforce trends",
+        "social media use",
+        "community life",
+        "public opinion"
+      ],
+      "weak": [
+        "loneliness",
+        "consumption",
+        "lifestyle",
+        "demographics",
+        "population",
+        "employment",
+        "inequality",
+        "generational",
+        "urban",
+        "rural",
+        "social trust"
       ]
     },
     {
       "topic": "心理学哲学与认知",
-      "kw": [
-        "psychology", "philosophy", "happiness", "wellbeing", "well-being",
-        "emotion", "cognition", "bias", "attention", "stoicism",
-        "free will", "time perception", "mortality", "acceptance",
-        "compassion", "self-compassion", "habit", "motivation", "mindfulness"
+      "high": [
+        "psychological research",
+        "behavioral science",
+        "cognitive science",
+        "moral philosophy",
+        "philosophy of mind",
+        "decision making",
+        "human behavior",
+        "emotional regulation",
+        "well-being research",
+        "attention and memory"
+      ],
+      "weak": [
+        "psychology",
+        "philosophy",
+        "happiness",
+        "wellbeing",
+        "well-being",
+        "emotion",
+        "cognition",
+        "bias",
+        "attention",
+        "stoicism",
+        "free will",
+        "mortality",
+        "acceptance",
+        "compassion",
+        "habit",
+        "motivation",
+        "mindfulness"
       ]
     },
     {
       "topic": "生活方式与精神生活",
-      "kw": [
-        "walking", "running", "hiking", "travel", "nature", "outdoors",
-        "reading", "books", "art", "music", "craft", "garden",
-        "simple life", "slow living", "solitude", "rest", "sleep",
-        "body", "exercise", "stillness", "beauty"
+      "high": [
+        "slow living",
+        "walking for health",
+        "outdoor recreation",
+        "reading culture",
+        "arts and culture",
+        "nature connection",
+        "creative practice",
+        "everyday aesthetics"
+      ],
+      "weak": [
+        "walking",
+        "running",
+        "hiking",
+        "travel",
+        "nature",
+        "outdoors",
+        "reading",
+        "books",
+        "art",
+        "music",
+        "craft",
+        "garden",
+        "solitude",
+        "rest",
+        "sleep",
+        "exercise",
+        "stillness",
+        "beauty"
+      ]
+    },
+    {
+      "topic": "文化、阅读与思想评论",
+      "high": [
+        "literary criticism",
+        "book review",
+        "literature",
+        "novel",
+        "poetry",
+        "literary adaptation",
+        "film adaptation",
+        "cultural criticism",
+        "history of ideas",
+        "art criticism",
+        "cultural history",
+        "jane austen"
+      ],
+      "weak": [
+        "author",
+        "novelist",
+        "fiction",
+        "nonfiction",
+        "essay",
+        "book",
+        "film",
+        "cinema",
+        "theatre",
+        "theater",
+        "museum",
+        "historical",
+        "adaptation",
+        "storytelling",
+        "mythology"
       ]
     }
-  ]
+  ],
+  "exclusion_signals": {
+    "metadata_titles": [
+      "acknowledgements",
+      "acknowledgments",
+      "about the author",
+      "table of contents",
+      "supplementary materials",
+      "correction",
+      "erratum",
+      "editor's note",
+      "methodology",
+      "survey methods",
+      "data availability",
+      "author guidelines"
+    ],
+    "obvious_list_titles": [
+      "top 10",
+      "best books",
+      "our favorite",
+      "most-read",
+      "most read",
+      "roundup",
+      "reading list",
+      "podcast episodes"
+    ],
+    "watch_route_signals": [
+      "clinical trial",
+      "clinical guideline",
+      "diagnosis",
+      "prescription drug",
+      "drug efficacy",
+      "disease treatment",
+      "medical treatment",
+      "patient cohort",
+      "systematic review",
+      "meta-analysis"
+    ],
+    "never_exclude_by_single_keyword": true
+  }
 }
