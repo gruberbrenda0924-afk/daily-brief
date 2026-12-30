@@ -66,6 +66,27 @@ class PipelineConfigTests(unittest.TestCase):
         self.assertIsNone(mod.classify_article(hyena, topics)["primary"])
         self.assertTrue(mod.is_metadata_title("Acknowledgements"))
         self.assertTrue(mod.is_metadata_title("Survey methodology"))
+        activist = {"title":"Lessons in Realistic Optimism From Young Activists",
+                    "summary":"Young activists discuss democracy and social justice."}
+        newsletter = {"title":"What are Americans' favorite foreign cuisines?",
+                      "summary":"Global Attitudes & Trends A digest of the Center's latest findings from its worldwide public opinion surveys and demographic research · Subscribe"}
+        self.assertIsNone(mod.classify_article(activist, topics)["primary"])
+        self.assertIsNone(mod.classify_article(newsletter, topics)["primary"])
+
+    def test_article_parser_prefers_main_article_body(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        html = """<html><body><p>Navigation recommendation paragraph that should not be selected because it is outside the article container.</p>
+        <main><article><h1>Article heading that is long enough to be retained by the parser.</h1>
+        <p>This is the actual article body paragraph. It contains enough words to pass the minimum paragraph length threshold.</p>
+        </article></main><aside><p>Related content paragraph that should not be included in the extracted body.</p></aside></body></html>"""
+        parser = mod.ArticleParser()
+        parser.feed(html)
+        self.assertTrue(parser.container_paragraphs)
+        self.assertTrue(all("actual article body" in x or "Article heading" in x for x in parser.container_paragraphs))
+        self.assertFalse(any("Navigation recommendation" in x or "Related content" in x for x in parser.container_paragraphs))
 
 if __name__ == "__main__":
     unittest.main()
