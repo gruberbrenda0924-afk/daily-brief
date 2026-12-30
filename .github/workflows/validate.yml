@@ -1,0 +1,59 @@
+name: validate-reading-pipeline
+
+on:
+  push:
+    branches:
+      - feature/reading-and-video-pipeline
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile Python
+        run: python -m py_compile scripts/collect.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Run live RSS and article-body smoke test
+        run: python scripts/collect.py --top 10 --fetch-limit 30 --max-age 30 --no-seen --no-translate
+      - name: Check generated digest
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          files = sorted(Path("digests").glob("????-??-??.json"))
+          assert files, "No digest JSON was generated"
+          data = json.loads(files[-1].read_text(encoding="utf-8"))
+          report = data["report"]
+          print("RSS sources:", report["ok"], "/", report["total"])
+          print("RSS candidates:", report["hits"])
+          print("Body fetch attempts:", report["body_attempted"])
+          print("Reading candidates:", len(data["reading_candidates"]))
+          print("Video candidates:", len(data["video_candidates"]))
+          print("Watch candidates:", len(data["watch_candidates"]))
+          statuses = {}
+          for item in data["reading_candidates"] + data["video_candidates"] + data["watch_candidates"]:
+              s = item.get("fetch_status", "missing")
+              statuses[s] = statuses.get(s, 0) + 1
+          print("Body statuses:", statuses)
+          assert report["ok"] > 0, "All RSS sources failed"
+          assert report["hits"] > 0, "No items passed classification"
+          assert report["body_attempted"] > 0, "No article bodies were attempted"
+          PY
+      - name: Upload test digest
+        uses: actions/upload-artifact@v4
+        with:
+          name: live-rss-validation-digest
+          path: |
+            digests/*.md
+            digests/*.json
