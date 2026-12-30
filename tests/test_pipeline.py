@@ -50,6 +50,31 @@ class PipelineConfigTests(unittest.TestCase):
         self.assertFalse(mod.is_video_candidate(weak, signals))
         self.assertFalse(mod.is_video_candidate(political, signals))
 
+
+    def test_video_digest_is_low_burden(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        rendered = mod.render_md("2026-12-30", [], [], [], {
+            "total": 14, "ok": 14, "hits": 10, "body_attempted": 8,
+            "detail": [{"name": "Aeon", "status": "ok", "fetched": 4}]
+        })
+        self.assertIn("视频号选题情报", rendered)
+        self.assertIn("不要求逐篇阅读", rendered)
+        self.assertIn("无需为了日报读完其他文章", rendered)
+        self.assertNotIn("## 一、值得阅读", rendered)
+
+    def test_video_candidate_thresholds_allow_relevant_personal_topics(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        signals = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))["exclusion_signals"]
+        candidate = {"title": "A midlife career change", "primary": "人生与个人成长",
+                     "scores": {"audience_relevance": 3.2, "video_expression": 2.7}}
+        self.assertTrue(mod.is_video_candidate(candidate, signals))
+
     def test_regressions(self):
         import importlib.util
         spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
