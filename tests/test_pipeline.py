@@ -51,6 +51,19 @@ class PipelineConfigTests(unittest.TestCase):
         self.assertFalse(mod.is_video_candidate(political, signals))
 
 
+    def test_video_exclusions_match_whole_words_not_substrings(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        signals = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))["exclusion_signals"]
+        base = {"primary": "人生与个人成长",
+                "scores": {"audience_relevance": 4.8, "video_expression": 4.3}}
+        harmless = dict(base, title="Practices that help people move toward happier lives")
+        political = dict(base, title="The human cost of war")
+        self.assertTrue(mod.is_video_candidate(harmless, signals))
+        self.assertFalse(mod.is_video_candidate(political, signals))
+
     def test_video_digest_is_low_burden(self):
         import importlib.util
         spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
