@@ -287,8 +287,12 @@ def score_item(item, source_weight=1.0, kind="媒体报道", now=None, max_age=3
 def is_video_candidate(item, exclusion_signals=None):
     exclusion_signals = exclusion_signals or {}
     text = " ".join([item.get("title", ""), item.get("summary", ""), item.get("content", "")]).lower()
-    if any(term.lower() in text for term in exclusion_signals.get("video_exclusions", [])):
-        return False
+    # Match exclusion phrases as whole words/phrases. Substring matching made
+    # harmless words such as "toward" trigger the political keyword "war".
+    for term in exclusion_signals.get("video_exclusions", []):
+        pattern = r"(?<![a-z0-9])" + re.escape(term.lower()) + r"(?![a-z0-9])"
+        if re.search(pattern, text):
+            return False
     scores = item.get("scores", {})
     return bool(item.get("primary")) and (
         scores.get("audience_relevance", 0) >= exclusion_signals.get("video_min_audience_relevance", 4.0)
