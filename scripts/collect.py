@@ -188,7 +188,7 @@ def classify_article(item, topics, exclusion_signals=None):
         # A specific multi-word phrase can establish a theme. Generic one-word
         # matches need a second independent high signal; weak terms never qualify alone.
         specific_phrase = any(" " in term.strip() for term in matched_high)
-        strong_singletons = {"menopause", "poetry"}
+        strong_singletons = {"menopause", "poetry", "self-worth", "self-compassion", "grief", "loneliness"}
         qualifies = specific_phrase or len(matched_high) >= 2 or any(
             term.lower() in strong_singletons for term in matched_high
         )
@@ -262,11 +262,11 @@ def score_item(item, source_weight=1.0, kind="媒体报道", now=None, max_age=3
         age = max(0.0, (now - item["date"]).total_seconds() / 86400)
         if age > max_age:
             return None
-    core = count_hits(text, ["midlife", "middle age", "women", "woman", "caregiving", "menopause", "retirement", "aging parents", "career change", "loneliness", "friendship", "family"])
-    emotion = count_hits(text, ["grief", "regret", "anxiety", "fear", "shame", "hope", "loss", "belonging", "identity", "meaning"])
+    core = count_hits(text, ["midlife", "middle age", "women", "woman", "caregiving", "menopause", "retirement", "aging parents", "career change", "career transition", "career loss", "career identity", "loneliness", "friendship", "self-worth", "self-compassion", "grief", "empty nest", "adult children", "later life"])
+    emotion = count_hits(text, ["grief", "regret", "anxiety", "fear", "shame", "guilt", "loss", "belonging", "self-worth", "self-compassion", "loneliness", "isolation", "burnout", "identity crisis", "life satisfaction"])
     evidence = count_hits(text, ["study", "research", "survey", "data", "experiment", "analysis", "evidence", "found that"])
     argument = count_hits(text, ["because", "however", "therefore", "although", "in contrast", "suggests", "argues"])
-    scene = count_hits(text, ["home", "work", "family", "walk", "park", "school", "train", "shop", "daily life"])
+    scene = count_hits(text, ["workplace", "caregiving", "aging parents", "adult children", "school pickup", "commute", "walking", "park", "train", "supermarket", "morning routine", "daily routine", "friendship", "conversation", "household"])
     source_score = {"学术研究": 8.0, "调查数据": 8.0, "媒体报道": 6.0, "个人观点": 5.0}.get(kind, 5.0)
     recency = 5.0 if age is None else max(0.0, 10.0 - age / max_age * 10)
     cognition = min(10.0, 2.0 + evidence * 0.8 + argument * 0.5 + (1.0 if len(item.get("content", "")) > 1200 else 0))
