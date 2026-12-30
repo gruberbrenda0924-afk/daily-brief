@@ -22,7 +22,7 @@
 ## 信息源分层
 - **每日重点池（daily）**：Aeon、Psyche、Greater Good、APS、Behavioral Scientist、Psychology Today、Farnam Street、HBR。优先寻找心理学、个人成长、关系、职场转型和文化思想内容。
 - **持续观察池（watch）**：Nautilus、The Conversation、The Atlantic、McKinsey、Pew Research、BBC News。用于发现有价值的社会变化、研究和新现象，不直接挤占每日选题名额。
-- 视频候选须同时达到受众关联度 4.0/10、视频表达空间 3.0/10；每日最多3条，低于门槛不推荐。分数是程序初筛信号，不等于编辑判断或文章质量评级。
+- 视频候选须同时达到受众关联度 4.0/10、视频表达空间 3.0/10；每日最多3条，同一来源最多2条，低于门槛不推荐。分数是程序初筛信号，不等于编辑判断或文章质量评级。
 
 ## 筛选原则
 - 来源可信、原文可追溯；优先有完整正文的文章。
