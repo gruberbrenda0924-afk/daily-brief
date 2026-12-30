@@ -456,7 +456,7 @@ def main():
     video_pool = [x for x in reading_pool if is_video_candidate(x, exclusion_signals)]
     video_pool.sort(key=lambda x: x["scores"]["audience_relevance"] * .4
                     + x["scores"]["video_expression"] * .6, reverse=True)
-    video = select_diverse(video_pool, min(3, len(video_pool)), "video", per_source=1)
+    video = select_diverse(video_pool, min(3, len(video_pool)), "video", per_source=2)
     watch_out = []
     for item in watch:
         extract_body(item)
