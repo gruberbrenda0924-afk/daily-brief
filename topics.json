@@ -253,6 +253,21 @@
       "hong kong protest"
     ],
     "video_min_audience_relevance": 4,
-    "video_min_expression": 3
+    "video_min_expression": 3,
+    "editorial_title_exclusions": [
+      "trump",
+      "cuba",
+      "young activists",
+      "activist",
+      "activism",
+      "public affairs",
+      "foreign cuisines"
+    ],
+    "roundup_signals": [
+      "newsletter",
+      "newsletter archive",
+      "a digest of the center's latest findings",
+      "global attitudes & trends"
+    ]
   }
 }
