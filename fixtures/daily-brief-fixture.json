@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "description": "28 curated regression cases: target themes and likely false positives from live RSS review.",
+  "description": "30 curated regression cases: target themes and likely false positives from live RSS review.",
   "fixtures": [
     {
       "id": "职业转型",
@@ -195,6 +195,20 @@
       "id": "房地产政策",
       "title": "Government announces a new housing tax policy.",
       "summary": "",
+      "expected_primary": null,
+      "expected_video": false
+    },
+    {
+      "id": "青年政治活动",
+      "title": "Lessons in Realistic Optimism From Young Activists",
+      "summary": "Young activists discuss democracy and social justice.",
+      "expected_primary": null,
+      "expected_video": false
+    },
+    {
+      "id": "Pew新闻简报",
+      "title": "What are Americans' favorite foreign cuisines?",
+      "summary": "Global Attitudes & Trends A digest of the Center's latest findings from its worldwide public opinion surveys and demographic research · Subscribe",
       "expected_primary": null,
       "expected_video": false
     }
