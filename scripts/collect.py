@@ -155,11 +155,19 @@ def classify_article(item, topics):
     text = " ".join([title, item.get("summary", ""), item.get("content", "")])
     ranked = []
     for topic in topics:
-        high = count_hits(text, topic.get("high", []))
+        high_terms = topic.get("high", [])
+        matched_high = [term for term in high_terms if term.lower() in text.lower()]
+        high = len(matched_high)
         weak = count_hits(text, topic.get("weak", []))
-        # High signals establish a theme; weak signals only add support.
+        # A specific multi-word phrase can establish a theme. Generic one-word
+        # matches need a second independent high signal; weak terms never qualify alone.
+        specific_phrase = any(" " in term.strip() for term in matched_high)
+        strong_singletons = {"midlife", "menopause", "poetry"}
+        qualifies = specific_phrase or len(matched_high) >= 2 or any(
+            term.lower() in strong_singletons for term in matched_high
+        )
         score = high * 4 + min(weak, 3) * 0.6
-        if high:
+        if qualifies:
             ranked.append((score, high, topic["topic"]))
     ranked.sort(reverse=True)
     if not ranked:
@@ -249,6 +257,17 @@ def score_item(item, source_weight=1.0, kind="媒体报道", now=None, max_age=3
         "source_weight": source_weight
     })
     return item
+
+def is_video_candidate(item, exclusion_signals=None):
+    exclusion_signals = exclusion_signals or {}
+    text = " ".join([item.get("title", ""), item.get("summary", ""), item.get("content", "")]).lower()
+    if any(term.lower() in text for term in exclusion_signals.get("video_exclusions", [])):
+        return False
+    scores = item.get("scores", {})
+    return bool(item.get("primary")) and (
+        scores.get("audience_relevance", 0) >= exclusion_signals.get("video_min_audience_relevance", 4.0)
+        and scores.get("video_expression", 0) >= exclusion_signals.get("video_min_expression", 3.0)
+    )
 
 def translate(text, cache):
     if not text:
@@ -381,8 +400,8 @@ def main():
         x["age_days"] if x["age_days"] is not None else 999), reverse=True)
     reading = select_diverse(reading_pool, args.top, "reading")
     # Video list is a separate second-stage shortlist, not the same top-N pool.
-    video_pool = [x for x in reading_pool if x["scores"]["audience_relevance"] >= 1.2
-                  and x["scores"]["video_expression"] >= 1.5]
+    exclusion_signals = load_config()[2]
+    video_pool = [x for x in reading_pool if is_video_candidate(x, exclusion_signals)]
     video_pool.sort(key=lambda x: x["scores"]["audience_relevance"] * .4
                     + x["scores"]["video_expression"] * .6, reverse=True)
     video = select_diverse(video_pool, min(5, len(video_pool)), "video", per_source=1)
