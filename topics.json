@@ -252,8 +252,8 @@
       "tiananmen",
       "hong kong protest"
     ],
-    "video_min_audience_relevance": 4,
-    "video_min_expression": 3,
+    "video_min_audience_relevance": 3.0,
+    "video_min_expression": 2.5,
     "editorial_title_exclusions": [
       "trump",
       "cuba",
