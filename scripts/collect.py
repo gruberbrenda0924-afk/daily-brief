@@ -29,9 +29,12 @@ class ArticleParser(HTMLParser):
         super().__init__()
         self.skip = 0
         self.in_article = False
+        self.container_depth = 0
         self.capture = False
+        self.capture_in_container = False
         self.buf = []
         self.paragraphs = []
+        self.container_paragraphs = []
         self.meta = {}
         self.title_parts = []
         self.in_title = False
@@ -44,11 +47,13 @@ class ArticleParser(HTMLParser):
         if tag in self.SKIP:
             self.skip += 1
         if tag in {"article", "main"}:
+            self.container_depth += 1
             self.in_article = True
         if tag == "title":
             self.in_title = True
         if tag in {"p", "h1", "h2", "h3", "blockquote", "li"} and not self.skip:
             self.capture = True
+            self.capture_in_container = self.container_depth > 0
             self.buf = []
     def handle_endtag(self, tag):
         if tag in self.SKIP and self.skip:
@@ -59,10 +64,14 @@ class ArticleParser(HTMLParser):
             value = clean_text(" ".join(self.buf))
             if len(value) >= 45:
                 self.paragraphs.append(value)
+                if self.capture_in_container:
+                    self.container_paragraphs.append(value)
             self.capture = False
+            self.capture_in_container = False
             self.buf = []
-        if tag in {"article", "main"}:
-            self.in_article = False
+        if tag in {"article", "main"} and self.container_depth:
+            self.container_depth -= 1
+            self.in_article = self.container_depth > 0
     def handle_data(self, data):
         if self.skip:
             return
@@ -148,8 +157,25 @@ def count_hits(text, words):
     low = (text or "").lower()
     return sum(1 for word in words if word.lower() in low)
 
-def classify_article(item, topics):
+def is_editorially_excluded(item, exclusion_signals=None):
+    exclusion_signals = exclusion_signals or {}
+    title = (item.get("title") or "").lower()
+    summary = (item.get("summary") or "").lower()
+    for term in exclusion_signals.get("editorial_title_exclusions", []):
+        if term.lower() in title:
+            return True
+    combined = title + " " + summary
+    return any(term.lower() in combined for term in exclusion_signals.get("roundup_signals", []))
+
+def classify_article(item, topics, exclusion_signals=None):
     title = item.get("title", "")
+    if exclusion_signals is None:
+        try:
+            exclusion_signals = json.loads((ROOT / "topics.json").read_text("utf-8")).get("exclusion_signals", {})
+        except Exception:
+            exclusion_signals = {}
+    if is_editorially_excluded(item, exclusion_signals):
+        return {"primary": None, "topics": [], "reason": "editorial_exclusion"}
     if is_metadata_title(title) or is_obvious_list_title(title):
         return {"primary": None, "topics": [], "reason": "metadata_or_list"}
     text = " ".join([title, item.get("summary", ""), item.get("content", "")])
@@ -191,7 +217,7 @@ def extract_body(item):
         text = raw.decode("utf-8", "replace")
         parser = ArticleParser()
         parser.feed(text)
-        paragraphs = parser.paragraphs
+        paragraphs = parser.container_paragraphs or parser.paragraphs
         body = "\n".join(paragraphs)
         desc = parser.meta.get("og:description") or parser.meta.get("description") or ""
         if len(body) >= 1400:
@@ -395,6 +421,9 @@ def main():
         derive_fields(item, topics)
     scored = [score_item(item, item.get("source_weight", 1), item.get("kind", "媒体报道"), now, args.max_age)
               for item in pool]
+    # Re-check after body extraction: article text may reveal a roundup or off-topic subject
+    # that was not visible in the RSS title/summary.
+    scored = [item for item in scored if item and item.get("primary")]
     reading_pool = sorted([x for x in scored if x], key=lambda x: (
         x["scores"]["cognitive_value"] * .55 + x["scores"]["source_credibility"] * .25 + x["source_weight"] * .2,
         x["age_days"] if x["age_days"] is not None else 999), reverse=True)
