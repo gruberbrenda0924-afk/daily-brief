@@ -12,7 +12,6 @@
         "career change",
         "career transition",
         "career pivot",
-        "identity",
         "purpose",
         "meaning of life",
         "starting over",
@@ -234,6 +233,25 @@
       "systematic review",
       "meta-analysis"
     ],
-    "never_exclude_by_single_keyword": true
+    "never_exclude_by_single_keyword": true,
+    "video_exclusions": [
+      "election",
+      "president",
+      "prime minister",
+      "political party",
+      "politician",
+      "parliament",
+      "government policy",
+      "sanctions",
+      "geopolitics",
+      "war",
+      "military conflict",
+      "trump",
+      "cuba",
+      "tiananmen",
+      "hong kong protest"
+    ],
+    "video_min_audience_relevance": 4,
+    "video_min_expression": 3
   }
 }
