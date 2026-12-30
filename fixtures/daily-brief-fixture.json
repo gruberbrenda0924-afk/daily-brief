@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "description": "28 curated regression cases: target themes and likely false positives from live RSS review.",
+  "fixtures": [
+    {
+      "id": "职业转型",
+      "title": "I am considering a midlife career change after twenty years in publishing.",
+      "summary": "人生与个人成长",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "女性更年期",
+      "title": "New research on menopause and women's health at work.",
+      "summary": "女性成长与现实生活",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "照护父母",
+      "title": "The hidden cost of caregiving for aging parents.",
+      "summary": "女性成长与现实生活",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "消费行为",
+      "title": "How cost of living changes consumer behavior in an aging society.",
+      "summary": "社会现象与生活观察",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "社会孤独",
+      "title": "A study of social isolation and loneliness in later life.",
+      "summary": "社会现象与生活观察",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "决策心理",
+      "title": "Behavioral science explains how people make difficult decisions.",
+      "summary": "心理学哲学与认知",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "情绪调节",
+      "title": "Research on emotional regulation and well-being.",
+      "summary": "心理学哲学与认知",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "慢生活",
+      "title": "Why slow living and everyday rituals can restore attention.",
+      "summary": "生活方式与精神生活",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "徒步与自然",
+      "title": "Walking in nature and outdoor recreation improve well-being.",
+      "summary": "生活方式与精神生活",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "文学评论",
+      "title": "A cultural criticism of Jane Austen and the modern novel.",
+      "summary": "文化、阅读与思想评论",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "小说改编",
+      "title": "How a novel becomes a successful film adaptation.",
+      "summary": "文化、阅读与思想评论",
+      "content": "",
+      "expected_primary": true
+    },
+    {
+      "id": "青少年寄养身份",
+      "title": "Identity development is complicated in foster care.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "AI数学",
+      "title": "AI is helping solve famous Millennium math problems.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "AI音乐",
+      "title": "I love an AI song. So what?",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "外国菜肴",
+      "title": "What are Americans' favorite foreign cuisines?",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "政治人物",
+      "title": "Trump's motives in Cuba are obviously suspect.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "政治记忆",
+      "title": "How Hong Kong remembers the Tiananmen massacre.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "儿童发展",
+      "title": "People who develop faster during childhood may age faster in midlife.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "单纯身份词",
+      "title": "Identity is a complicated concept in modern society.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "单纯目的词",
+      "title": "A Hollywood stuntwoman finds a new purpose after an accident.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "调查方法页",
+      "title": "Survey methodology and data availability.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "致谢页",
+      "title": "Acknowledgements.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "图书清单",
+      "title": "Our favorite books about happiness: a reading list.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "疾病治疗",
+      "title": "A systematic review of disease treatment outcomes.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "普通新闻",
+      "title": "A new bridge opens in the city centre this week.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "运动赛事",
+      "title": "The football championship final drew a record crowd.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "市场预测",
+      "title": "The latest AI chip market forecast for 2027.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    },
+    {
+      "id": "房地产政策",
+      "title": "Government announces a new housing tax policy.",
+      "summary": "",
+      "content": "",
+      "expected_primary": null
+    }
+  ]
+}
