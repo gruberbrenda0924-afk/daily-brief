@@ -1,0 +1,306 @@
+{
+  "date": "2026-12-31",
+  "generated": "2026-12-30T22:08:26.210708+00:00",
+  "report": {
+    "total": 14,
+    "ok": 14,
+    "hits": 5,
+    "body_attempted": 4,
+    "detail": [
+      {
+        "name": "Aeon",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "Psyche",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "Nautilus",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Farnam Street",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "The Conversation",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 0
+      },
+      {
+        "name": "Greater Good",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 1
+      },
+      {
+        "name": "APS",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Behavioral Scientist",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Psychology Today",
+        "status": "ok",
+        "fetched": 30,
+        "hit": 2
+      },
+      {
+        "name": "The Atlantic",
+        "status": "ok",
+        "fetched": 25,
+        "hit": 1
+      },
+      {
+        "name": "HBR",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 1
+      },
+      {
+        "name": "McKinsey",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 0
+      },
+      {
+        "name": "Pew Research",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 0
+      },
+      {
+        "name": "BBC News",
+        "status": "ok",
+        "fetched": 30,
+        "hit": 0
+      }
+    ]
+  },
+  "reading_candidates": [
+    {
+      "title": "The Loneliness Beneath Loneliness",
+      "link": "https://www.psychologytoday.com/us/blog/being-human/202612/the-loneliness-beneath-loneliness",
+      "date": "2026-12-30 16:44:07+00:00",
+      "summary": "What happens when loneliness becomes a judgment about who we are? New research and one woman’s story reveal why feeling lonely runs deeper than missing connection.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "source_weight": 1.1,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "What can hurt most about feeling lonely is what we believe it says about us.\nPosted December 30, 2026 | Reviewed by Davia Sills\nLoneliness can affect not only how connected we feel but also how we see ourselves.\nIn data from nearly 36,000 people, loneliness predicted later self-esteem more consistently than the reverse.\nCultural narratives can compound the pain of loneliness with shame and self-criticism.\nThe meaning we attach to loneliness can shape whether we share it with others or conceal it.\nThe first person I interviewed for the Loneliness Project was waiting for me behind a half-open door. I realize now that this was much more significant than it might have seemed at the time.\nBetween 2018 and 2020, my team and I set out to listen closely to how people experienced loneliness . Even before the conversations began, the stories people had inherited about loneliness often announced themselves. Susan’s story was evident before I had even entered her apartment, as she peered through that half-open door.\n“Phew, thank goodness the neighbors aren’t about!” she said. “The whole village knows about this Loneliness Project of yours. I’d rather they didn’t know that I’m one of them,” she whispered loudly.\n“One of those lonely people, young man!” she whispered again. “I’m not, you know.”\nThat was the moment I realized how deeply a particular narrative about loneliness had taken root. In Susan’s mind, loneliness was a kind of leprosy. It was a shameful deficit and a personal failure. Her effort to keep it behind closed doors brought home to me how deeply the story we tell about loneliness runs, and why we might be wise to rethink it.\nWhen we think about an emotional experience like loneliness, it’s tempting to reduce it simply to the unpleasant feeling that arises when the quantity or quality of our relationships falls short of what we desire. Or to the painful sense that we feel isolated and separated from the world around us.\nWhile that’s undoubtedly part of it, it’s also more complex than that.\nWhen we experience something like loneliness, we don’t just feel the loneliness itself (e.g., “It hurts because I lack connection”); we simultaneously interpret it too (e.g., “The fact that I long for connection means that I’m unworthy”).\nOur interpretation becomes part of the equation too. By such logic, loneliness becomes not only a simple sense of what we lack, but also an experience of who we believe ourselves to be because of what we lack.\nAcross multiple areas of psychology, a simple principle holds true: the story we tell about a sensory or emotional experience shapes the intensity and quality of the experience itself.\nI learned that the suffering in Susan’s loneliness was as much about the meaning she ascribed to feeling lonely as it was her loneliness itself.\nA recent study offers interesting insight into the above by examining the relationship between loneliness and self-perception. Psychologist Yixin Tang and colleagues explored two large-scale European datasets, involving approximately 36,000 people.\nThey looked at the viability of two hypotheses. The “scar” hypothesis is the idea that loneliness somehow erodes our sense of self, leaving a scar on self-esteem . Secondly, the “vulnerability” hypothesis flips this on its head, proposing that low self-esteem makes us more vulnerable to experiencing loneliness.\nIn the Dutch sample, both hypotheses received support, but increases in loneliness predicted subsequent decreases in self-esteem more strongly than the reverse. This pattern held across different kinds of loneliness (i.e., global, emotional, and social loneliness). In the German sample, the scar hypothesis received further support, but the vulnerability hypothesis was not supported in the expected direction.\nTaken together, the findings suggest that loneliness is a consistent predictor of subsequent changes in self-esteem, whereas the relationship in the opposite direction appears less consistent.\nAlthough the study did not directly examine the stories people tell about their loneliness, its findings are consistent with the idea that the experience of loneliness may shape the stories we tell about ourselves over time.\nIt is important to ask what sort of stories we tell ourselves about loneliness. We live in a culture where emotional resilience is prized, dependency is quietly shameful, and where difficult feelings are often framed as individual deficiencies.\nUltimately, loneliness has increasingly been positioned as a public health issue too. We no longer talk simply about people who feel lonely, but about people who suffer from loneliness. And the suffering refers not only to an inner emotional experience, but also to the body and health of the lonely person.\nLoneliness is spoken about as something that drains populations of health and vitality, and societies of financial resources.\nRecognizing the potential health consequences of loneliness is important. But we might also ask whether, in our efforts to encourage people to take loneliness seriously, we inadvertently give them another reason to fear it or to feel ashamed of it.\nIn such a cultural landscape, it is unsurprising that the experience of loneliness often emerges with layers of shame , self‑criticism, and withdrawal. It becomes a secret we hold, that must not be revealed, or something we acknowledge to ourselves privately when we shut our front doors at night.\nThe story we tell about loneliness also shapes how we do loneliness.\nI invite you to reflect briefly on the experiences of loneliness that may have been a part of your own journey. When has loneliness shown up for you and how has it felt? What story have you told yourself about your loneliness? And from where might you have inherited the particular story of loneliness you tell?\nOften, we inherit these stories without realizing it. They arrive quietly, shaped by culture, family, and social norms, and they decide—before we do—whether loneliness is something to be explored or concealed, shared or endured alone.\nAs Susan’s experience suggests, the suffering in loneliness is often compounded not only by the feeling itself, but also by the meaning we attach to it. Perhaps part of easing the suffering of loneliness involves making it possible for people like Susan to open their doors without shame.\nCarr, S., & Fang, C. (2023). A gradual separation from the world: a qualitative exploration of existential loneliness in old age. Ageing & Society , 43 (6), 1436-1456.\nJentoft, E. E., Sandset, T., & Haldar, M. (2024). Problematizing loneliness as a public health issue: an analysis of policy in the United Kingdom. Critical Policy Studies , 19 (1), 1–18.\nTang, Y., Brickau, D., Orth, U., & Luhmann, M. (2026). Reciprocal effects between loneliness and self-esteem across time. Journal of Personality and Social Psychology .\nSam Carr, Ph.D., is a psychologist and social scientist with the Department of Education and Centre for Death and Society at the University of Bath.",
+      "page_title": "The Loneliness Beneath Loneliness | Psychology Today",
+      "key_sentences": [
+        "What can hurt most about feeling lonely is what we believe it says about us.",
+        "Posted December 30, 2026 | Reviewed by Davia Sills\nLoneliness can affect not only how connected we feel but also how we see ourselves.",
+        "In data from nearly 36,000 people, loneliness predicted later self-esteem more consistently than the reverse.",
+        "Cultural narratives can compound the pain of loneliness with shame and self-criticism.",
+        "The meaning we attach to loneliness can shape whether we share it with others or conceal it."
+      ],
+      "thesis_candidates": [
+        "What can hurt most about feeling lonely is what we believe it says about us.",
+        "Posted December 30, 2026 | Reviewed by Davia Sills\nLoneliness can affect not only how connected we feel but also how we see ourselves.",
+        "In data from nearly 36,000 people, loneliness predicted later self-esteem more consistently than the reverse."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 6.33,
+        "source_credibility": 5.0,
+        "cognitive_value": 7.7,
+        "audience_relevance": 4.2,
+        "video_expression": 5.7
+      },
+      "score": 6.33,
+      "age_days": 0.2,
+      "zh_title": "孤独之下的孤独",
+      "zh_summary": "当孤独成为对我们是谁的判断时会发生什么？新的研究和一位女性的故事揭示了为什么孤独感比失去联系更严重。"
+    },
+    {
+      "title": "The Midterms Show That Bridging Differences Is a Winning Political Strategy",
+      "link": "https://greatergood.berkeley.edu/article/item/the_midterms_show_that_bridging_differences_is_a_winning_political_strategy",
+      "date": "2026-12-01 18:10:00+00:00",
+      "summary": "The weekend after the midterm election, I gave a talk at a Presbyterian church in Oakland. There were about a thousand people gathered in the room. Most of them were celebrating the results; others were quietly carrying grief or uncertainty. As I looked out at those faces, I asked them to do something simple, yet remarkably difficult in our current political climate: In your celebrations, could you find time to reach out to the cousin, the aunt, or the brother who is actually suffering right now? Not to debate them, not to gloat, but simply to let them know you care about them and ask: “How are you doing right now?” Choosing curiosity over contempt isn’t just a good choice for building better relationships during the holidays. It’s also a winning political strategy. When cable news panels look at election maps, a small story is told—who hit harder, spent more money, or most successfully mobilized their base. Yet if we look closely at the most surprising victories of these midterms, a very different truth emerges. Across states long written off as hopelessly polarized, a striking group of candidates won not by narrowing their circle of concern or demonizing their opponents, but by bridging across deep divides by listening to constituents and refusing to “other.” In Texas, a state often defined in the national imagination by an aggressive posture toward anyone cast as an outsider, Democratic state representative James Talarico defeated Attorney General Ken Paxton in the U.S. Senate race by more than 12 points, overcoming more than $150 million spent against him by Elon Musk. Throughout the campaign, Talarico faced relentless caricatures questioning his strength and masculinity, as Paxton dismissed him as “Tofu Talarico” and “Low-T Talarico.” It was insisted by some that the only way to survive that kind of attack was to counterpunch with equal ferocity. Talarico chose a different path. He returned again and again to a foundational precept of his faith: Love your neighbor, and love your enemy. As he said in one speech: “Loving your enemy is not just morally good, it is not just idealistic. It is good strategic advice.” Many commentators have tried to explain his win as a realignment of liberal religion or a sudden moral turn. What appears to have actually resonated with millions of Texans was far more human, as Talarico said in his victory speech: Every single ",
+      "source": "Greater Good",
+      "kind": "学术研究",
+      "source_weight": 2.0,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "The weekend after the midterm election, I gave a talk at a Presbyterian church in Oakland. There were about a thousand people gathered in the room. Most of them were celebrating the results; others were quietly carrying grief or uncertainty.\nAs I looked out at those faces, I asked them to do something simple, yet remarkably difficult in our current political climate: In your celebrations, could you find time to reach out to the cousin, the aunt, or the brother who is actually suffering right now? Not to debate them, not to gloat, but simply to let them know you care about them and ask: “How are you doing right now?”\nChoosing curiosity over contempt isn’t just a good choice for building better relationships during the holidays. It’s also a winning political strategy.\nWhen cable news panels look at election maps, a small story is told—who hit harder, spent more money, or most successfully mobilized their base. Yet if we look closely at the most surprising victories of these midterms, a very different truth emerges.\nAcross states long written off as hopelessly polarized, a striking group of candidates won not by narrowing their circle of concern or demonizing their opponents, but by bridging across deep divides by listening to constituents and refusing to “other.”\nIn Texas, a state often defined in the national imagination by an aggressive posture toward anyone cast as an outsider, Democratic state representative James Talarico defeated Attorney General Ken Paxton in the U.S. Senate race by more than 12 points, overcoming more than $150 million spent against him by Elon Musk.\nThroughout the campaign, Talarico faced relentless caricatures questioning his strength and masculinity, as Paxton dismissed him as “Tofu Talarico” and “Low-T Talarico.”\nIt was insisted by some that the only way to survive that kind of attack was to counterpunch with equal ferocity. Talarico chose a different path. He returned again and again to a foundational precept of his faith: Love your neighbor, and love your enemy. As he said in one speech: “Loving your enemy is not just morally good, it is not just idealistic. It is good strategic advice.”\nMany commentators have tried to explain his win as a realignment of liberal religion or a sudden moral turn. What appears to have actually resonated with millions of Texans was far more human, as Talarico said in his victory speech:\nEvery single person bears the image of the sacred. Every single person is holy, not just my neighbor who looks like me, not just my neighbor who prays like me, not just my neighbor who votes like me. I am called to love all of my neighbors the way I love myself….\nMy faith teaches me that love is the strongest force in the universe. Love is not passive. Love is not neutral. Love is not weak. Love requires that we stand between the bullies and the bullied… That kind of love has always been a threat to the powers that be. That kind of love is revolutionary…\nBy refusing to mirror the politics of contempt, Talarico asserted a wider “we.” In a moment saturated with cruelty, treating everyone as worthy of dignity proved to be the most radical message on the ballot.\nAcross the country, other leaders broke through longstanding political barriers by practicing that same politics of bridging and belonging without othering.\nWe saw similarly in Ohio, where former state health director Amy Acton won the governorship by roughly eight points, becoming the state’s first elected female governor. Having led Ohio’s public health response during the COVID-19 pandemic, a period of intense polarization, Acton was no stranger to personal attacks.\nYet she grounded her campaign in empathy, listening, and practical problem solving, demonstrating that voters are exhausted by leaders who treat politics as a zero-sum war in which half the state must lose for the other half to win.\nKansas had not elected a Democrat to the U.S. Senate since 1932, but in November United Methodist pastor Adam Hamilton unseated incumbent Republican Senator Roger Marshall. Speaking to supporters on election night, Hamilton invoked the parable of the Good Samaritan , a story that directly challenges us to recognize our shared humanity across tribal, religious, and political boundaries.\nVoters in Kansas were not looking for a partisan warrior; they responded to a leader who refused to flatten his neighbors into caricatures and who spoke directly to everyday suffering and common decency. “In deeply red Kansas, the heart of America, I want us to model what it looks like when thoughtful people actually work together to solve problems, instead of slinging mud at each other,” Hamilton said.\nWhat unites these victories, and many others, is a refusal to accept false binaries.\nFor years, both the left and the right have sorted the country into rigid camps, writing off entire communities as irredeemable or reducing complex concerns about immigration, affordability, and safety into simplistic slogans. Yet as the results suggest, people are far more nuanced. A voter can want an orderly immigration system or relief at the grocery store while still rejecting policies that take mothers from their children, or strip fellow human beings of basic decency.\nWhen it comes to bridging, some may think it is naive, soft, or detached from the hard realities of power and policy. But for Talarico to practice it in Texas is no small feat. It demands clarity, courage, and persistence.\nThat doesn’t mean Talarico, Acton, or Hamilton are saintly. Recognizing the power of their approach does not mean treating them, or any leader, as flawless. When someone like Talarico cites Jesus, he reminds us that as bridgers, we cannot claim the mantle of Jesus, nor should moral perfection ever be a prerequisite for building connection. We all understand the impulse not to bridge, but even then we must choose not to break. People can do a thousand things right and still fall short; someone may build a bridge on one issue at one moment and stumble on another.\nNobody bridges all the time, and you do not have to be a saint to start.\nWhile many of the most visible bridgers in this election were Democrats, bridging is not the exclusive property of one party. In 2008, when a supporter at a town hall called Barack Obama an “Arab” whom she could not trust, Republican nominee John McCain defended Obama by calling him a decent family man and citizen, refusing to dehumanize or “other” a rival even in the heat of a presidential campaign. We saw that same commitment to democratic decency from Republicans Mitt Romney and Liz Cheney when they stood nearly alone within their party to vote on conscience during impeachment, and we see it today among Republican governors who still choose governance over grievance.\nLeaders like Utah’s Spencer Cox launched the national “Disagree Better” initiative and signed bipartisan bills this year expanding child care tax credits and youth digital safety. Vermont’s Phil Scott, who worked with a Democratic legislature this session to enact bipartisan homelessness response, housing, and prescription drug discount laws, shows that working across the aisle can deliver real results. That tradition has grown far rarer under an administration defined by loyalty tests, fear, and division. That makes it even more vital to protect traditions and practices of cross-group cooperation.\nWhile historic “firsts” and surprise flips in red and purple states expand representation—which matters deeply—representation alone is not the finish line. Bridging began at the ballot box when voters rejected the ideology of a small, exclusionary “we.” Now comes the harder work of governing.\nTo truly win in a fractured democracy, leaders must adopt a new definition of victory. One that does not require half the country to feel humiliated or abandoned. As the political scientist Jennifer McCoy has shown in her research on global polarization , democracies recover not through vendetta, but through deliberate healing that makes clear there is a place for everybody, even those who voted differently.\nIndeed, as these victories suggest, people seem hungry for a public life rooted in mutual respect rather than mutual destruction. When leaders have the courage to stay hard on the structures that cause harm while remaining soft on people, they show us that expanding the circle of human concern is not a naive ideal.\nIt is the only durable foundation for a democracy where everyone belongs .\nBut the rest of us don’t have to wait for the next election to build a bigger story and a wider “we.” We can start today—by reaching out to the relative, neighbor, or friend sitting across that divide, and simply asking how they are doing.\nSo who won this midterm election? Maybe just maybe the most important winner was human decency and a caring democracy.\nThe views expressed here are john powell’s and do not represent UC Berkeley or the University of California.\njohn a. powell, Ph.D., is the director of the Othering & Belonging Institute at UC Berkeley, where he is a Professor of Law, African American, and Ethnic Studies.\nHow Seeing the Good in People Can Help Bridge Our Differences\nWhen Can Religion Help Bridge Our Differences?\nHow Humility Can Help Us Bridge Our Political Divides",
+      "page_title": "The Midterms Show That Bridging Differences Is a…",
+      "key_sentences": [
+        "The weekend after the midterm election, I gave a talk at a Presbyterian church in Oakland.",
+        "Most of them were celebrating the results; others were quietly carrying grief or uncertainty.",
+        "As I looked out at those faces, I asked them to do something simple, yet remarkably difficult in our current political climate: In your celebrations, could you find time to reach out to the cousin, the aunt, or the brother who is actually suffering right now?",
+        "Not to debate them, not to gloat, but simply to let them know you care about them and ask: “How are you doing right now?”\nChoosing curiosity over contempt isn’t just a good choice for building better relationships during the holidays.",
+        "When cable news panels look at election maps, a small story is told—who hit harder, spent more money, or most successfully mobilized their base."
+      ],
+      "thesis_candidates": [
+        "The weekend after the midterm election, I gave a talk at a Presbyterian church in Oakland.",
+        "Most of them were celebrating the results; others were quietly carrying grief or uncertainty.",
+        "As I looked out at those faces, I asked them to do something simple, yet remarkably difficult in our current political climate: In your celebrations, could you find time to reach out to the cousin, the aunt, or the brother who is actually suffering right now?"
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 3.19,
+        "source_credibility": 8.0,
+        "cognitive_value": 3.8,
+        "audience_relevance": 3.0,
+        "video_expression": 2.7
+      },
+      "score": 3.19,
+      "age_days": 29.2,
+      "zh_title": "中期选举表明弥合分歧是制胜的政治策略",
+      "zh_summary": "中期选举后的周末，我在奥克兰的一个长老会教堂发表了演讲。房间里聚集了大约一千人。他们中的大多数人都在庆祝结果；其他人则默默地承受着悲伤或不确定。当我看着这些面孔时，我要求他们做一些简单的事情，但在我们当前的政治气候下却非常困难：在你们的庆祝活动中，你们能抽出时间去接触现在正在受苦的表弟、阿姨或兄弟吗？不要与他们争论，也不要幸灾乐祸，而只是让他们知道你关心他们，并问他们：“你现在过得怎么样？”选择好奇而不是蔑视不仅仅是建立更好的良好选择"
+    },
+    {
+      "title": "You Don’t Have to Get Over Your Grief, Ever",
+      "link": "https://www.psychologytoday.com/us/blog/psychology-in-the-real-world/202612/you-dont-have-to-get-over-your-grief-ever",
+      "date": "2026-12-30 17:27:53+00:00",
+      "summary": "How beautiful is it that we don’t forget, that we can’t let some things go? When we suffer a loss, it often means that what we lost mattered.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "source_weight": 1.1,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "Posted December 30, 2026 | Reviewed by Lybi Ma\nWe still pressure others to move on or \"get over it\" after experiencing loss and trauma.\nSocial support is essential for coping with and processing grief.\nAllowing others to live with the reality of loss and trauma allows them to move forward.\nThree months after my brother died, my sister was crying at work. When a coworker saw her upset, she told him she was missing our brother. “Still?” he asked.\nThese days there is a lot of talk, especially online, about grief . I’ve been pleased to see an overall acknowledgement that grief doesn’t just end and that suggesting that anyone should “get over it” is simply wrong.\nYet psychology knows that beliefs tend to persist, and this idea that it should just stop at some point seems to certainly be persistent, accompanied by a lot of pressure to move on and quickly. We have many different models of grief and ways to talk about it. Some envision grief as a circle, or even a hole in your heart, that grows and shrinks from day to day, moment to moment. Some present stage models that usually conclude with acceptance.\nWhen I teach the psychology of death and dying, I simplify it all by saying that grief is circular, not linear. Stage models, for example, have been adjusted and updated to allow for non-sequential approaches, revisiting previous stages, skipping stages, and so on.\nAnd when we get away from the idea of grief being a linear process, that allows for time . I’m very clear that there is no time limit on grief. Are you missing someone you lost particularly deeply today? “How long ago was it?” doesn’t matter and isn’t a question we should ask. Loss is loss.\nBetrayed by your partner? Wasn’t that so many years ago? Doesn’t matter. Trauma is trauma.\nThe caveat is when it comes to complicated grief, the type and intensity of grief that makes us sick. If and when grief is affecting a person’s health and functioning, of course a doctor or clinician would and should ask for details including timeframes. That matters for diagnosis and treatment, not to judge the appropriateness of the grief itself.\n“Being an anchor in the storm” is valuable and important. No one ever has to provide support if it causes self-harm , but if at all possible, be there for your people.\nEvery list of healthy coping mechanisms for stress , trauma, and the like has social support at or near the top. If you can be the person who is there, who doesn’t ask “Still?” when it seems like things were getting better, five years or 50 years later, please be that person. Support from others, even just a listening ear, helps us all move forward. Move through. When we’ve lost something or someone, that sticks with us, and we need support that does too.\nGrief is about loss. Loss is not just death. Yes, people grieve the loss of relationships. Yes, people grieve the loss of jobs. Yes, people grieve the loss of what they thought life would be. Yes, people grieve all sorts of things. “Oh, that’s still bothering you?” Well, maybe it’s grief.\nSome things you don’t just get over and can’t simply let go . These events shape us, become part of our identity , and are inextricably linked to who we are. Telling someone to get over it is like saying, “Go back to who you were before.” That’s impossible. We move forward. We advance with what happened to us, with these losses and traumas. Hopefully we process and cope with it all in healthy ways, but to expect someone to get over it is to expect the world to operate like their loved one didn’t die, they weren’t traumatized, or the event didn’t occur.\nEven in recognized treatments, the goal isn’t to forget or to say that what happened to you is no big deal. It’s to reprocess the memories associated with the traumatic event. You don’t end by “getting over it.” The conclusion is reprocessed memories that you can live with so you can function and, ideally, thrive.\nI understand the urge to get over it and to want those we care about to do so as well. Wouldn’t it be nice if we didn’t have to feel pain? Maybe we persist with this pressure because loss is so uncomfortable for us all.\nWhat do we mean, what are we really asking, when we tell someone to “let it go”? We may have the purest intentions and want to see that person find some peace, but are we just asking someone to deny reality?\nAll those old sayings about love and loss are true. Grief is the price of love. It is better to have loved and lost.\nHow beautiful is it that we don’t forget, that we can’t let some things go? No one should suffer, but when we suffer from loss, it often means that what we lost mattered . The loss wasn’t okay; the trauma shouldn’t be dismissed, and we never have to get over it. We keep living with it.\nIt’s not healthy to ignore our feelings or expect others to do the same. If we need to get over anything, it’s that. Let’s allow each other to honor what and who we lost, when and for as long as we need to. Living with the reality of loss, rather than hiding or denying it, is the only way to move forward.\nAimone, J. A., Houser, D., & Weber, B. (2014). Neural signatures of betrayal aversion: an fMRI study of trust. Proceedings. Biological sciences , 281 (1782), 20132127. https://doi.org/10.1098/rspb.2013.2127\nHeyat, M.B.B., et al. (2024). Unraveling the complexities of depression with medical intelligence: exploring the interplay of genetics, hormones, and brain function. Complex and Intelligent Systems. 1–33.\nAshley Maier teaches psychology at Los Angeles Valley College.",
+      "page_title": "You Don’t Have to Get Over Your Grief, Ever | Psychology Today",
+      "key_sentences": [
+        "Posted December 30, 2026 | Reviewed by Lybi Ma\nWe still pressure others to move on or \"get over it\" after experiencing loss and trauma.",
+        "Allowing others to live with the reality of loss and trauma allows them to move forward.",
+        "When a coworker saw her upset, she told him she was missing our brother.",
+        "I’ve been pleased to see an overall acknowledgement that grief doesn’t just end and that suggesting that anyone should “get over it” is simply wrong.",
+        "Yet psychology knows that beliefs tend to persist, and this idea that it should just stop at some point seems to certainly be persistent, accompanied by a lot of pressure to move on and quickly."
+      ],
+      "thesis_candidates": [
+        "Posted December 30, 2026 | Reviewed by Lybi Ma\nWe still pressure others to move on or \"get over it\" after experiencing loss and trauma.",
+        "Allowing others to live with the reality of loss and trauma allows them to move forward.",
+        "When a coworker saw her upset, she told him she was missing our brother."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 3.9,
+        "source_credibility": 5.0,
+        "cognitive_value": 4.3,
+        "audience_relevance": 2.4,
+        "video_expression": 3.1
+      },
+      "score": 3.9,
+      "age_days": 0.2,
+      "zh_title": "你永远不必克服悲伤",
+      "zh_summary": "我们不会忘记、无法放开一些事情，这是多么美好的事情？当我们遭受损失时，通常意味着我们失去的东西很重要。"
+    }
+  ],
+  "video_candidates": [
+    {
+      "title": "The Loneliness Beneath Loneliness",
+      "link": "https://www.psychologytoday.com/us/blog/being-human/202612/the-loneliness-beneath-loneliness",
+      "date": "2026-12-30 16:44:07+00:00",
+      "summary": "What happens when loneliness becomes a judgment about who we are? New research and one woman’s story reveal why feeling lonely runs deeper than missing connection.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "source_weight": 1.1,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "What can hurt most about feeling lonely is what we believe it says about us.\nPosted December 30, 2026 | Reviewed by Davia Sills\nLoneliness can affect not only how connected we feel but also how we see ourselves.\nIn data from nearly 36,000 people, loneliness predicted later self-esteem more consistently than the reverse.\nCultural narratives can compound the pain of loneliness with shame and self-criticism.\nThe meaning we attach to loneliness can shape whether we share it with others or conceal it.\nThe first person I interviewed for the Loneliness Project was waiting for me behind a half-open door. I realize now that this was much more significant than it might have seemed at the time.\nBetween 2018 and 2020, my team and I set out to listen closely to how people experienced loneliness . Even before the conversations began, the stories people had inherited about loneliness often announced themselves. Susan’s story was evident before I had even entered her apartment, as she peered through that half-open door.\n“Phew, thank goodness the neighbors aren’t about!” she said. “The whole village knows about this Loneliness Project of yours. I’d rather they didn’t know that I’m one of them,” she whispered loudly.\n“One of those lonely people, young man!” she whispered again. “I’m not, you know.”\nThat was the moment I realized how deeply a particular narrative about loneliness had taken root. In Susan’s mind, loneliness was a kind of leprosy. It was a shameful deficit and a personal failure. Her effort to keep it behind closed doors brought home to me how deeply the story we tell about loneliness runs, and why we might be wise to rethink it.\nWhen we think about an emotional experience like loneliness, it’s tempting to reduce it simply to the unpleasant feeling that arises when the quantity or quality of our relationships falls short of what we desire. Or to the painful sense that we feel isolated and separated from the world around us.\nWhile that’s undoubtedly part of it, it’s also more complex than that.\nWhen we experience something like loneliness, we don’t just feel the loneliness itself (e.g., “It hurts because I lack connection”); we simultaneously interpret it too (e.g., “The fact that I long for connection means that I’m unworthy”).\nOur interpretation becomes part of the equation too. By such logic, loneliness becomes not only a simple sense of what we lack, but also an experience of who we believe ourselves to be because of what we lack.\nAcross multiple areas of psychology, a simple principle holds true: the story we tell about a sensory or emotional experience shapes the intensity and quality of the experience itself.\nI learned that the suffering in Susan’s loneliness was as much about the meaning she ascribed to feeling lonely as it was her loneliness itself.\nA recent study offers interesting insight into the above by examining the relationship between loneliness and self-perception. Psychologist Yixin Tang and colleagues explored two large-scale European datasets, involving approximately 36,000 people.\nThey looked at the viability of two hypotheses. The “scar” hypothesis is the idea that loneliness somehow erodes our sense of self, leaving a scar on self-esteem . Secondly, the “vulnerability” hypothesis flips this on its head, proposing that low self-esteem makes us more vulnerable to experiencing loneliness.\nIn the Dutch sample, both hypotheses received support, but increases in loneliness predicted subsequent decreases in self-esteem more strongly than the reverse. This pattern held across different kinds of loneliness (i.e., global, emotional, and social loneliness). In the German sample, the scar hypothesis received further support, but the vulnerability hypothesis was not supported in the expected direction.\nTaken together, the findings suggest that loneliness is a consistent predictor of subsequent changes in self-esteem, whereas the relationship in the opposite direction appears less consistent.\nAlthough the study did not directly examine the stories people tell about their loneliness, its findings are consistent with the idea that the experience of loneliness may shape the stories we tell about ourselves over time.\nIt is important to ask what sort of stories we tell ourselves about loneliness. We live in a culture where emotional resilience is prized, dependency is quietly shameful, and where difficult feelings are often framed as individual deficiencies.\nUltimately, loneliness has increasingly been positioned as a public health issue too. We no longer talk simply about people who feel lonely, but about people who suffer from loneliness. And the suffering refers not only to an inner emotional experience, but also to the body and health of the lonely person.\nLoneliness is spoken about as something that drains populations of health and vitality, and societies of financial resources.\nRecognizing the potential health consequences of loneliness is important. But we might also ask whether, in our efforts to encourage people to take loneliness seriously, we inadvertently give them another reason to fear it or to feel ashamed of it.\nIn such a cultural landscape, it is unsurprising that the experience of loneliness often emerges with layers of shame , self‑criticism, and withdrawal. It becomes a secret we hold, that must not be revealed, or something we acknowledge to ourselves privately when we shut our front doors at night.\nThe story we tell about loneliness also shapes how we do loneliness.\nI invite you to reflect briefly on the experiences of loneliness that may have been a part of your own journey. When has loneliness shown up for you and how has it felt? What story have you told yourself about your loneliness? And from where might you have inherited the particular story of loneliness you tell?\nOften, we inherit these stories without realizing it. They arrive quietly, shaped by culture, family, and social norms, and they decide—before we do—whether loneliness is something to be explored or concealed, shared or endured alone.\nAs Susan’s experience suggests, the suffering in loneliness is often compounded not only by the feeling itself, but also by the meaning we attach to it. Perhaps part of easing the suffering of loneliness involves making it possible for people like Susan to open their doors without shame.\nCarr, S., & Fang, C. (2023). A gradual separation from the world: a qualitative exploration of existential loneliness in old age. Ageing & Society , 43 (6), 1436-1456.\nJentoft, E. E., Sandset, T., & Haldar, M. (2024). Problematizing loneliness as a public health issue: an analysis of policy in the United Kingdom. Critical Policy Studies , 19 (1), 1–18.\nTang, Y., Brickau, D., Orth, U., & Luhmann, M. (2026). Reciprocal effects between loneliness and self-esteem across time. Journal of Personality and Social Psychology .\nSam Carr, Ph.D., is a psychologist and social scientist with the Department of Education and Centre for Death and Society at the University of Bath.",
+      "page_title": "The Loneliness Beneath Loneliness | Psychology Today",
+      "key_sentences": [
+        "What can hurt most about feeling lonely is what we believe it says about us.",
+        "Posted December 30, 2026 | Reviewed by Davia Sills\nLoneliness can affect not only how connected we feel but also how we see ourselves.",
+        "In data from nearly 36,000 people, loneliness predicted later self-esteem more consistently than the reverse.",
+        "Cultural narratives can compound the pain of loneliness with shame and self-criticism.",
+        "The meaning we attach to loneliness can shape whether we share it with others or conceal it."
+      ],
+      "thesis_candidates": [
+        "What can hurt most about feeling lonely is what we believe it says about us.",
+        "Posted December 30, 2026 | Reviewed by Davia Sills\nLoneliness can affect not only how connected we feel but also how we see ourselves.",
+        "In data from nearly 36,000 people, loneliness predicted later self-esteem more consistently than the reverse."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 6.33,
+        "source_credibility": 5.0,
+        "cognitive_value": 7.7,
+        "audience_relevance": 4.2,
+        "video_expression": 5.7
+      },
+      "score": 6.33,
+      "age_days": 0.2,
+      "zh_title": "孤独之下的孤独",
+      "zh_summary": "当孤独成为对我们是谁的判断时会发生什么？新的研究和一位女性的故事揭示了为什么孤独感比失去联系更严重。"
+    }
+  ],
+  "watch_candidates": [
+    {
+      "title": "Van Eyck’s Democracy of Detail",
+      "link": "https://www.theatlantic.com/magazine/2027/02/van-eyck-portraits-national-gallery-london/689828/?utm_source=feed",
+      "date": "2026-12-30 13:00:00+00:00",
+      "summary": "For most of human history, art’s job was to invoke the extraordinary and eternal, the doings of gods, mighty rulers, and mythic heroes. And just as meter and rhyme distinguish epic poetry from everyday speech, improbable beauty and impossible appendages (wings, animal heads, etc.) separated the figures in art from those in real life. Exceptions, such as the mummy portraits of Roman Egypt, are famous because they are so rare. Recognizable pictures of regular, living people just weren’t a thing, until the lifetime of Jan van Eyck. To say that Van Eyck invented portrait painting is an exaggeration, but not much of one. He didn’t invent oil painting either, as has been claimed, although he deployed it with game-changing verisimilitude. And while earlier artists had occasionally tagged their works with their name, Van Eyck’s declarations of authorship front and (sometimes) center in his paintings were something new. These three things—the desire to record living faces, a technique that facilitated illusion, and the signed work of art—set in motion new ways of making and using pictures. We’ve been living with the consequences ever since. Van Eyck’s birth date is uncertain, but by 1425, he was a court artist and a valet de chambre to Philip the Good, the powerful duke of Burgundy, who dispatched him on diplomatic missions from his native Lowlands to “certain distant lands.” How distant is open to speculation, but he certainly got as far as Portugal, where he painted a portrait (now lost) of the duke’s bride-to-be. The earliest extant dated work to bear his name is the great Mystic Lamb altarpiece in Ghent, probably begun by his brother Hubert and completed by Jan in 1432. Nine years later, he was dead. Today we know him through a single drawing and some 20 paintings, almost evenly split between religious works (a few of which place living donors alongside holy figures) and secular portraits, mostly headshots against a dark backdrop, a format that remains portraiture’s default setting. The one exception is the “Arnolfini” standing double portrait—among the most recognizable, yet mysterious, paintings in the Western canon. “Van Eyck: The Portraits,” at the National Gallery in London, gathers all of those secular faces together for the first time. It is a monumental exhibition built from a handful of surprisingly small things. Most are no larger than a laptop, and lik",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "source_weight": 1.8,
+      "pool": "watch",
+      "primary": "文化、阅读与思想评论",
+      "topics": [
+        "文化、阅读与思想评论"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "failed",
+      "content": "",
+      "fetch_error": "HTTPError",
+      "key_sentences": [],
+      "thesis_candidates": [],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 2.44,
+        "source_credibility": 6.0,
+        "cognitive_value": 3.0,
+        "audience_relevance": 0.0,
+        "video_expression": 1.6
+      },
+      "score": 2.44,
+      "age_days": 0.4
+    }
+  ],
+  "schema_version": 2
+}
