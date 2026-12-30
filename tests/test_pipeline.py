@@ -19,6 +19,37 @@ class PipelineConfigTests(unittest.TestCase):
         self.assertTrue(feeds)
         self.assertTrue(all(x.get("pool") in {"daily", "watch"} for x in feeds))
 
+    def test_28_editorial_regression_fixtures(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        topics = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))["topics"]
+        fixtures = json.loads((ROOT / "fixtures" / "daily-brief-fixture.json").read_text(encoding="utf-8"))["fixtures"]
+        self.assertEqual(len(fixtures), 28)
+        mismatches = []
+        for item in fixtures:
+            result = mod.classify_article(item, topics)
+            if result["primary"] != item["expected_primary"]:
+                mismatches.append((item["id"], item["expected_primary"], result["primary"]))
+        self.assertEqual(mismatches, [])
+
+    def test_video_shortlist_requires_relevance_and_excludes_politics(self):
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        signals = json.loads((ROOT / "topics.json").read_text(encoding="utf-8"))["exclusion_signals"]
+        good = {"title": "A midlife career change", "primary": "人生与个人成长",
+                "scores": {"audience_relevance": 5.0, "video_expression": 4.0}}
+        weak = {"title": "A midlife career change", "primary": "人生与个人成长",
+                "scores": {"audience_relevance": 2.0, "video_expression": 4.0}}
+        political = {"title": "Trump's political motives in Cuba", "primary": "社会现象与生活观察",
+                     "scores": {"audience_relevance": 8.0, "video_expression": 8.0}}
+        self.assertTrue(mod.is_video_candidate(good, signals))
+        self.assertFalse(mod.is_video_candidate(weak, signals))
+        self.assertFalse(mod.is_video_candidate(political, signals))
+
     def test_regressions(self):
         import importlib.util
         spec = importlib.util.spec_from_file_location("collector", ROOT / "scripts" / "collect.py")
