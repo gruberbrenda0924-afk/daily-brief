@@ -18,7 +18,17 @@
         "life transition",
         "personal growth",
         "self-worth",
-        "life after work"
+        "life after work",
+        "career loss",
+        "career grief",
+        "professional identity",
+        "career identity",
+        "midlife transition",
+        "purpose in life",
+        "meaning in life",
+        "identity after work",
+        "starting over after",
+        "life after career"
       ],
       "weak": [
         "regret",
@@ -106,7 +116,23 @@
         "human behavior",
         "emotional regulation",
         "well-being research",
-        "attention and memory"
+        "attention and memory",
+        "self-compassion",
+        "self-worth",
+        "attachment theory",
+        "secure attachment",
+        "emotion regulation",
+        "grief",
+        "loneliness",
+        "social connection",
+        "adult friendship",
+        "habit formation",
+        "cognitive bias",
+        "life satisfaction",
+        "meaning in life",
+        "psychological flexibility",
+        "self-control",
+        "time perception"
       ],
       "weak": [
         "psychology",
@@ -252,8 +278,8 @@
       "tiananmen",
       "hong kong protest"
     ],
-    "video_min_audience_relevance": 3.0,
-    "video_min_expression": 2.5,
+    "video_min_audience_relevance": 4,
+    "video_min_expression": 3,
     "editorial_title_exclusions": [
       "trump",
       "cuba",
