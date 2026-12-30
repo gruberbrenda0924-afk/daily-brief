@@ -328,36 +328,55 @@ def select_diverse(items, limit, key, per_source=2):
     return out
 
 def render_md(today, reading, video, watch, report):
-    lines = [f"# 观自在の闲里拾趣 · 每日信息简报 {today}", "",
-             f"采集源 {report['ok']}/{report['total']}；RSS命中 {report['hits']}；尝试正文 {report['body_attempted']} 篇。", "",
-             "> 阅读候选与视频选题分开排序。观点字段尚未经过大模型/人工核实，不应直接当作原文结论。", "",
-             "## 一、值得阅读（最多 10 条）", ""]
-    for i, item in enumerate(reading, 1):
-        title = item.get("zh_title") or item["title"]
-        lines += [f"### {i}. {title}", "",
-                  f"- 来源：{item['source']}（{item['kind']}）｜主方向：{item.get('primary') or '待分类'}｜标签：{'、'.join(item.get('topics', [])) or '待人工判断'}",
-                  f"- 正文状态：{item.get('fetch_status','rss_only')}｜阅读排序参考：认知 {item['scores']['cognitive_value']} / 来源 {item['scores']['source_credibility']}",
-                  f"- 摘要：{item.get('zh_summary') or item.get('summary') or 'RSS未提供摘要'}",
-                  f"- 推荐理由：{item.get('recommendation_reason','提供了值得进一步阅读的信息或解释线索。')}",
-                  f"- 原文：{item['link']}", ""]
-    lines += ["## 二、适合进一步评估的视频选题（最多 5 条）", ""]
+    """Render a low-burden video-topic briefing; do not create a reading backlog."""
+    lines = [
+        f"# 观自在の闲里拾趣 · 视频号选题情报 {today}", "",
+        f"今日自动检查 {report['total']} 个信息源，成功 {report['ok']} 个；筛出 {len(video)} 条可进一步评估的选题。", "",
+        "> 这份日报不是阅读清单。系统先替你抓取、初筛和提炼；你只需判断选题是否有兴趣。原文观点尚未经过大模型/人工核实，引用研究、数据或结论前必须核对原文。", "",
+        "## 今日值得考虑的选题", ""
+    ]
     if not video:
-        lines.append("今天没有足够明确的候选，不为凑数强行推荐。")
+        lines += ["今天没有达到基本质量要求的选题，暂不推荐。宁可空缺，也不拿宏大新闻、泛知识或牵强关联凑数。", "",
+                  "## 本次筛选情况", "",
+                  f"- 阅读候选池：{len(reading)} 条（仅作系统内部筛选，不要求逐篇阅读）",
+                  f"- 正文抓取尝试：{report['body_attempted']} 篇",
+                  "- 视频候选：0 条；建议明天继续观察，不需要额外补读文章。", ""]
     for i, item in enumerate(video, 1):
-        lines += [f"### {i}. {item.get('zh_title') or item['title']}", "",
-                  f"- 方向：{item.get('primary') or '待分类'}｜受众关联 {item['scores']['audience_relevance']} / 视频表达 {item['scores']['video_expression']}",
-                  f"- 可核查的原文线索：{'；'.join(item.get('key_sentences', [])[:2]) or item.get('summary','正文未获取')}",
-                  "- 切入角度：待依据原文观点人工/大模型核实后确定；当前不自动套用虚构生活场景。",
-                  "- 观点核实：未完成（verified_thesis=null）",
-                  f"- 原文：{item['link']}", ""]
-    lines += ["## 三、学术与专业观察池", ""]
-    if not watch:
-        lines.append("暂无单独进入 watch 池的条目。")
-    for item in watch[:10]:
-        lines += [f"- **{item['title']}**｜{item['source']}｜{item.get('fetch_status','rss_only')}｜{item['link']}"]
-    lines += ["", "## 四、抓取状态", ""]
+        title = item.get("zh_title") or item["title"]
+        date = item.get("date")
+        date_label = date.date().isoformat() if date else "日期未提供"
+        summary = item.get("zh_summary") or item.get("summary") or "RSS未提供摘要"
+        sentences = item.get("key_sentences", [])[:2]
+        topic_questions = {
+            "人生与个人成长": "当一个人进入人生转折期，真正需要重新判断的是什么？",
+            "女性成长与现实生活": "这个现象如何影响普通女性的日常选择与自我价值？",
+            "社会现象与生活观察": "一个看似个人的生活现象，背后是否存在更大的社会变化？",
+            "心理学哲学与认知": "这个心理机制如何解释我们熟悉的一种情绪或行为？",
+            "生活方式与精神生活": "一种日常生活实践，为什么会影响人的精神状态？",
+            "文化、阅读与思想评论": "这篇作品或文化现象，能帮助我们重新理解什么现实问题？"
+        }
+        lines += [
+            f"### {i}. {title}", "",
+            f"- 原文标题：{item['title']}",
+            f"- 来源与时间：{item['source']}｜{date_label}｜正文状态：{item.get('fetch_status', 'rss_only')}",
+            f"- 选题方向：{item.get('primary') or '待人工判断'}",
+            f"- 内容提要：{summary}",
+            f"- 原文线索：{'；'.join(sentences) if sentences else '正文关键句未能可靠提取，需打开原文核对。'}",
+            f"- 视频切入问题：{topic_questions.get(item.get('primary'), '这篇文章提出了什么与普通人生活相关、值得讨论的问题？')}",
+            "- 表达建议：从一个真实生活场景切入，解释一个观点；避免照搬文章或堆砌知识。",
+            f"- 初筛参考：受众关联 {item['scores']['audience_relevance']} / 视频表达 {item['scores']['video_expression']} / 来源可信度 {item['scores']['source_credibility']}",
+            "- 核实状态：程序提取线索，未完成事实与观点核实；不要将提要直接当作原文结论。",
+            f"- 原文链接：{item['link']}", ""
+        ]
+    lines += ["## 你只需要做一件事", "",
+              "看标题和视频切入问题，选出你真正有感触的一条即可。无需为了日报读完其他文章；选中后再让 ChatGPT 深读原文、核查观点，并整理成约30—60秒的个人口播稿。", "",
+              "## 系统运行记录", "",
+              f"- 信息源：{report['ok']}/{report['total']} 成功",
+              f"- RSS候选命中：{report['hits']} 条",
+              f"- 正文抓取尝试：{report['body_attempted']} 篇",
+              f"- 内部阅读池：{len(reading)} 条（不作为用户阅读任务）", ""]
     for detail in report["detail"]:
-        lines.append(f"- {detail['name']}：{detail['status']}；RSS {detail['fetched']} 篇，入池 {detail['hit']} 篇")
+        lines.append(f"- {detail['name']}：{detail['status']}；RSS {detail['fetched']} 篇")
     lines.append("")
     return "\n".join(lines)
 
@@ -433,7 +452,7 @@ def main():
     video_pool = [x for x in reading_pool if is_video_candidate(x, exclusion_signals)]
     video_pool.sort(key=lambda x: x["scores"]["audience_relevance"] * .4
                     + x["scores"]["video_expression"] * .6, reverse=True)
-    video = select_diverse(video_pool, min(5, len(video_pool)), "video", per_source=1)
+    video = select_diverse(video_pool, min(3, len(video_pool)), "video", per_source=1)
     watch_out = []
     for item in watch:
         extract_body(item)
