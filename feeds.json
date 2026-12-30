@@ -2,170 +2,100 @@
   {
     "name": "Aeon",
     "url": "https://aeon.co/feed.rss",
-    "parser": "rss",
-    "kind": "文化评论",
-    "lang": "en",
-    "note": "哲学、心理、人生议题长文；学者/作者评论，归文化评论或心理，引用前区分作者观点与事实"
+    "kind": "个人观点",
+    "weight": 2.0,
+    "note": "哲学、心理学、长文；观点密度最高，适合做「换一个角度理解一件事」"
   },
   {
     "name": "Psyche",
     "url": "https://psyche.co/feed.rss",
-    "parser": "rss",
-    "kind": "文化评论",
-    "lang": "en",
-    "note": "心理学概念与自我调节；作者观点为主，需核实研究出处，区分相关与因果"
+    "kind": "个人观点",
+    "weight": 2.0,
+    "note": "Aeon 姊妹站，心理学概念与自我调节，转化率最高"
   },
   {
     "name": "Nautilus",
     "url": "https://nautil.us/feed",
-    "parser": "rss",
-    "kind": "深度报道",
-    "lang": "en",
-    "note": "科学与人性交界；硬科学/生态类由过滤词剔除，结论需回溯原始研究"
+    "kind": "媒体报道",
+    "weight": 1.0,
+    "note": "科学与人性的交界，用来找「反常识的小知识」开场"
   },
   {
     "name": "Farnam Street",
     "url": "https://fs.blog/feed/",
-    "parser": "rss",
-    "kind": "个人随笔",
-    "lang": "en",
-    "note": "判断力、决策、长期主义；播客/访谈剧集由格式过滤剔除，只留非虚构随笔"
+    "kind": "个人观点",
+    "weight": 1.2,
+    "note": "判断力、决策、长期主义，适合讲「中年以后怎么想事」"
   },
   {
     "name": "The Conversation",
     "url": "https://theconversation.com/global/articles.atom",
-    "parser": "rss",
-    "kind": "研究解读",
-    "lang": "en",
-    "note": "学者撰写的科普，带作者与所属大学；属研究解读，非原始研究本身"
+    "kind": "学术研究",
+    "weight": 1.5,
+    "note": "学者写的科普，带作者与所属大学，可信度可标注"
   },
   {
     "name": "Greater Good",
     "url": "https://greatergood.berkeley.edu/rss",
-    "parser": "rss",
-    "kind": "研究解读",
-    "lang": "en",
-    "note": "伯克利幸福科学中心；解读类，需核对引用的研究；日历/推广页由格式过滤剔除"
+    "kind": "学术研究",
+    "weight": 1.5,
+    "note": "伯克利幸福科学中心，幸福、共情、意义感的一手研究"
   },
   {
     "name": "APS",
     "url": "https://www.psychologicalscience.org/feed",
-    "parser": "rss",
-    "kind": "研究解读",
-    "lang": "en",
-    "note": "心理科学协会官方通讯；协会报道不等于论文原文"
+    "kind": "学术研究",
+    "weight": 1.5,
+    "note": "心理科学协会官方，研究结论权威，适合做「有依据的观点」"
   },
   {
     "name": "Behavioral Scientist",
     "url": "https://behavioralscientist.org/feed/",
-    "parser": "rss",
-    "kind": "研究解读",
-    "lang": "en",
-    "note": "行为科学长文；「What It's Like to Be」职业画像系列由标题过滤剔除"
+    "kind": "学术研究",
+    "weight": 1.3,
+    "note": "行为科学长文，社会现象类的解释力强"
   },
   {
     "name": "Psychology Today",
     "url": "https://www.psychologytoday.com/us/front/feed",
-    "parser": "rss",
-    "kind": "个人随笔",
-    "lang": "en",
-    "note": "量大需过滤；专栏作者个人观点为主，只选有具体研究或经验支撑的"
+    "kind": "个人观点",
+    "weight": 1.0,
+    "note": "量大，需过滤；适合找具体情绪与关系议题"
   },
   {
     "name": "The Atlantic",
     "url": "https://www.theatlantic.com/feed/all/",
-    "parser": "rss",
-    "kind": "深度报道",
-    "lang": "en",
-    "note": "文化与社会观察；媒体深度报道，论据需二次核实"
+    "kind": "媒体报道",
+    "weight": 1.8,
+    "note": "文化与社会观察，标题几乎天生适合做视频标题"
   },
   {
     "name": "HBR",
     "url": "https://feeds.feedburner.com/harvardbusiness",
     "base": "https://hbr.org",
-    "parser": "rss",
-    "kind": "专业分析",
-    "lang": "en",
-    "note": "职场、转型、职业身份；只取与普通人工作处境相关的，高管/融资叙事剔除"
+    "kind": "媒体报道",
+    "weight": 1.5,
+    "note": "领导力、职场与转型；注意该源给的是相对链接，靠 base 拼绝对地址"
   },
   {
     "name": "McKinsey",
     "url": "https://www.mckinsey.com/insights/rss",
-    "parser": "rss",
-    "kind": "调查报道",
-    "lang": "en",
-    "note": "职场、消费、人口结构调研；咨询机构观点与数据，注意样本与行业立场"
+    "kind": "调查数据",
+    "weight": 1.3,
+    "note": "职场、消费、人口结构的调研数据，用来给社会观察上数据"
   },
   {
     "name": "Pew Research",
     "url": "https://www.pewresearch.org/feed/",
-    "parser": "rss",
-    "kind": "调查报道",
-    "lang": "en",
-    "note": "生活方式、家庭、工作、老龄化权威调查；通讯刊、致谢页由格式过滤剔除"
+    "kind": "调查数据",
+    "weight": 1.8,
+    "note": "美国人生活方式、家庭、工作、老龄化的权威调查，最硬的数据源"
   },
   {
     "name": "BBC News",
     "url": "https://www.bbc.co.uk/news/rss.xml",
-    "parser": "rss",
-    "kind": "深度报道",
-    "lang": "en",
-    "note": "只取非政治、与生活相关的部分；时政硬新闻由排除词过滤"
-  },
-  {
-    "name": "Guardian Life&Style",
-    "url": "https://www.theguardian.com/lifeandstyle/rss",
-    "parser": "rss",
-    "kind": "文化评论",
-    "lang": "en",
-    "note": "生活方式、居家、关系与健康话题；媒体评论，个人化表达空间大"
-  },
-  {
-    "name": "Guardian Books",
-    "url": "https://www.theguardian.com/books/rss",
-    "parser": "rss",
-    "kind": "文化评论",
-    "lang": "en",
-    "note": "书评与文学阅读；适合文化、阅读与思想类选题"
-  },
-  {
-    "name": "Conversation Health",
-    "url": "https://theconversation.com/global/health/articles.atom",
-    "parser": "rss",
-    "kind": "研究解读",
-    "lang": "en",
-    "note": "学者撰写的健康科普；只留与普通人生活方式相关的，临床/疾病类剔除"
-  },
-  {
-    "name": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/rss/all.xml",
-    "parser": "rss",
-    "kind": "深度报道",
-    "lang": "en",
-    "note": "科学新闻全量流；动物/生态/硬科学由过滤词剔除，报道必须回溯原始研究"
-  },
-  {
-    "name": "PubMed",
-    "parser": "eutils",
-    "kind": "原始研究",
-    "lang": "en",
-    "query": "(\"middle aged\" OR midlife OR menopause OR women OR \"older adults\" OR aging OR wellbeing OR wellbeing OR loneliness OR resilience OR caregiving OR \"physical activity\" OR walking OR sleep OR exercise OR burnout OR retirement OR grief OR stress) AND human[Species] NOT (cancer OR tumor OR tumour OR patient OR therapy OR treatment OR drug OR surgery OR infection OR vaccine OR virus OR pregnancy OR infant OR pediatric OR dementia OR stroke OR schizophrenia OR plant OR ecology OR molecular OR diabetes OR hypertension OR cardiovascular OR animal OR mouse OR rat OR rodent OR clinical OR trial)",
-    "note": "原始论文库（E-utilities 官方接口）；只取人体研究、行为/生活方式相关，摘要判断类型与局限"
-  },
-  {
-    "name": "Europe PMC",
-    "parser": "europepmc",
-    "kind": "原始研究",
-    "lang": "en",
-    "query": "(midlife OR menopause OR women OR \"older adults\" OR aging OR wellbeing OR loneliness OR resilience OR caregiving OR \"physical activity\" OR walking OR sleep OR exercise OR burnout OR retirement OR grief) AND (human OR \"human study\")",
-    "note": "开放学术元数据与摘要；覆盖 PubMed 与 PMC，默认取摘要，全文开放状态以 inPMC/isOpenAccess 为准"
-  },
-  {
-    "name": "Crossref",
-    "parser": "crossref",
-    "kind": "原始研究",
-    "lang": "en",
-    "query": "midlife wellbeing women career resilience loneliness sleep exercise aging burnout",
-    "note": "文献元数据接口；常无摘要，默认标记「仅获取部分内容」，只留题录参考，不可作为候选推荐"
+    "kind": "媒体报道",
+    "weight": 1.0,
+    "note": "只取非政治、与生活相关的部分；BBC Future/Worklife 的 RSS 已关闭"
   }
 ]
