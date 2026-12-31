@@ -1,0 +1,332 @@
+{
+  "date": "2027-01-01",
+  "generated": "2026-12-31T22:03:14.125347+00:00",
+  "report": {
+    "total": 14,
+    "ok": 13,
+    "hits": 6,
+    "body_attempted": 3,
+    "detail": [
+      {
+        "name": "Aeon",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "Psyche",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "Nautilus",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Farnam Street",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "The Conversation",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 0
+      },
+      {
+        "name": "Greater Good",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 0
+      },
+      {
+        "name": "APS",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Behavioral Scientist",
+        "status": "failed: ParseError",
+        "fetched": 0,
+        "hit": 0
+      },
+      {
+        "name": "Psychology Today",
+        "status": "ok",
+        "fetched": 30,
+        "hit": 2
+      },
+      {
+        "name": "The Atlantic",
+        "status": "ok",
+        "fetched": 25,
+        "hit": 2
+      },
+      {
+        "name": "HBR",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 1
+      },
+      {
+        "name": "McKinsey",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 0
+      },
+      {
+        "name": "Pew Research",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 0
+      },
+      {
+        "name": "BBC News",
+        "status": "ok",
+        "fetched": 41,
+        "hit": 1
+      }
+    ]
+  },
+  "reading_candidates": [
+    {
+      "title": "Why Less Is More for Heart-Healthy New Year's Resolutions",
+      "link": "https://www.psychologytoday.com/us/blog/the-athletes-way/202612/why-less-is-more-for-heart-healthy-new-years-resolutions",
+      "date": "2026-12-31 15:38:51+00:00",
+      "summary": "New cardiovascular guidelines and behavioral science suggest that smaller New Year's resolutions may pave the way for healthier, more sustainable lifelong habits.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "source_weight": 1.1,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "Why Less Is More for Heart-Healthy New Year's Resolutions\nNew guidelines emphasize small steps toward lifelong heart health.\nPosted December 31, 2026 | Reviewed by Gary Drevitch\nCardiovascular benefits begin below weekly goals of 150 minutes of moderate-intensity aerobic exercise.\n2026 guidelines recommend pairing moderate-to-vigorous cardio with at least twice-weekly strength training.\nResolutions aimed at creating lifelong healthy habits tend to be more successful than shorter-term goals.\nAs another calendar year winds down, New Year's Eve often triggers a wave of all-or-nothing ambition. It's tempting to believe that unless you completely overhaul your diet or vow to push yourself harder at the gym, your resolutions don't count.\nBut when it comes to heart-healthy resolutions that stand the test of time, research suggests that less is often more.\nThe updated 2026 ACC/AHA Guideline on the Primary Prevention of Cardiovascular Disease ( Khera et al., 2026 ), published December 10 in Circulation , replaces the 2019 edition with an emphasis on taking a slow-and-steady approach to cultivating heart-healthy behaviors across the life course.\nViewed through the lens of behavioral psychology, these updated guidelines offer a compelling case for making changes in doable doses, expecting occasional setbacks, and prioritizing consistency over perfection.\nIn a landmark two-year study of 200 people making New Year's resolutions, Norcross and Vangarelli ( 1988 ) found that 77 percent kept their resolutions through the first week, but only 19 percent maintained them for two years.\nPerhaps more revealing is that 53 percent of those who succeeded experienced at least one lapse. Stress and negative emotions were common triggers, underscoring the potential pitfalls of perfectionistic expectations.\nThese findings suggest that successfully maintaining a resolution doesn't require an unbroken streak of flawlessness. Building some flexibility and self-compassion into your New Year's goals may help you navigate life's inevitable disruptions without abandoning your resolutions altogether.\nWhy Small Doses of Exercise Can Pay Big Dividends\nOne of the most encouraging aspects of the 2026 guidelines is that cardiovascular benefits begin to accrue well below the recommended weekly targets of at least 150 minutes of moderate-intensity aerobic activity, 75 minutes of vigorous-intensity activity, or an equivalent combination of the two.\nA 2023 dose-response meta-analysis encompassing data from more than 30 million participants ( Garcia et al., 2023 ) found a nonlinear relationship between physical activity and cardiovascular risk. In other words, the biggest relative gains per increase in activity appear to occur when people move from being sedentary to becoming somewhat active.\nRather than viewing the weekly exercise targets as an all-or-nothing benchmark, think of them as something to gradually work toward. Even brief bouts of light activity, such as slow walking, can break up prolonged periods of sitting and provide a starting point for becoming more active.\nNotably, the updated guidelines introduce a Class 1 (strong) recommendation for resistance training at least two days a week, suggesting 30 to 60 minutes of weekly strength training.\nIn addition to preserving muscular strength and physical function, resistance exercise can improve blood sugar regulation and modestly lower blood pressure. Free weights, machines, resistance bands, and bodyweight exercises all count.\nIf you're starting from scratch, a daily five-minute walk after lunch and a few chair squats or wall push-ups twice a week can provide a manageable foundation. As your fitness improves, you can gradually build on what you've already accomplished.\nHeart-Healthy Eating: \"Start Doing\" vs. \"Stop Doing\"\nRather than prescribing one rigid menu, the 2026 guidelines endorse flexible eating patterns, including Mediterranean and DASH diets, that emphasize fruits, vegetables, legumes, whole grains, nuts, and unsaturated fats while limiting sodium, added sugars, and saturated fat.\nAnother study involving 1,066 people making New Year's resolutions ( Oscarsson et al., 2020 ) found that those with approach-oriented (\"start doing\") goals reported higher success rates after one year than those with avoidance-oriented (\"stop doing\") goals: approximately 59 percent versus 47 percent.\nFrom a psychological standpoint, focusing on what to add to your diet rather than dwelling on what you can't eat may make dietary changes easier to sustain.\nInstead of starting in January with a lengthy list of forbidden foods that creates a willpower challenge, consider adding an extra serving of vegetables to dinner, incorporating more legumes into your meals, or using extra virgin olive oil instead of butter when cooking.\nIronically, putting too much pressure on ourselves to stick to heart-healthy New Year's resolutions may be counterproductive. Chronic stress, depression , anxiety , and social isolation are associated with poorer cardiovascular health. Becoming distressed over falling short of our goals often makes it harder to maintain the very habits that protect our hearts.\nThe updated cardiovascular guidelines emphasize psychological well-being and the importance of restorative sleep. Most adults should aim for seven to nine hours of sleep each night and strive for consistent sleep and wake times.\nThe new guidelines also reinforce the importance of quitting tobacco, challenge the long-standing notion that drinking alcohol promotes heart health, and highlight the potential cardiovascular risks of regular marijuana use.\nDepending on your circumstances, establishing a more consistent bedtime, nurturing social connections, or seeking professional support for psychological distress or substance use may be a more meaningful New Year's resolution than committing to a strict exercise regimen.\nPerhaps the most hopeful message of the 2026 guidelines is that the benefits of heart-healthy habits begin to kick in whenever you start.\nOf course, what feels sustainable at age 35 may look considerably different at 65 or 85. Age-related declines in aerobic capacity can mean that walking the same route at the same pace requires greater relative effort as we get older.\nI've learned this firsthand over the decades: the treadmill pace that felt effortless in my 30s feels very different at 60, and swapping high-octane workouts for slower jogs and incline walks has been key to staying injury-free.\nScaling back exercise intensity or adapting familiar routines to accommodate changes in your physical abilities doesn't mean you've given up. These are practical strategies for staying active over the long haul.\nPatience is equally important when establishing new habits. A 2024 systematic review and meta-analysis ( Singh et al., 2024 ) suggests that health-related behaviors often take two months or longer to become automatic, with considerable individual variation.\nWhether you're starting from square one on New Year's Day or adapting a decades-old exercise routine, give yourself room to adjust your goals along the way.\nA modest, heart-healthy habit you can sustain year after year may ultimately accomplish far more than an overly ambitious January surge that leaves you burned out by February.\nAmit Khera et al. 2026 ACC/AHA/AAFP/AANP/ACCP/ACOG/AMA/ASPC/PCNA guideline on the primary prevention of cardiovascular disease: A report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines . Circulation (First published: December 10, 2026) doi:10.1161/CIR.0000000000001498\nBen Singh, Andrew Murphy, Carol Maher, and Ashleigh E. Smith. Time to form a habit: A systematic review and meta-analysis of health behaviour habit formation and its determinants . Healthcare (First published: December 9, 2024) doi:10.3390/healthcare12232488\nLeandro Garcia et al. Non-occupational physical activity and risk of cardiovascular disease, cancer and mortality outcomes: A dose-response meta-analysis of large prospective studies . British Journal of Sports Medicine (First published: February 28, 2023) doi:10.1136/bjsports-2022-105669\nMartin Oscarsson, Per Carlbring, Gerhard Andersson, and Alexander Rozental. A large-scale experiment on New Year's resolutions: Approach-oriented goals are more successful than avoidance-oriented goals . PLOS ONE (First published: December 9, 2020) doi:10.1371/journal.pone.0234097\nJohn C. Norcross and Dominic J. Vangarelli. The resolution solution: Longitudinal examination of New Year's change attempts . Journal of Substance Abuse (First published: Volume 1, Issue 2, 1988-1989) doi:10.1016/S0899-3289(88)80016-6\nChristopher Bergland is a retired ultra-endurance athlete turned science writer, public health advocate, and promoter of cerebellum (\"little brain\") optimization.",
+      "page_title": "Why Less Is More for Heart-Healthy New Year's Resolutions | Psychology Today",
+      "key_sentences": [
+        "Why Less Is More for Heart-Healthy New Year's Resolutions\nNew guidelines emphasize small steps toward lifelong heart health.",
+        "Posted December 31, 2026 | Reviewed by Gary Drevitch\nCardiovascular benefits begin below weekly goals of 150 minutes of moderate-intensity aerobic exercise.\n2026 guidelines recommend pairing moderate-to-vigorous cardio with at least twice-weekly strength training.",
+        "Resolutions aimed at creating lifelong healthy habits tend to be more successful than shorter-term goals.",
+        "As another calendar year winds down, New Year's Eve often triggers a wave of all-or-nothing ambition.",
+        "It's tempting to believe that unless you completely overhaul your diet or vow to push yourself harder at the gym, your resolutions don't count."
+      ],
+      "thesis_candidates": [
+        "Why Less Is More for Heart-Healthy New Year's Resolutions\nNew guidelines emphasize small steps toward lifelong heart health.",
+        "Posted December 31, 2026 | Reviewed by Gary Drevitch\nCardiovascular benefits begin below weekly goals of 150 minutes of moderate-intensity aerobic exercise.\n2026 guidelines recommend pairing moderate-to-vigorous cardio with at least twice-weekly strength training.",
+        "Resolutions aimed at creating lifelong healthy habits tend to be more successful than shorter-term goals."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 6.01,
+        "source_credibility": 5.0,
+        "cognitive_value": 8.3,
+        "audience_relevance": 3.0,
+        "video_expression": 4.7
+      },
+      "score": 6.01,
+      "age_days": 0.3,
+      "zh_title": "",
+      "zh_summary": ""
+    },
+    {
+      "title": "Losing the Career You Love",
+      "link": "https://hbr.org/2026/12/losing-the-career-you-love",
+      "date": "2026-12-22 15:00:00+00:00",
+      "summary": "It brings a particularly desolate feeling of grief.",
+      "source": "HBR",
+      "kind": "媒体报道",
+      "source_weight": 1.4,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "partial",
+      "content": "In this edition of The Insider newsletter, managing editor Gretchen Gavett shares a poignant article on grief at work, be it about an entire career or tasks you enjoyed that AI now does. She also shares an end-of-year survey for subscribers and additional must-reads and listens from the past week.\nThe Insider is a weekly, subscriber-only newsletter , where our managing editor curates HBR stories, research, and ideas that senior leaders shouldn’t miss.",
+      "page_title": "Losing the Career You Love",
+      "key_sentences": [
+        "In this edition of The Insider newsletter, managing editor Gretchen Gavett shares a poignant article on grief at work, be it about an entire career or tasks you enjoyed that AI now does.",
+        "She also shares an end-of-year survey for subscribers and additional must-reads and listens from the past week.",
+        "The Insider is a weekly, subscriber-only newsletter , where our managing editor curates HBR stories, research, and ideas that senior leaders shouldn’t miss."
+      ],
+      "thesis_candidates": [
+        "In this edition of The Insider newsletter, managing editor Gretchen Gavett shares a poignant article on grief at work, be it about an entire career or tasks you enjoyed that AI now does.",
+        "She also shares an end-of-year survey for subscribers and additional must-reads and listens from the past week.",
+        "The Insider is a weekly, subscriber-only newsletter , where our managing editor curates HBR stories, research, and ideas that senior leaders shouldn’t miss."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 2.98,
+        "source_credibility": 6.0,
+        "cognitive_value": 3.6,
+        "audience_relevance": 1.8,
+        "video_expression": 0.4
+      },
+      "score": 2.98,
+      "age_days": 9.3,
+      "zh_title": "失去你热爱的职业",
+      "zh_summary": "给人一种特别凄凉悲凉的感觉。"
+    },
+    {
+      "title": "Women Aging Well: Keeping Hope Alive",
+      "link": "https://www.psychologytoday.com/us/blog/women-aging-well/202612/women-aging-well-keeping-hope-alive",
+      "date": "2026-12-31 21:17:04+00:00",
+      "summary": "As we age, small steps, self-compassion, and memories of past resilience can help us navigate setbacks, rediscover confidence, and keep hope alive.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "source_weight": 1.1,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "Small steps, self-compassion, and life experience can help us renew our hope.\nPosted December 31, 2026 | Reviewed by Margaret Foley\nFind a therapist specialized in aging concerns\nHope involves more than optimism; it requires taking meaningful steps toward our goals.\nSelf-compassion can help us maintain hope when we experience setbacks.\nCelebrating small accomplishments can help us recognize progress during difficult times.\nRemembering past experiences of resilience can help renew our confidence.\nBeing hopeful means different things to different people. To me, hope is a hunch that things will turn out OK in the end. To that end, I need to find things that I can do that will help me keep hope alive. I try not to lose sight of the fact that something is possible and that my being present matters. I need to remember that what I do today can make a difference in approaching my goal by taking small steps so I do not lose hope.\nWhen I have hope, I believe that I can contribute to making things better than they are at this moment. If I am sick, I need to accept how my body feels and treat it differently than when everything hums along smoothly. I need to pay attention to moving toward recovery one small step at a time and know that I cannot do everything at once. I celebrate each small accomplishment, rather than fixate on what I used to do or how far I have yet to go.\nWhen I have a setback, I need to rest and recover. I slow down to make space as I gear up to begin again. When I need to rest, rather than tell myself, “This is going to take forever; you can’t do this,” I try to say, “Looks like you did too much too soon. You need more time than you thought. Take your time.” This self-compassion approach creates a foundation for hope to take root again, offering another opportunity to reset and get back on my path.\nI recognize that I cannot wish that I will get better; I need to take actions to make that happen. By nature, I am an optimist , yet I need more than optimism to keep moving toward my goal. As I gain strength, I notice that my walk is deliberate; I am careful not to trip. But I also pay attention to what I did not notice when I walked at a faster clip. I’ll sit on a bench to rest (something I rarely did) and initiate a conversation with a stranger, or look carefully at my surroundings, savoring the moment, instead of lamenting not being further along.\nIt is during this process of regaining strength and confidence that I connect with the world in a different way. It is also in these moments that I think of other times when I felt challenged and recall how I got through them. It helps to remember when and how I was resilient , which then activates an inner voice : “If you got through THAT, you can get through THIS.” Sometimes that comment is followed by: “Yes, but you were younger, you had help, you aren’t the same person you were then.” At which point, I inhale deeply, ground myself, and recognize that there are companion truths.\nBecause what is also true is that now I have more wisdom , experience, patience, and, hopefully, the desire to find a way through. I rekindle a spark of confidence that continues to grow because of a long history of getting through hard times and, sometimes, against many odds, holding onto hope.\nFind a therapist specialized in aging concerns\nSnyder, C. R. (2002). Hope theory: Rainbows in the mind. Psychological Inquiry, 13 (4), 249-275.\nNeff, K. D. (2003). Self-compassion: An alternative conceptualization of a healthy attitude toward oneself. Self and Identity, 2 (2), 85-101.\nBandura, A. (1977). Self-efficacy: Toward a unifying theory of behavioral change. Psychological Review, 84 (2), 191-215.\nMacLeod, S., Musich, S., Hawkins, K., Alsgaard, K., & Wicker, E. R. (2016). The impact of resilience among older adults. Geriatric Nursing, 37 (4), 266-272.\nDale Atkins, Ph.D., is a licensed psychologist, educator, and storyteller.",
+      "page_title": "Women Aging Well: Keeping Hope Alive | Psychology Today",
+      "key_sentences": [
+        "Small steps, self-compassion, and life experience can help us renew our hope.",
+        "Posted December 31, 2026 | Reviewed by Margaret Foley\nFind a therapist specialized in aging concerns\nHope involves more than optimism; it requires taking meaningful steps toward our goals.",
+        "Self-compassion can help us maintain hope when we experience setbacks.",
+        "Celebrating small accomplishments can help us recognize progress during difficult times.",
+        "Remembering past experiences of resilience can help renew our confidence."
+      ],
+      "thesis_candidates": [
+        "Small steps, self-compassion, and life experience can help us renew our hope.",
+        "Posted December 31, 2026 | Reviewed by Margaret Foley\nFind a therapist specialized in aging concerns\nHope involves more than optimism; it requires taking meaningful steps toward our goals.",
+        "Self-compassion can help us maintain hope when we experience setbacks."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 4.18,
+        "source_credibility": 5.0,
+        "cognitive_value": 3.5,
+        "audience_relevance": 3.0,
+        "video_expression": 3.9
+      },
+      "score": 4.18,
+      "age_days": 0.0,
+      "zh_title": "",
+      "zh_summary": ""
+    }
+  ],
+  "video_candidates": [],
+  "watch_candidates": [
+    {
+      "title": "The Best New Year’s Resolution Is One About Other People",
+      "link": "https://www.theatlantic.com/health/2026/12/new-years-resolution-about-someone-else/689926/?utm_source=feed",
+      "date": "2026-12-31 12:00:00+00:00",
+      "summary": "January 1 is upon us, and you know the drill. Time to resolve to eat better for the next 12 months. Or save more money. Or get a promotion. Or exercise more. (Planet Fitness is waiting to receive you.) After the eggnog and excess of the holidays, January 1 is our nationwide moment of self-optimization. But that might be the last thing Americans need to do right now. The word of 2026, according to Dictionary.com , was maxxing , as in looks-maxxing , sleep-maxxing , protein-maxxing , productivity-maxxing , books-maxxing (also known as “reading”). You name it, people were maxxing it, trying to fine-tune their way to a better self. If January 1 is a moment to reset, though, this could be the perfect time to redirect attention from ourselves toward other people. Instead of making another self-focused New Year’s resolution, consider making one that’s focused on someone else. Donate. Volunteer. Share more meals with people. Compliment strangers. Resolve to stop being a jerk when your dad asks you, once again, how to log in to Facebook. By being better to others, you might become happier in the process. In theory, being happier is what many of us are after with a typical “lose 10 pounds”–type of New Year’s resolution. But human beings are also “terrible at knowing what will make us happy,” Milla Titova, a psychology professor and happiness researcher at the University of Arizona, told me. We tend to overestimate how good it will feel to focus on ourselves and underestimate how great it will feel to focus on others. Several of Titova’s studies have shown that even small acts of service, such as feeding a stranger’s parking meter, boost a person’s happiness more than doing something nice for oneself. Often, “when we don’t concentrate on ourselves and we switch that focus to others, we end up actually benefiting ourselves more,” Titova said. In other words, psychological research is proving what many religions and philosophical traditions have taught for centuries: Giving is indeed better than receiving, and joy is found in self-forgetfulness. For 2027, then, you might try a resolution that involves being generous with your time or money. Donating money—one of the best-studied forms of generosity—seems to boost the giver’s well-being across cultures, Lara Aknin, a psychologist and happiness researcher at Simon Fraser University, told me. In several studies Aknin has co",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "source_weight": 1.8,
+      "pool": "watch",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "failed",
+      "content": "",
+      "fetch_error": "HTTPError",
+      "key_sentences": [],
+      "thesis_candidates": [],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 2.32,
+        "source_credibility": 6.0,
+        "cognitive_value": 2.8,
+        "audience_relevance": 0.0,
+        "video_expression": 0.6
+      },
+      "score": 2.32,
+      "age_days": 0.4
+    },
+    {
+      "title": "Van Eyck’s Democracy of Detail",
+      "link": "https://www.theatlantic.com/magazine/2027/02/van-eyck-portraits-national-gallery-london/689828/?utm_source=feed",
+      "date": "2026-12-30 13:00:00+00:00",
+      "summary": "For most of human history, art’s job was to invoke the extraordinary and eternal, the doings of gods, mighty rulers, and mythic heroes. And just as meter and rhyme distinguish epic poetry from everyday speech, improbable beauty and impossible appendages (wings, animal heads, etc.) separated the figures in art from those in real life. Exceptions, such as the mummy portraits of Roman Egypt, are famous because they are so rare. Recognizable pictures of regular, living people just weren’t a thing, until the lifetime of Jan van Eyck. To say that Van Eyck invented portrait painting is an exaggeration, but not much of one. He didn’t invent oil painting either, as has been claimed, although he deployed it with game-changing verisimilitude. And while earlier artists had occasionally tagged their works with their name, Van Eyck’s declarations of authorship front and (sometimes) center in his paintings were something new. These three things—the desire to record living faces, a technique that facilitated illusion, and the signed work of art—set in motion new ways of making and using pictures. We’ve been living with the consequences ever since. Van Eyck’s birth date is uncertain, but by 1425, he was a court artist and a valet de chambre to Philip the Good, the powerful duke of Burgundy, who dispatched him on diplomatic missions from his native Lowlands to “certain distant lands.” How distant is open to speculation, but he certainly got as far as Portugal, where he painted a portrait (now lost) of the duke’s bride-to-be. The earliest extant dated work to bear his name is the great Mystic Lamb altarpiece in Ghent, probably begun by his brother Hubert and completed by Jan in 1432. Nine years later, he was dead. Today we know him through a single drawing and some 20 paintings, almost evenly split between religious works (a few of which place living donors alongside holy figures) and secular portraits, mostly headshots against a dark backdrop, a format that remains portraiture’s default setting. The one exception is the “Arnolfini” standing double portrait—among the most recognizable, yet mysterious, paintings in the Western canon. “Van Eyck: The Portraits,” at the National Gallery in London, gathers all of those secular faces together for the first time. It is a monumental exhibition built from a handful of surprisingly small things. Most are no larger than a laptop, and lik",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "source_weight": 1.8,
+      "pool": "watch",
+      "primary": "文化、阅读与思想评论",
+      "topics": [
+        "文化、阅读与思想评论"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "failed",
+      "content": "",
+      "fetch_error": "HTTPError",
+      "key_sentences": [],
+      "thesis_candidates": [],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 2.42,
+        "source_credibility": 6.0,
+        "cognitive_value": 3.0,
+        "audience_relevance": 0.0,
+        "video_expression": 1.6
+      },
+      "score": 2.42,
+      "age_days": 1.4
+    },
+    {
+      "title": "Driver takes cocaine and drinks vodka on Facebook live stream before crashing",
+      "link": "https://www.bbc.co.uk/news/articles/c9rkkxjyr661o?at_medium=RSS&at_campaign=rss",
+      "date": "2026-12-31 11:53:09+00:00",
+      "summary": "Social media users contacted the police after Clarke posted footage of himself driving erratically.",
+      "source": "BBC News",
+      "kind": "媒体报道",
+      "source_weight": 1.0,
+      "pool": "watch",
+      "primary": "社会现象与生活观察",
+      "topics": [
+        "社会现象与生活观察"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "Video contains disturbing scenes of man after filming himself taking cocaine behind the wheel\nA driver live streamed himself on Facebook taking cocaine and drinking vodka behind the wheel before crashing into another vehicle.\nGwent Police has released bodycam footage of Llewys Clarke being arrested after flipping the Citroen he was driving on its roof after the collision on Woodside Road in Cwmbran, Torfaen, on 18 October.\nIt shows Clarke, 24, being arrested and telling officers: \"I was sniffing loads of coke on live, trying to be a clever boy.\"\nHe was sentenced to 26 months in prison and banned from driving for 43 months earlier this week at Cardiff Crown Court after admitting a string of charges.\n\"We received reports from concerned members of the public after watching a Facebook Live video of Clarke driving dangerously, while taking drugs and drinking vodka,\" said PC Josh Trott from the Roads Policing and Specialist Operation Unit.\n\"Clarke showed a total disregard for the safety of other road users and it is fortunate that no-one was killed or seriously injured by his reckless actions.\"\nIn the police footage, recorded at 08:30 BST, Clarke is handcuffed while topless and blood can be seen on his head and hands.\nSpeaking to police officers before being given a roadside drug test, he says: \"I've took loads of coke and I've took loads of weed.\"\nHe had just been arrested at a supermarket car park on Llewelyn Road in the town.\nClarke of Greenmeadow, Cwmbran, admitted driving a motor vehicle dangerously, driving while unfit through drink and drugs, and driving while uninsured and other than in accordance with a licence.\nAs well as the custodial sentence and ban, he must also pay a £228 victim surcharge.\nLlewys Clarke has been jailed for 26 months and banned from driving for 43 months in a hearing at Cardiff Crown Court\nTrott said the evidence of Clarke's illegal behaviour was overwhelming and he had little option but to plead guilty to the multiple charges he faced in court.\n\"We welcome this sentence. If you drive under the influence of drink or drugs, you put your own life and the lives of many others at risk,\" he said.\n\"If you're caught, we will arrest you and put you before the courts to face justice.\"\nClarke will need to pass an extended test once his driving ban expires.\nIf you or someone you know has been affected by drugs or addiction, free and confidential support is available through the BBC Action Line .\n'Dehumanising' - Blood cancer patients isolate for weeks with just a commode\nMore than 50 Welsh people recognised in New Year Honours list\nBig Brother was a 'platform from God' says former housemate",
+      "page_title": "Watch as Cwmbran driver arrested after live streaming himself taking cocaine - BBC News",
+      "key_sentences": [
+        "Video contains disturbing scenes of man after filming himself taking cocaine behind the wheel\nA driver live streamed himself on Facebook taking cocaine and drinking vodka behind the wheel before crashing into another vehicle.",
+        "Gwent Police has released bodycam footage of Llewys Clarke being arrested after flipping the Citroen he was driving on its roof after the collision on Woodside Road in Cwmbran, Torfaen, on 18 October.",
+        "It shows Clarke, 24, being arrested and telling officers: \"I was sniffing loads of coke on live, trying to be a clever boy.\"\nHe was sentenced to 26 months in prison and banned from driving for 43 months earlier this week at Cardiff Crown Court after admitting a string of charges.",
+        "\"We received reports from concerned members of the public after watching a Facebook Live video of Clarke driving dangerously, while taking drugs and drinking vodka,\" said PC Josh Trott from the Roads Policing and Specialist Operation Unit.",
+        "\"Clarke showed a total disregard for the safety of other road users and it is fortunate that no-one was killed or seriously injured by his reckless actions.\"\nIn the police footage, recorded at 08:30 BST, Clarke is handcuffed while topless and blood can be seen on his head and hands."
+      ],
+      "thesis_candidates": [
+        "Video contains disturbing scenes of man after filming himself taking cocaine behind the wheel\nA driver live streamed himself on Facebook taking cocaine and drinking vodka behind the wheel before crashing into another vehicle.",
+        "Gwent Police has released bodycam footage of Llewys Clarke being arrested after flipping the Citroen he was driving on its roof after the collision on Woodside Road in Cwmbran, Torfaen, on 18 October.",
+        "It shows Clarke, 24, being arrested and telling officers: \"I was sniffing loads of coke on live, trying to be a clever boy.\"\nHe was sentenced to 26 months in prison and banned from driving for 43 months earlier this week at Cardiff Crown Court after admitting a string of charges."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 3.19,
+        "source_credibility": 6.0,
+        "cognitive_value": 3.8,
+        "audience_relevance": 0.6,
+        "video_expression": 3.1
+      },
+      "score": 3.19,
+      "age_days": 0.4
+    }
+  ],
+  "schema_version": 2
+}
