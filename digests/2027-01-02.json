@@ -1,0 +1,327 @@
+{
+  "date": "2027-01-02",
+  "generated": "2027-01-01T22:00:28.297182+00:00",
+  "report": {
+    "total": 14,
+    "ok": 14,
+    "hits": 6,
+    "body_attempted": 3,
+    "detail": [
+      {
+        "name": "Aeon",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "Psyche",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "Nautilus",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Farnam Street",
+        "status": "ok",
+        "fetched": 20,
+        "hit": 0
+      },
+      {
+        "name": "The Conversation",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 0
+      },
+      {
+        "name": "Greater Good",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 0
+      },
+      {
+        "name": "APS",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Behavioral Scientist",
+        "status": "ok",
+        "fetched": 10,
+        "hit": 0
+      },
+      {
+        "name": "Psychology Today",
+        "status": "ok",
+        "fetched": 30,
+        "hit": 3
+      },
+      {
+        "name": "The Atlantic",
+        "status": "ok",
+        "fetched": 25,
+        "hit": 3
+      },
+      {
+        "name": "HBR",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 0
+      },
+      {
+        "name": "McKinsey",
+        "status": "ok",
+        "fetched": 50,
+        "hit": 0
+      },
+      {
+        "name": "Pew Research",
+        "status": "ok",
+        "fetched": 100,
+        "hit": 0
+      },
+      {
+        "name": "BBC News",
+        "status": "ok",
+        "fetched": 32,
+        "hit": 0
+      }
+    ]
+  },
+  "reading_candidates": [
+    {
+      "title": "Does Adversity Really Make Us Stronger?",
+      "link": "https://www.psychologytoday.com/us/blog/psychologically-informed-medicine/202612/does-adversity-really-make-us-stronger",
+      "date": "2027-01-01 16:07:53+00:00",
+      "summary": "Serious illness and medical trauma can change us in unexpected ways. How can we recognise personal growth without minimising suffering?",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "source_weight": 1.1,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知",
+        "人生与个人成长"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "Finding silver linings without romanticising suffering.\nPosted January 1, 2027 | Reviewed by Gary Drevitch\nSerious illness and medical trauma can cause distress, but also provide opportunities for personal growth.\nPost-traumatic growth can involve greater appreciation of life, closer relationships, and increased empathy.\nEmotional regulation, social support, and self-compassion may support positive adaptation to lifelong illness.\nThe idea that adversity makes us stronger is hardly new. The ancient Stoics reflected on what we might learn from hardship, while the Japanese art of kintsugi— repairing broken pottery with gold—offers a metaphor for finding beauty in imperfection.\nAs we enter a new year, the recent BBC film Onwards and Sideways offers a timely reminder that life rarely follows the path we imagined. Its moving portrayal of Parkinson’s disease illustrates how grief , humour, love, and unexpected connection can coexist. Perhaps finding a silver lining is recognising that difficult experiences do not necessarily extinguish our capacity for joy, meaning, and connection.\nContemporary psychology explores the possibility of positive change following adversity through the concept of post-traumatic growth (PTG), recognising that psychological growth can sometimes emerge even while emotional wounds remain. For people living with serious or lifelong health conditions, adversity may involve repeated medical procedures, frightening emergencies, physical limitations, uncertainty and loss. These experiences can increase vulnerability to anxiety , depression , and post- traumatic stress . Yet some people also describe a deeper appreciation of life, closer relationships, greater empathy, and personal strength. Importantly, psychological distress and positive adaptation are not mutually exclusive, and growth does not mean that suffering was beneficial.\nPsychologists Richard Tedeschi and Lawrence Calhoun (1996) developed the concept of post-traumatic growth to describe positive psychological changes that people may experience through struggling with highly challenging circumstances. They identified five broad areas of potential growth: greater appreciation of life, closer relationships, increased personal strength, recognition of new possibilities, and spiritual or existential change.\nFollowing serious illness, someone might reconsider their priorities, become more comfortable asking for help, or develop greater empathy and compassion for others. A systematic review by Hefferon and colleagues (2009) identified themes of changing priorities, personal development, existential reflection, and a new awareness of the body following life-threatening illness.\nPost-traumatic growth differs from resilience . Resilience generally describes adapting or maintaining functioning during adversity, whereas PTG involves perceived positive changes in how someone understands themselves, their relationships, or the world. Further, people may experience gratitude , purpose, and personal strength while continuing to struggle with grief, anxiety, or post-traumatic stress.\nCan We Experience Growth While Living With a Lifelong Health Condition?\nUnlike having experienced a traumatic event that has ended, living with a serious long-term health condition often involves continuing challenges. For people living with a chronic health condition, medical interventions, uncertainty about prognosis, and unexpected health setbacks may recur throughout life. Consequently, people may experience psychological growth while continuing to encounter circumstances that threaten their sense of safety.\nIn our research exploring psychological trauma and positive adaptation among 236 adults with congenital heart disease during the COVID-19 pandemic, we found that emotional regulation was associated with post-traumatic growth, particularly greater appreciation of life and perceived personal strength (Morton et al., 2022). However, participants also reported significant anxieties, medical uncertainty, social isolation , and concerns about how people with underlying health conditions were portrayed in public health messaging.\nThese findings highlight how positive adaptation can coexist with psychological distress. People may develop meaningful insights and strengths while continuing to need emotional support, appropriate healthcare, and protection from discrimination .\nSupportive relationships, emotional regulation, and opportunities to make sense of difficult experiences can all play a role in how people adapt. Emotional regulation involves recognising, understanding, and responding to our emotions in ways that support well-being. Rather than suppressing fear , grief, or anger , we can acknowledge these understandable responses while developing strategies to manage overwhelming feelings. Psychological approaches such as Acceptance and Commitment Therapy (ACT) may help people acknowledge difficult experiences while identifying what matters most to them, while Compassion-Focused Therapy can support a kinder relationship with ourselves, particularly when illness has contributed to shame or self-criticism.\nMeaning-making can also be important. Some people find purpose through relationships, creativity , advocacy, volunteering, or supporting others with similar experiences. Others develop a clearer understanding of their needs, values and boundaries . However, people need opportunities to process their experiences at their own pace, without pressure to find something positive in suffering.\nThere is a fine line between recognising the possibility of post-traumatic growth and placing unrealistic expectations on people who have experienced adversity. People living with serious illness are frequently described as brave, inspirational, or resilient. Although often well-intentioned, these narratives can create pressure to minimise distress or remain positive. Comments such as \"Everything happens for a reason\" or \"What doesn't kill you makes you stronger\" may leave people feeling that their suffering is being dismissed.\nExpecting people to remain positive may inadvertently discourage them from acknowledging and processing legitimate feelings of fear, grief or anger. Our research suggests that healthy emotional regulation, rather than suppression, may play an important role in supporting positive adaptation and post-traumatic growth (Morton et al., 2022).\nFurthermore, Mike Oliver's (2013) social model of disability challenges the traditional medical model, which locates disability primarily within the individual. Instead, it distinguishes between impairment and the disabling barriers created by society, including inaccessible environments, discrimination, and inadequate support. We should not expect individuals to demonstrate extraordinary resilience to overcome barriers that society has a responsibility to remove. Post-traumatic growth must never become an excuse for neglecting psychological needs or failing to address avoidable harm.\nHow Can Healthcare Support Positive Adaptation?\nPsychologically informed healthcare should recognise both psychological distress and the possibility of positive adaptation. In my book, Beyond the Medical Gaze: Practicing Psychologically Informed Healthcare (2025), I propose the R.E.S.P.E.C.T. framework, emphasising relational safety, empowerment, soothing presence, psychological safety, supportive environments, culturally sensitive care, and trauma-informed practice.\nThese principles can help people feel safer and more involved in their healthcare. Sometimes the most helpful thing a healthcare professional can do is listen without immediately trying to fix someone's feelings, take their concerns seriously, and give them a meaningful say in their care. Psychological support should also be available when needed, recognising that people do not have to demonstrate growth to be considered to be coping well.\nPost-traumatic growth offers a hopeful perspective on how people may adapt following serious illness and medical trauma. However, growth is neither inevitable nor a measure of successful recovery. Some people discover new priorities, develop closer relationships, or gain a greater appreciation of life. Others may simply be doing their best to manage ongoing symptoms, uncertainty, and everyday responsibilities. Both experiences deserve equal compassion and respect.\nPeople can still find meaning and build fulfilling lives, even when their circumstances remain difficult. Recognising the strengths people develop through adversity does not mean overlooking the pain and difficulties they have endured.\nTo find a therapist, visit the Psychology Today Therapy Directory .\nHefferon, K., Grealy, M., & Mutrie, N. (2009). Post-traumatic growth and life-threatening physical illness: A systematic review of the qualitative literature. British Journal of Health Psychology, 14 (2), 343–378.\nMorton, L., Calderwood, C., Cogan, N., Murphy, C., Nix, E., & Kolacz, J. (2022). An exploration of psychological trauma and positive adaptation in adults with congenital heart disease during the COVID-19 pandemic. Patient Experience Journal, 9 (1), 82–94.\nOliver, M. (2013). The social model of disability: Thirty years on. Disability & Society, 28 (7), 1024–1026.\nTedeschi, R. G., & Calhoun, L. G. (1996). The Posttraumatic Growth Inventory: Measuring the positive legacy of trauma. Journal of Traumatic Stress, 9 (3), 455–471.\nMorton, L. (2025). Beyond the Medical Gaze: Practicing Psychologically Informed Healthcare . Oxford University Press, NY.\nLiza Morton, Ph.D., is a Senior Lecturer in Applied Psychology and author of Beyond the Medical Gaze: Practicing Psychologically Informed Healthcare.",
+      "page_title": "Does Adversity Really Make Us Stronger? | Psychology Today",
+      "key_sentences": [
+        "Posted January 1, 2027 | Reviewed by Gary Drevitch\nSerious illness and medical trauma can cause distress, but also provide opportunities for personal growth.",
+        "Post-traumatic growth can involve greater appreciation of life, closer relationships, and increased empathy.",
+        "Emotional regulation, social support, and self-compassion may support positive adaptation to lifelong illness.",
+        "The ancient Stoics reflected on what we might learn from hardship, while the Japanese art of kintsugi— repairing broken pottery with gold—offers a metaphor for finding beauty in imperfection.",
+        "As we enter a new year, the recent BBC film Onwards and Sideways offers a timely reminder that life rarely follows the path we imagined."
+      ],
+      "thesis_candidates": [
+        "Posted January 1, 2027 | Reviewed by Gary Drevitch\nSerious illness and medical trauma can cause distress, but also provide opportunities for personal growth.",
+        "Post-traumatic growth can involve greater appreciation of life, closer relationships, and increased empathy.",
+        "Emotional regulation, social support, and self-compassion may support positive adaptation to lifelong illness."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 7.05,
+        "source_credibility": 5.0,
+        "cognitive_value": 6.1,
+        "audience_relevance": 6.6,
+        "video_expression": 7.3
+      },
+      "score": 7.05,
+      "age_days": 0.2,
+      "zh_title": "逆境真的能让我们变得更坚强吗？",
+      "zh_summary": "严重的疾病和医疗创伤可能会以意想不到的方式改变我们。我们如何才能在不减少痛苦的情况下认识个人成长？"
+    },
+    {
+      "title": "Duty Sex: A Mate Retention Strategy",
+      "link": "https://www.psychologytoday.com/us/blog/insight-therapy/202611/duty-sex-a-mate-retention-strategy",
+      "date": "2027-01-01 14:56:16+00:00",
+      "summary": "People choose or agree to have sex for multiple reasons. Their motives for sex may have important implications for their relationship and overall life satisfaction.",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "source_weight": 1.1,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "When we sense our relationship is threatened, we may use sex to protect it.\nPosted January 1, 2027 | Reviewed by Davia Sills\nPeople consent to sex for many different reasons.\nOne type of consensual sex is duty sex, motivated by goals other than pleasure or reproduction.\nResearch has linked duty sex to lower sexual and relationship satisfaction.\nNew research supports an evolutionary explanation for people's motivation to engage in duty sex.\nMuch of the current debate around sex focuses on the consensual vs. nonconsensual question, yet a moment’s reflection will surely make clear that not all consensual sex is the same. People may choose or agree to have sex for multiple reasons. And the reasons they have sex may have important implications for their relationship and overall life satisfaction.\nOne type of sex that has attracted researchers’ attention is what is known as compliance sex—consensual yet unwanted sex undertaken out of a feeling of obligation, taking one for the team, as it were.\nAnother unique, specific variant of consensual sex is what researchers call duty sex— sexual activity motivated by obligation and a desire to maintain one’s romantic relationship. These two are related but not the same. People who engage in compliance sex don’t really want to have sex in the first place. Those who engage in duty sex are motivated specifically to initiate sex, but as a strategic move toward ends other than sexual pleasure and satisfaction.\nResearchers have explored the predictors and implications of duty sex. Duty sex frequency has been linked to sexual dissatisfaction, particularly in women with poor body image or sexual dysfunction . One recent study by Kate Metcalfe at the University of Texas at Austin and colleagues (2024) compared women who experienced nonconsensual sexual experiences to those who did not regarding frequency of duty sex. Results showed that the type of NSE predicted the frequency of duty sex. Women who had experienced unwanted sexual penetration (in the past) were more likely to engage in duty sex, compared to those who experienced fondling or oral sex alone. Time of NSE was not a factor. The authors speculate that penetrative NSEs may both increase the likelihood of sexual dysfunction and/or reduce communication efficacy, thus increasing rates of duty sex.\nA study among menopausal women revealed that impaired sexual function, particularly diminished arousal, may drive rates of duty sex in this population. Lower sexual function predicted more duty sex, particularly among women with low relationship satisfaction. Perhaps women who enjoy sex less are more motivated to use it for purposes other than pleasure, including duty sex.\nEvolutionary psychologists view duty sex behavior as a mate retention tactic, one of several available moves aimed at protecting the relationship from some outside threat. Evolutionary psychology would predict that we’ll see more duty sex under conditions of a) a threat from the outside ( infidelity ); b) an individual’s feelings that their partner is more attractive than they are (and thus requires more effort to keep); c) trait neuroticism , which predisposes individuals to feel anxious and undervalued; and d) relationship status: partners in committed relationships would be more highly motivated to protect them.\nA recent (2026) study by psychologist F. Sid Dougan at the University of Texas at Austin and colleagues sought to test whether perceived probability of partner infidelity, mate value discrepancy, neuroticism, and relationship status predicted duty sex engagement.\nThe researchers had a group of participants ( n = 252; 176 women; age 18-24) complete a series of questionnaires including the Partner Approval subscale of The Sex Motives Scale, which assesses sex to prevent a partner from becoming angry, leaving, or losing feelings (example item: “How often do you have sex out of fear that your partner won’t love you anymore if you don’t?”); the Susceptibility to Infidelity Scale, which elicits responses regarding the likelihood of six possible infidelity scenarios ( flirting , romantic date, kissing, one-night stand, brief affair, and long-term affair); the The Mate Value Scale, assessing mate value; and the Ten-Item Personality Inventory assessing Big Five traits including neuroticism.\nResults found that overall levels of duty sex were generally low (mean scores 5.24 for women and 4.76 for men on a scale of 4 to 20), with no significant sex difference. As hypothesized, “higher perceived probability of partner infidelity, lower mate value relative to one’s partner, higher neuroticism, and being in a committed rather than casual relationship were associated with greater duty sex engagement.” Relationship length was not associated with duty sex.\nThe authors note: “The present findings should not be interpreted as suggesting that duty sex is a frequent feature of most romantic relationships . Rather, they indicate that among individuals who do engage in duty sex, greater perceived partner-infidelity risk, lower perceived relative mate value, and higher neuroticism are associated with higher levels of engagement.”\nIn other words, if someone fears that their partner may stray, and they are an anxious person who sees themselves as not very attractive, then they are more likely to resort to duty sex as a partner retention move.\nNoam Shpancer, Ph.D., is a professor of psychology at Otterbein University and a practicing clinical psychologist in Columbus, Ohio.",
+      "page_title": "Duty Sex: A Mate Retention Strategy | Psychology Today",
+      "key_sentences": [
+        "When we sense our relationship is threatened, we may use sex to protect it.",
+        "Posted January 1, 2027 | Reviewed by Davia Sills\nPeople consent to sex for many different reasons.",
+        "One type of consensual sex is duty sex, motivated by goals other than pleasure or reproduction.",
+        "Research has linked duty sex to lower sexual and relationship satisfaction.",
+        "New research supports an evolutionary explanation for people's motivation to engage in duty sex."
+      ],
+      "thesis_candidates": [
+        "When we sense our relationship is threatened, we may use sex to protect it.",
+        "Posted January 1, 2027 | Reviewed by Davia Sills\nPeople consent to sex for many different reasons.",
+        "One type of consensual sex is duty sex, motivated by goals other than pleasure or reproduction."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 4.15,
+        "source_credibility": 5.0,
+        "cognitive_value": 5.4,
+        "audience_relevance": 2.4,
+        "video_expression": 2.3
+      },
+      "score": 4.15,
+      "age_days": 0.3,
+      "zh_title": "职责性：保留配偶的策略",
+      "zh_summary": "人们出于多种原因选择或同意发生性行为。他们的性动机可能对他们的关系和整体生活满意度产生重要影响。"
+    }
+  ],
+  "video_candidates": [
+    {
+      "title": "Does Adversity Really Make Us Stronger?",
+      "link": "https://www.psychologytoday.com/us/blog/psychologically-informed-medicine/202612/does-adversity-really-make-us-stronger",
+      "date": "2027-01-01 16:07:53+00:00",
+      "summary": "Serious illness and medical trauma can change us in unexpected ways. How can we recognise personal growth without minimising suffering?",
+      "source": "Psychology Today",
+      "kind": "个人观点",
+      "source_weight": 1.1,
+      "pool": "daily",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知",
+        "人生与个人成长"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "full",
+      "content": "Finding silver linings without romanticising suffering.\nPosted January 1, 2027 | Reviewed by Gary Drevitch\nSerious illness and medical trauma can cause distress, but also provide opportunities for personal growth.\nPost-traumatic growth can involve greater appreciation of life, closer relationships, and increased empathy.\nEmotional regulation, social support, and self-compassion may support positive adaptation to lifelong illness.\nThe idea that adversity makes us stronger is hardly new. The ancient Stoics reflected on what we might learn from hardship, while the Japanese art of kintsugi— repairing broken pottery with gold—offers a metaphor for finding beauty in imperfection.\nAs we enter a new year, the recent BBC film Onwards and Sideways offers a timely reminder that life rarely follows the path we imagined. Its moving portrayal of Parkinson’s disease illustrates how grief , humour, love, and unexpected connection can coexist. Perhaps finding a silver lining is recognising that difficult experiences do not necessarily extinguish our capacity for joy, meaning, and connection.\nContemporary psychology explores the possibility of positive change following adversity through the concept of post-traumatic growth (PTG), recognising that psychological growth can sometimes emerge even while emotional wounds remain. For people living with serious or lifelong health conditions, adversity may involve repeated medical procedures, frightening emergencies, physical limitations, uncertainty and loss. These experiences can increase vulnerability to anxiety , depression , and post- traumatic stress . Yet some people also describe a deeper appreciation of life, closer relationships, greater empathy, and personal strength. Importantly, psychological distress and positive adaptation are not mutually exclusive, and growth does not mean that suffering was beneficial.\nPsychologists Richard Tedeschi and Lawrence Calhoun (1996) developed the concept of post-traumatic growth to describe positive psychological changes that people may experience through struggling with highly challenging circumstances. They identified five broad areas of potential growth: greater appreciation of life, closer relationships, increased personal strength, recognition of new possibilities, and spiritual or existential change.\nFollowing serious illness, someone might reconsider their priorities, become more comfortable asking for help, or develop greater empathy and compassion for others. A systematic review by Hefferon and colleagues (2009) identified themes of changing priorities, personal development, existential reflection, and a new awareness of the body following life-threatening illness.\nPost-traumatic growth differs from resilience . Resilience generally describes adapting or maintaining functioning during adversity, whereas PTG involves perceived positive changes in how someone understands themselves, their relationships, or the world. Further, people may experience gratitude , purpose, and personal strength while continuing to struggle with grief, anxiety, or post-traumatic stress.\nCan We Experience Growth While Living With a Lifelong Health Condition?\nUnlike having experienced a traumatic event that has ended, living with a serious long-term health condition often involves continuing challenges. For people living with a chronic health condition, medical interventions, uncertainty about prognosis, and unexpected health setbacks may recur throughout life. Consequently, people may experience psychological growth while continuing to encounter circumstances that threaten their sense of safety.\nIn our research exploring psychological trauma and positive adaptation among 236 adults with congenital heart disease during the COVID-19 pandemic, we found that emotional regulation was associated with post-traumatic growth, particularly greater appreciation of life and perceived personal strength (Morton et al., 2022). However, participants also reported significant anxieties, medical uncertainty, social isolation , and concerns about how people with underlying health conditions were portrayed in public health messaging.\nThese findings highlight how positive adaptation can coexist with psychological distress. People may develop meaningful insights and strengths while continuing to need emotional support, appropriate healthcare, and protection from discrimination .\nSupportive relationships, emotional regulation, and opportunities to make sense of difficult experiences can all play a role in how people adapt. Emotional regulation involves recognising, understanding, and responding to our emotions in ways that support well-being. Rather than suppressing fear , grief, or anger , we can acknowledge these understandable responses while developing strategies to manage overwhelming feelings. Psychological approaches such as Acceptance and Commitment Therapy (ACT) may help people acknowledge difficult experiences while identifying what matters most to them, while Compassion-Focused Therapy can support a kinder relationship with ourselves, particularly when illness has contributed to shame or self-criticism.\nMeaning-making can also be important. Some people find purpose through relationships, creativity , advocacy, volunteering, or supporting others with similar experiences. Others develop a clearer understanding of their needs, values and boundaries . However, people need opportunities to process their experiences at their own pace, without pressure to find something positive in suffering.\nThere is a fine line between recognising the possibility of post-traumatic growth and placing unrealistic expectations on people who have experienced adversity. People living with serious illness are frequently described as brave, inspirational, or resilient. Although often well-intentioned, these narratives can create pressure to minimise distress or remain positive. Comments such as \"Everything happens for a reason\" or \"What doesn't kill you makes you stronger\" may leave people feeling that their suffering is being dismissed.\nExpecting people to remain positive may inadvertently discourage them from acknowledging and processing legitimate feelings of fear, grief or anger. Our research suggests that healthy emotional regulation, rather than suppression, may play an important role in supporting positive adaptation and post-traumatic growth (Morton et al., 2022).\nFurthermore, Mike Oliver's (2013) social model of disability challenges the traditional medical model, which locates disability primarily within the individual. Instead, it distinguishes between impairment and the disabling barriers created by society, including inaccessible environments, discrimination, and inadequate support. We should not expect individuals to demonstrate extraordinary resilience to overcome barriers that society has a responsibility to remove. Post-traumatic growth must never become an excuse for neglecting psychological needs or failing to address avoidable harm.\nHow Can Healthcare Support Positive Adaptation?\nPsychologically informed healthcare should recognise both psychological distress and the possibility of positive adaptation. In my book, Beyond the Medical Gaze: Practicing Psychologically Informed Healthcare (2025), I propose the R.E.S.P.E.C.T. framework, emphasising relational safety, empowerment, soothing presence, psychological safety, supportive environments, culturally sensitive care, and trauma-informed practice.\nThese principles can help people feel safer and more involved in their healthcare. Sometimes the most helpful thing a healthcare professional can do is listen without immediately trying to fix someone's feelings, take their concerns seriously, and give them a meaningful say in their care. Psychological support should also be available when needed, recognising that people do not have to demonstrate growth to be considered to be coping well.\nPost-traumatic growth offers a hopeful perspective on how people may adapt following serious illness and medical trauma. However, growth is neither inevitable nor a measure of successful recovery. Some people discover new priorities, develop closer relationships, or gain a greater appreciation of life. Others may simply be doing their best to manage ongoing symptoms, uncertainty, and everyday responsibilities. Both experiences deserve equal compassion and respect.\nPeople can still find meaning and build fulfilling lives, even when their circumstances remain difficult. Recognising the strengths people develop through adversity does not mean overlooking the pain and difficulties they have endured.\nTo find a therapist, visit the Psychology Today Therapy Directory .\nHefferon, K., Grealy, M., & Mutrie, N. (2009). Post-traumatic growth and life-threatening physical illness: A systematic review of the qualitative literature. British Journal of Health Psychology, 14 (2), 343–378.\nMorton, L., Calderwood, C., Cogan, N., Murphy, C., Nix, E., & Kolacz, J. (2022). An exploration of psychological trauma and positive adaptation in adults with congenital heart disease during the COVID-19 pandemic. Patient Experience Journal, 9 (1), 82–94.\nOliver, M. (2013). The social model of disability: Thirty years on. Disability & Society, 28 (7), 1024–1026.\nTedeschi, R. G., & Calhoun, L. G. (1996). The Posttraumatic Growth Inventory: Measuring the positive legacy of trauma. Journal of Traumatic Stress, 9 (3), 455–471.\nMorton, L. (2025). Beyond the Medical Gaze: Practicing Psychologically Informed Healthcare . Oxford University Press, NY.\nLiza Morton, Ph.D., is a Senior Lecturer in Applied Psychology and author of Beyond the Medical Gaze: Practicing Psychologically Informed Healthcare.",
+      "page_title": "Does Adversity Really Make Us Stronger? | Psychology Today",
+      "key_sentences": [
+        "Posted January 1, 2027 | Reviewed by Gary Drevitch\nSerious illness and medical trauma can cause distress, but also provide opportunities for personal growth.",
+        "Post-traumatic growth can involve greater appreciation of life, closer relationships, and increased empathy.",
+        "Emotional regulation, social support, and self-compassion may support positive adaptation to lifelong illness.",
+        "The ancient Stoics reflected on what we might learn from hardship, while the Japanese art of kintsugi— repairing broken pottery with gold—offers a metaphor for finding beauty in imperfection.",
+        "As we enter a new year, the recent BBC film Onwards and Sideways offers a timely reminder that life rarely follows the path we imagined."
+      ],
+      "thesis_candidates": [
+        "Posted January 1, 2027 | Reviewed by Gary Drevitch\nSerious illness and medical trauma can cause distress, but also provide opportunities for personal growth.",
+        "Post-traumatic growth can involve greater appreciation of life, closer relationships, and increased empathy.",
+        "Emotional regulation, social support, and self-compassion may support positive adaptation to lifelong illness."
+      ],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 7.05,
+        "source_credibility": 5.0,
+        "cognitive_value": 6.1,
+        "audience_relevance": 6.6,
+        "video_expression": 7.3
+      },
+      "score": 7.05,
+      "age_days": 0.2,
+      "zh_title": "逆境真的能让我们变得更坚强吗？",
+      "zh_summary": "严重的疾病和医疗创伤可能会以意想不到的方式改变我们。我们如何才能在不减少痛苦的情况下认识个人成长？"
+    }
+  ],
+  "watch_candidates": [
+    {
+      "title": "Resolve to Read These Seven Books",
+      "link": "https://www.theatlantic.com/books/2027/01/anti-resolution-reading-list-2027-new-year/689971/?utm_source=feed",
+      "date": "2027-01-01 12:00:00+00:00",
+      "summary": "Reading-related New Year’s resolutions are low-hanging fruit; they can be a wonderful way to improve your attention span, cultural fluency, and range of thinking. As an adjunct literature professor, I hear about many of these pledges—I love it when, for example, students tell me they’ve vowed to read a book for fun for the first time since childhood. I have friends who, each January, take on specific challenges, such as reading all of the Booker Prize winners or books by authors from every country. But such resolutions can also bring to mind January’s treacly routines of self-improvement: Learn a new skill! Put down your phone! Try an anti-inflammatory diet! Fix yourself! I resist the idea of reading as part of a dreary routine, like eating your vegetables or brushing your teeth. I want people to open books in search of something more than optimization. I can think of no better antidote to that mindset than the books on this list. Each selection makes for unconventional January fodder, beautiful and bizarre in its own way. Read them not because you should, and certainly not because they will make you better or more interesting, but because they will take you outside yourself in a way that makes you feel new. The seven titles below are all experiences worth relishing on their own terms. Lives of the Saints , by Nancy Lemann The moment I finished the last line of Lemann’s hypnotic debut novel, I was devastated to be done. I immediately purchased every other book Lemann has published and texted at least a dozen friends to insist that they read Lives of the Saints . Consider it, perhaps, as a remedy for Dry January: a gorgeous, melancholy story about “wastrel-youth” in New Orleans, beginning at a spring wedding punctuated by drunken breakdowns. Louise Brown, the narrator, is back in New Orleans after college in New England, now working an administrative job at a law firm. But the real drama of her life—and the novel—lies in her friendships, particularly with Claude Collier, a noted party boy and gin fanatic who makes her heart “break into a million pieces on the floor.” Lush evenings stretch into morning; genteel southern women tell stories of proposals from their former beaux; and funny, aphoristic refrains (“Southerners need carbonation”) echo through the scenes. I adore Louise, Claude, and their ilk just as much as Lemann’s elegant, spiky sentences. She has a",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "source_weight": 1.8,
+      "pool": "watch",
+      "primary": "文化、阅读与思想评论",
+      "topics": [
+        "文化、阅读与思想评论"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "failed",
+      "content": "",
+      "fetch_error": "HTTPError",
+      "key_sentences": [],
+      "thesis_candidates": [],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 3.3,
+        "source_credibility": 6.0,
+        "cognitive_value": 2.5,
+        "audience_relevance": 2.4,
+        "video_expression": 1.4
+      },
+      "score": 3.3,
+      "age_days": 0.4
+    },
+    {
+      "title": "The Best New Year’s Resolution Is One About Other People",
+      "link": "https://www.theatlantic.com/health/2026/12/new-years-resolution-about-someone-else/689926/?utm_source=feed",
+      "date": "2026-12-31 12:00:00+00:00",
+      "summary": "January 1 is upon us, and you know the drill. Time to resolve to eat better for the next 12 months. Or save more money. Or get a promotion. Or exercise more. (Planet Fitness is waiting to receive you.) After the eggnog and excess of the holidays, January 1 is our nationwide moment of self-optimization. But that might be the last thing Americans need to do right now. The word of 2026, according to Dictionary.com , was maxxing , as in looks-maxxing , sleep-maxxing , protein-maxxing , productivity-maxxing , books-maxxing (also known as “reading”). You name it, people were maxxing it, trying to fine-tune their way to a better self. If January 1 is a moment to reset, though, this could be the perfect time to redirect attention from ourselves toward other people. Instead of making another self-focused New Year’s resolution, consider making one that’s focused on someone else. Donate. Volunteer. Share more meals with people. Compliment strangers. Resolve to stop being a jerk when your dad asks you, once again, how to log in to Facebook. By being better to others, you might become happier in the process. In theory, being happier is what many of us are after with a typical “lose 10 pounds”–type of New Year’s resolution. But human beings are also “terrible at knowing what will make us happy,” Milla Titova, a psychology professor and happiness researcher at the University of Arizona, told me. We tend to overestimate how good it will feel to focus on ourselves and underestimate how great it will feel to focus on others. Several of Titova’s studies have shown that even small acts of service, such as feeding a stranger’s parking meter, boost a person’s happiness more than doing something nice for oneself. Often, “when we don’t concentrate on ourselves and we switch that focus to others, we end up actually benefiting ourselves more,” Titova said. In other words, psychological research is proving what many religions and philosophical traditions have taught for centuries: Giving is indeed better than receiving, and joy is found in self-forgetfulness. For 2027, then, you might try a resolution that involves being generous with your time or money. Donating money—one of the best-studied forms of generosity—seems to boost the giver’s well-being across cultures, Lara Aknin, a psychologist and happiness researcher at Simon Fraser University, told me. In several studies Aknin has co",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "source_weight": 1.8,
+      "pool": "watch",
+      "primary": "心理学哲学与认知",
+      "topics": [
+        "心理学哲学与认知"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "failed",
+      "content": "",
+      "fetch_error": "HTTPError",
+      "key_sentences": [],
+      "thesis_candidates": [],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 2.29,
+        "source_credibility": 6.0,
+        "cognitive_value": 2.8,
+        "audience_relevance": 0.0,
+        "video_expression": 0.6
+      },
+      "score": 2.29,
+      "age_days": 1.4
+    },
+    {
+      "title": "Van Eyck’s Democracy of Detail",
+      "link": "https://www.theatlantic.com/magazine/2027/02/van-eyck-portraits-national-gallery-london/689828/?utm_source=feed",
+      "date": "2026-12-30 13:00:00+00:00",
+      "summary": "For most of human history, art’s job was to invoke the extraordinary and eternal, the doings of gods, mighty rulers, and mythic heroes. And just as meter and rhyme distinguish epic poetry from everyday speech, improbable beauty and impossible appendages (wings, animal heads, etc.) separated the figures in art from those in real life. Exceptions, such as the mummy portraits of Roman Egypt, are famous because they are so rare. Recognizable pictures of regular, living people just weren’t a thing, until the lifetime of Jan van Eyck. To say that Van Eyck invented portrait painting is an exaggeration, but not much of one. He didn’t invent oil painting either, as has been claimed, although he deployed it with game-changing verisimilitude. And while earlier artists had occasionally tagged their works with their name, Van Eyck’s declarations of authorship front and (sometimes) center in his paintings were something new. These three things—the desire to record living faces, a technique that facilitated illusion, and the signed work of art—set in motion new ways of making and using pictures. We’ve been living with the consequences ever since. Van Eyck’s birth date is uncertain, but by 1425, he was a court artist and a valet de chambre to Philip the Good, the powerful duke of Burgundy, who dispatched him on diplomatic missions from his native Lowlands to “certain distant lands.” How distant is open to speculation, but he certainly got as far as Portugal, where he painted a portrait (now lost) of the duke’s bride-to-be. The earliest extant dated work to bear his name is the great Mystic Lamb altarpiece in Ghent, probably begun by his brother Hubert and completed by Jan in 1432. Nine years later, he was dead. Today we know him through a single drawing and some 20 paintings, almost evenly split between religious works (a few of which place living donors alongside holy figures) and secular portraits, mostly headshots against a dark backdrop, a format that remains portraiture’s default setting. The one exception is the “Arnolfini” standing double portrait—among the most recognizable, yet mysterious, paintings in the Western canon. “Van Eyck: The Portraits,” at the National Gallery in London, gathers all of those secular faces together for the first time. It is a monumental exhibition built from a handful of surprisingly small things. Most are no larger than a laptop, and lik",
+      "source": "The Atlantic",
+      "kind": "媒体报道",
+      "source_weight": 1.8,
+      "pool": "watch",
+      "primary": "文化、阅读与思想评论",
+      "topics": [
+        "文化、阅读与思想评论"
+      ],
+      "reason": "high_signal",
+      "fetch_status": "failed",
+      "content": "",
+      "fetch_error": "HTTPError",
+      "key_sentences": [],
+      "thesis_candidates": [],
+      "verified_thesis": null,
+      "analysis_status": "not_llm_verified",
+      "scores": {
+        "legacy_three_dimension": 2.39,
+        "source_credibility": 6.0,
+        "cognitive_value": 3.0,
+        "audience_relevance": 0.0,
+        "video_expression": 1.6
+      },
+      "score": 2.39,
+      "age_days": 2.4
+    }
+  ],
+  "schema_version": 2
+}
